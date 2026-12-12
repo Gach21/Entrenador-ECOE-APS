@@ -1,0 +1,992 @@
+[
+  {
+    "id": "ped_control_nino_sano_alimentacion",
+    "title": "Control de salud infantil y comienzo de alimentación complementaria",
+    "topic": "Pediatría",
+    "subtopic": "Alimentación complementaria, crecimiento y consejería al cuidador",
+    "difficulty": "Básico",
+    "duration_minutes": 10,
+    "tags": [
+      "niño sano",
+      "alimentación complementaria",
+      "lactancia",
+      "crecimiento"
+    ],
+    "setting": "Control de salud infantil en CESFAM",
+    "summary": "Lactante en etapa de alimentación complementaria. Se debe evaluar trayectoria de crecimiento, desarrollo y prácticas de alimentación, manteniendo lactancia y previniendo riesgos.",
+    "sources": [
+      {
+        "title": "Guía MINSAL de alimentación del niño/a menor de 2 años hasta la adolescencia, 2024",
+        "file": "Control 1/Guia-de-Alimentacion-Menor-2-anos_Hasta-Adolescencia.pdf",
+        "locator": "Tabla de contenidos, página 2: alimentación 0–6 y 6–11 meses; apartados de hábitos, utensilios e inocuidad"
+      },
+      {
+        "title": "Norma Técnica para la Supervisión de Salud de Niños y Niñas de 0 a 9 años en APS",
+        "file": "entrenador_ecoe/data/references/Norma-Tecnica-Supervision-Salud-Ninos-0-a-9-APS.pdf",
+        "locator": "Apartados de vigilancia del crecimiento, alimentación y desarrollo en controles de salud infantil"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre, padre o cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Revise alimentación actual, texturas y respuesta del lactante.",
+        "Evalúe crecimiento, desarrollo y signos de enfermedad.",
+        "Identifique prácticas de riesgo y barreras familiares.",
+        "Entregue consejería práctica, segura y sin culpabilizar."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Lactante que inicia alimentación complementaria o presenta dudas sobre cantidad, textura y frecuencia, sin enfermedad aguda actual.",
+        "associated_symptoms": "Puede haber rechazo inicial, arcadas con nuevas texturas, estreñimiento leve o presión familiar por introducir alimentos temprano.",
+        "past_history": "Nacimiento, prematurez, alergias, controles y vacunas según variante.",
+        "medications_allergies": "Lactancia materna/fórmula y suplementos indicados; evitar medicamentos o jugos sin indicación.",
+        "family_social": "Quién alimenta, trabajo, apoyo, acceso a alimentos y creencias familiares.",
+        "function": "Crecimiento y desarrollo son los resultados centrales, no comparar porciones con otros niños.",
+        "red_flags": "Atragantamiento, dificultad respiratoria, rechazo persistente, vómitos, falla de medro o regresión del desarrollo requieren evaluación específica."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Crecimiento y estado general",
+          "findings": "Peso, talla y perímetro cefálico graficados según edad y sexo; lactante activo, sin dificultad respiratoria."
+        },
+        {
+          "maneuver": "Desarrollo y alimentación observada",
+          "findings": "Hito acorde a edad según variante; evaluar posición, utensilios y consistencia ofrecida."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. El cuidador teme que el niño no coma suficiente; requiere ejemplos concretos y validación.",
+      "patient_knowledge": "Cree que debe terminar todo el plato y que los jugos o agua de hierbas ayudan a crecer."
+    },
+    "expected": {
+      "diagnosis": "Lactante en etapa de alimentación complementaria con necesidad de consejería y vigilancia de crecimiento/desarrollo, sin signos de enfermedad aguda.",
+      "differentials": [
+        "Dificultad transitoria de adaptación a texturas",
+        "Deficiencia nutricional",
+        "Alergia alimentaria",
+        "Problema oral-motor o del desarrollo"
+      ],
+      "checklist": [
+        {
+          "id": "alimentacion",
+          "domain": "Anamnesis",
+          "item": "Describe lactancia/fórmula, texturas, frecuencia, cantidad y respuesta.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "crecimiento",
+          "domain": "Examen físico",
+          "item": "Mide y grafica antropometría, evaluando trayectoria y estado general.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "desarrollo",
+          "domain": "Examen físico",
+          "item": "Evalúa hitos, interacción y habilidades oral-motoras para la edad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarmas",
+          "domain": "Seguridad",
+          "item": "Busca atragantamiento, rechazo persistente, falla de medro y alergia.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "practicas",
+          "domain": "Anamnesis",
+          "item": "Explora utensilios, jugos, leche de vaca, sal, azúcar y presión alimentaria.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "consejeria",
+          "domain": "Manejo",
+          "item": "Recomienda alimentación progresiva y mantener lactancia según guía.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguridad",
+          "domain": "Manejo",
+          "item": "Enseña supervisión, postura, inocuidad y alimentos de riesgo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda próximo control, suplementos y criterios de consulta.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Evaluar alimentación, crecimiento y desarrollo; mantener lactancia y orientar alimentación complementaria segura y respetuosa.",
+        "studies": [
+          "No exámenes rutinarios si crecimiento y examen son normales; estudio dirigido por falla de medro, anemia u otra sospecha."
+        ],
+        "treatment": [
+          "Introducir texturas progresivamente, ofrecer alimentos variados y respetar señales de hambre/saciedad.",
+          "Mantener lactancia y suplementación indicada por el programa; corregir prácticas inseguras."
+        ],
+        "education": [
+          "No forzar, evitar jugos y agua de hierbas, supervisar siempre y adaptar consistencia a la habilidad."
+        ],
+        "follow_up": [
+          "Control de salud infantil con curvas de crecimiento y revisión de alimentación y desarrollo."
+        ],
+        "referral": [
+          "Derivar por falla de medro, alergia, dificultad oral-motora, atragantamiento o compromiso general."
+        ]
+      },
+      "teaching_points": [
+        "La trayectoria de crecimiento y el desarrollo orientan más que una sola comida o peso aislado.",
+        "La alimentación respetuosa evita forzar y mantiene seguridad e inocuidad."
+      ]
+    },
+    "variants": [
+      {
+        "id": "seis_meses",
+        "label": "Inicio de alimentación a los 6 meses",
+        "overrides": {
+          "patient": {
+            "name": "Emilia Antonia Soto",
+            "age": 0,
+            "gender": "Femenino",
+            "occupation": "Lactante de 6 meses",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Daniela",
+            "attitude": "Ansiosa porque la abuela insiste en dar jugos y sopa aguada.",
+            "opening": "Mi hija cumplió seis meses y no sé cuánto darle de comer. Toma pecho, pero hace muecas con el puré."
+          },
+          "public": {
+            "context": "Lactante de 6 meses con crecimiento conservado e inicio de alimentación complementaria. Sin alergia ni enfermedad actual."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Seis meses, lactancia materna a libre demanda y puré iniciado hace una semana.",
+              "associated_symptoms": "Muecas y escupe pequeñas cantidades, sin vómitos ni rechazo del pecho.",
+              "past_history": "Nacida de término, vacunas al día, sin prematurez ni alergias.",
+              "medications_allergies": "Lactancia y vitamina D según indicación; abuela ofrece jugo de frutas.",
+              "family_social": "Madre retorna al trabajo en un mes, abuela cuidará de día.",
+              "function": "Juega, se sienta con apoyo y mantiene crecimiento en su curva.",
+              "red_flags": "Sin atragantamiento, diarrea persistente, falla de medro o regresión."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta un plan escrito para madre y abuela con ejemplos de textura.",
+            "patient_knowledge": "Cree que el jugo cuenta como fruta y que más volumen siempre es mejor.",
+            "physical_exam": [
+              {
+                "maneuver": "Crecimiento y desarrollo",
+                "findings": "Peso y talla en trayectoria previa, PC adecuado; se sienta con apoyo y transfiere objetos."
+              },
+              {
+                "maneuver": "Observación alimentaria",
+                "findings": "Buena succión del pecho, acepta cuchara pequeña; sin signos orales de dificultad."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "nueve_meses",
+        "label": "Rechazo de trozos a los 9 meses",
+        "overrides": {
+          "patient": {
+            "name": "Benjamín Lucas Rojas",
+            "age": 0,
+            "gender": "Masculino",
+            "occupation": "Lactante de 9 meses",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su padre, Cristóbal",
+            "attitude": "Preocupado porque el niño solo acepta puré muy molido.",
+            "opening": "Tiene nueve meses y si le doy trozos pequeños hace arcadas. Por eso sigo licuando todo."
+          },
+          "public": {
+            "context": "Lactante de 9 meses con arcadas ante nueva textura, crecimiento normal y necesidad de progresión segura."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Nueve meses, lactancia mixta y alimentación complementaria desde los seis meses, todo licuado.",
+              "associated_symptoms": "Arcadas con trozos blandos, sin vómitos ni pérdida de peso.",
+              "past_history": "Nacido de término, sin alergias, vacunas al día.",
+              "medications_allergies": "Lactancia mixta y suplementos habituales; no jugos.",
+              "family_social": "Padre alimenta en la noche, sala cuna ofrece texturas más gruesas.",
+              "function": "Se desplaza, pinza inmadura y buen estado general.",
+              "red_flags": "Sin atragantamiento, disfagia con líquidos, falla de medro o regresión."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta probar texturas progresivas bajo supervisión sin forzar.",
+            "patient_knowledge": "Piensa que toda arcada es atragantamiento y que debe volver a líquidos.",
+            "physical_exam": [
+              {
+                "maneuver": "Crecimiento y desarrollo",
+                "findings": "Curvas estables, se sienta sin apoyo y lleva alimentos a la boca."
+              },
+              {
+                "maneuver": "Cavidad oral y observación",
+                "findings": "Sin alteraciones estructurales, tolera puré espeso y respira sin dificultad."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ped_constipacion_funcional",
+    "title": "Dificultad para defecar en lactante o preescolar",
+    "topic": "Pediatría",
+    "subtopic": "Disquecia, constipación funcional y signos de alarma",
+    "difficulty": "Básico",
+    "duration_minutes": 10,
+    "tags": [
+      "constipación",
+      "disquecia",
+      "niño sano",
+      "banderas rojas"
+    ],
+    "setting": "Consulta de morbilidad infantil en CESFAM",
+    "summary": "Lactante con esfuerzo y deposiciones blandas o niño con deposiciones duras. Se debe distinguir disquecia/constipación de causas orgánicas y tratar según edad sin prácticas dañinas.",
+    "sources": [
+      {
+        "title": "Norma Técnica para la Supervisión de Salud de Niños y Niñas de 0 a 9 años en APS",
+        "file": "entrenador_ecoe/data/references/Norma-Tecnica-Supervision-Salud-Ninos-0-a-9-APS.pdf",
+        "locator": "Guías anticipatorias de eliminación y constipación, incluidos signos de derivación y urgencia"
+      },
+      {
+        "title": "Guía MINSAL de alimentación del niño/a y adolescentes, 2024",
+        "file": "Control 1/Guia-de-Alimentacion-Menor-2-anos_Hasta-Adolescencia.pdf",
+        "locator": "Apartados de alimentación por edad, hábitos y líquidos según tabla de contenidos"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre, padre o cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice frecuencia, consistencia, dolor y retención.",
+        "Descarte vómitos, distensión, fiebre, sangre y compromiso general.",
+        "Revise alimentación, líquidos, hábitos y tratamientos caseros.",
+        "Proponga manejo por edad y control sin maniobras dañinas."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Deposiciones duras, dificultad o dolor al defecar, con patrón y duración variables según edad.",
+        "associated_symptoms": "Puede haber llanto, retención, posturas, fisura o pequeñas manchas de sangre por deposición dura.",
+        "past_history": "Tiempo de primera deposición, crecimiento, enfermedad tiroidea y antecedentes desde recién nacido.",
+        "medications_allergies": "Suplementos de hierro, laxantes, enemas o estimulación rectal usada por cuidadores.",
+        "family_social": "Alimentación, líquidos, baño, cambio de pañal, entrada a sala cuna y estrés familiar.",
+        "function": "Evita defecar por dolor y puede afectar juego, sueño o asistencia al jardín.",
+        "red_flags": "Vómitos, distensión marcada, fiebre, decaimiento, sangrado abundante, retraso de crecimiento o compromiso neurológico obligan a derivar."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general y abdomen",
+          "findings": "Activo e hidratado, abdomen blando o distensión leve sin signos peritoneales según variante."
+        },
+        {
+          "maneuver": "Crecimiento y examen perineal",
+          "findings": "Crecimiento según curva; fisura o deposiciones visibles si corresponde, sin masas ni alteración neurológica."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. El cuidador está preocupado y puede haber intentado remedios caseros; evitar reproches.",
+      "patient_knowledge": "Cree que estimular el recto con termómetro o calita de jabón es una solución segura y necesaria."
+    },
+    "expected": {
+      "diagnosis": "Disquecia del lactante o constipación funcional según edad y consistencia de las deposiciones, sin signos actuales de enfermedad orgánica.",
+      "differentials": [
+        "Disquecia del lactante",
+        "Constipación funcional",
+        "Hipotiroidismo",
+        "Enfermedad de Hirschsprung según historia"
+      ],
+      "checklist": [
+        {
+          "id": "patron",
+          "domain": "Anamnesis",
+          "item": "Describe frecuencia, consistencia, dolor, retención y sangrado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarma",
+          "domain": "Seguridad",
+          "item": "Busca vómitos, distensión, fiebre, decaimiento y compromiso general.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "inicio",
+          "domain": "Anamnesis",
+          "item": "Revisa inicio, primera deposición, crecimiento y enfermedad orgánica.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa estado general, abdomen, crecimiento y periné sin maniobras dañinas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "habitos",
+          "domain": "Anamnesis",
+          "item": "Explora alimentación, líquidos, hierro y prácticas de baño.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "no_estimular",
+          "domain": "Manejo",
+          "item": "Desaconseja estimulación rectal, jabón y laxantes automáticos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "plan",
+          "domain": "Manejo",
+          "item": "Distingue disquecia y constipación, indicando observación o cambios de hábito según edad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda control y derivación por banderas o falta de respuesta.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Disquecia del lactante o constipación funcional según clínica: educar, evitar estimulación rectal y usar tratamiento solo cuando esté indicado.",
+        "studies": [
+          "No estudios de rutina; considerar evaluación dirigida si hay falla de medro, hipotiroidismo u otros hallazgos."
+        ],
+        "treatment": [
+          "En disquecia con deposiciones blandas, observación y educación sin laxantes ni estimulación.",
+          "En constipación, ajustar alimentación, líquidos y rutina de baño según edad; farmacoterapia solo tras evaluación médica."
+        ],
+        "education": [
+          "Explicar la diferencia entre esfuerzo con deposiciones blandas y constipación con deposiciones duras, además del círculo dolor–retención."
+        ],
+        "follow_up": [
+          "Control para frecuencia, consistencia, dolor y crecimiento; revisar respuesta al plan."
+        ],
+        "referral": [
+          "Urgencia por compromiso general, vómitos/distensión o fiebre; especialidad por sospecha orgánica o refractariedad."
+        ]
+      },
+      "teaching_points": [
+        "La disquecia del lactante no se trata como constipación con laxantes.",
+        "El dolor y la retención pueden perpetuar la constipación y requieren seguimiento."
+      ]
+    },
+    "variants": [
+      {
+        "id": "lactante_disquecia",
+        "label": "Lactante con esfuerzo y deposiciones blandas",
+        "overrides": {
+          "patient": {
+            "name": "Agustín Elías Vega",
+            "age": 0,
+            "gender": "Masculino",
+            "occupation": "Lactante de 4 meses",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Paulina",
+            "attitude": "Muy preocupada porque llora antes de defecar y usó una calita de jabón.",
+            "opening": "Mi bebé de cuatro meses se pone rojo y llora para hacer caca, pero sale blanda. Le hice una calita una vez."
+          },
+          "public": {
+            "context": "Lactante de 4 meses con esfuerzo antes de deposiciones blandas, buen crecimiento y sin signos orgánicos. Compatible con disquecia."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Cuatro meses, durante una semana llora y se esfuerza antes de defecar cada dos días, deposiciones blandas.",
+              "associated_symptoms": "Sin sangre, vómitos ni fiebre; amamantado con buena succión.",
+              "past_history": "Nacido de término, primera deposición en las primeras 24 horas, crecimiento normal.",
+              "medications_allergies": "Lactancia materna exclusiva; una estimulación con calita de jabón referida.",
+              "family_social": "Madre primeriza, abuela recomienda laxantes, buen apoyo del padre.",
+              "function": "Come, juega y duerme adecuadamente entre episodios.",
+              "red_flags": "Sin distensión, rechazo alimentario, falla de medro o compromiso general."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Se tranquiliza al explicar disquecia y suspender prácticas invasivas.",
+            "patient_knowledge": "Cree que llorar antes de defecar siempre significa constipación.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Activo, hidratado, abdomen blando y no distendido, afebril."
+              },
+              {
+                "maneuver": "Crecimiento y periné",
+                "findings": "Curvas conservadas, periné sin fisura ni malformación."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "preescolar",
+        "label": "Preescolar con dolor y retención",
+        "overrides": {
+          "patient": {
+            "name": "Martina Paz Sánchez",
+            "age": 4,
+            "gender": "Femenino",
+            "occupation": "Asiste a jardín infantil",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su padre, Rodrigo",
+            "attitude": "Preocupado porque evita el baño del jardín y tuvo sangre en el papel.",
+            "opening": "Hace dos meses le cuesta hacer caca y a veces se aguanta todo el día. Ayer salió una gota de sangre."
+          },
+          "public": {
+            "context": "Preescolar con deposiciones duras, retención y pequeño sangrado por posible fisura, sin signos sistémicos."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos meses de deposiciones duras cada tres días, dolor y retención en jardín.",
+              "associated_symptoms": "Una gota de sangre en papel tras deposición grande, sin fiebre ni vómitos.",
+              "past_history": "Crecimiento normal, primera deposición neonatal oportuna, sin enfermedad tiroidea.",
+              "medications_allergies": "Hierro no actual; recibió laxante una vez sin seguimiento.",
+              "family_social": "Entró a jardín hace tres meses, evita baño compartido, baja ingesta de líquidos.",
+              "function": "Juega normal, pero se queja y retiene al sentir impulso.",
+              "red_flags": "Sin distensión marcada, sangrado abundante, vómitos o decaimiento."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta rutina de baño en casa y coordinación con jardín.",
+            "patient_knowledge": "Cree que debe esperar a que pida muchos días antes de consultar.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Activa, abdomen blando con deposiciones palpables, sin defensa."
+              },
+              {
+                "maneuver": "Crecimiento y periné",
+                "findings": "Curvas normales, pequeña fisura visible sin prolapso."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ped_lactancia_materna_apoyo",
+    "title": "Dificultades de lactancia y evaluación del binomio",
+    "topic": "Pediatría",
+    "subtopic": "Apoyo a lactancia, técnica y seguridad del lactante",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "lactancia materna",
+      "agarre",
+      "recién nacido",
+      "hidratación"
+    ],
+    "setting": "Control de salud infantil y consulta de lactancia en CESFAM",
+    "summary": "Madre con dolor o percepción de poca leche y lactante con alimentación frecuente. Se debe evaluar transferencia, técnica, hidratación y apoyo, evitando suplementación innecesaria.",
+    "sources": [
+      {
+        "title": "Guía MINSAL de alimentación del niño/a menor de 2 años, 2024",
+        "file": "Control 1/Guia-de-Alimentacion-Menor-2-anos_Hasta-Adolescencia.pdf",
+        "locator": "Apartado Alimentación entre los 0 y 6 meses, página 27 en tabla de contenidos; apoyo y dificultades de lactancia"
+      },
+      {
+        "title": "Norma Técnica para la Supervisión de Salud de Niños y Niñas de 0 a 9 años en APS",
+        "file": "entrenador_ecoe/data/references/Norma-Tecnica-Supervision-Salud-Ninos-0-a-9-APS.pdf",
+        "locator": "Apartados de lactancia, observación de la mamada, hidratación y derivación del recién nacido"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre u otro cuidador del lactante",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Explore dolor, frecuencia, duración y percepción de producción.",
+        "Evalúe peso, diuresis, estado general e ictericia del lactante.",
+        "Observe postura, agarre y transferencia si es posible.",
+        "Acuerde apoyo, técnica y seguimiento sin suplementar automáticamente."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Madre con dolor, grietas, duda sobre producción o lactante que pide muy frecuentemente durante las primeras semanas o meses.",
+        "associated_symptoms": "Puede haber tomas prolongadas, llanto, sueño en el pecho, pezones doloridos o suplementación familiar.",
+        "past_history": "Parto, prematurez, peso y recuperación ponderal, ictericia, enfermedad materna y antecedentes de lactancia.",
+        "medications_allergies": "Fármacos maternos y del lactante, suplementos de fórmula, chupete y remedios para aumentar leche.",
+        "family_social": "Apoyo doméstico, descanso, trabajo, creencias y presión por dar mamadera.",
+        "function": "Evaluar número de pañales, vigilia, alimentación y trayectoria de peso, no solo frecuencia del llanto.",
+        "red_flags": "Rechazo alimentario, letargo, hipotermia/fiebre, deshidratación, ictericia intensa o pérdida excesiva de peso requieren evaluación urgente."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Lactante",
+          "findings": "Estado general, hidratación, tono, color, peso y signos de ictericia según variante."
+        },
+        {
+          "maneuver": "Observación de mamada y mamas",
+          "findings": "Postura, agarre, dolor, pezones y transferencia; no comprimir ni causar dolor adicional."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. La madre puede sentir culpa o fracaso; escuchar y ofrecer ayuda práctica sin imponer una única decisión.",
+      "patient_knowledge": "Cree que el llanto siempre significa hambre y que dar fórmula resolverá el dolor o la falta de leche."
+    },
+    "expected": {
+      "diagnosis": "Dificultad de lactancia con necesidad de evaluar técnica y transferencia, manteniendo vigilancia de hidratación y crecimiento del lactante.",
+      "differentials": [
+        "Agarre ineficaz",
+        "Percepción normal de tomas frecuentes",
+        "Baja transferencia real",
+        "Frenillo u otra causa según examen",
+        "Mastitis si dolor focal y síntomas sistémicos"
+      ],
+      "checklist": [
+        {
+          "id": "historia",
+          "domain": "Anamnesis",
+          "item": "Explora dolor, tomas, suplementos, parto y apoyo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "hidratacion",
+          "domain": "Seguridad",
+          "item": "Evalúa rechazo, letargo, diuresis, ictericia y peso.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "madre",
+          "domain": "Anamnesis",
+          "item": "Revisa síntomas maternos, fármacos, salud mental y descanso.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "lactante",
+          "domain": "Examen físico",
+          "item": "Evalúa estado general, hidratación, tono y crecimiento.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "mamada",
+          "domain": "Examen físico",
+          "item": "Observa postura, agarre y transferencia sin invadir.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan",
+          "domain": "Manejo",
+          "item": "Corrige técnica y ofrece apoyo de lactancia.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "no_suplemento",
+          "domain": "Manejo",
+          "item": "Evita fórmula o remedios automáticos sin evaluar indicación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda control precoz y signos de urgencia del binomio.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Evaluar al binomio, observar la mamada y apoyar técnica y transferencia, con control precoz de peso e hidratación.",
+        "studies": [
+          "Peso y evaluación clínica; laboratorio por ictericia, deshidratación u otra sospecha, no de rutina."
+        ],
+        "treatment": [
+          "Ajustar postura y agarre, ofrecer tomas eficaces y manejar dolor/pezones.",
+          "Suplementar solo si existe indicación clínica y con plan para mantener producción; derivar a consulta de lactancia."
+        ],
+        "education": [
+          "Explicar tomas frecuentes normales, señales de transferencia, diuresis y apoyo doméstico."
+        ],
+        "follow_up": [
+          "Control precoz de peso, alimentación, hidratación y bienestar materno."
+        ],
+        "referral": [
+          "Urgencia por letargo, rechazo, deshidratación o compromiso general; especialidad de lactancia/mastitis según hallazgos."
+        ]
+      },
+      "teaching_points": [
+        "La percepción de poca leche no equivale a baja producción: se evalúa transferencia y crecimiento.",
+        "El apoyo eficaz incluye a la madre, no solo el peso del lactante."
+      ]
+    },
+    "variants": [
+      {
+        "id": "dolor_agarre",
+        "label": "Dolor y grietas por agarre ineficaz",
+        "overrides": {
+          "patient": {
+            "name": "Antonia Belén Ruiz",
+            "age": 0,
+            "gender": "Femenino",
+            "occupation": "Lactante de 3 semanas",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Francisca",
+            "attitude": "Dolorida y culpable, considera cambiar a fórmula.",
+            "opening": "Amamantar me duele demasiado y tengo grietas. Mi hija pide pecho a cada rato y siento que no le alcanza."
+          },
+          "public": {
+            "context": "Lactante de 3 semanas con peso recuperándose, pañales adecuados y madre con dolor por agarre superficial."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres semanas de vida, tomas cada 1–2 horas y madre con dolor desde el inicio.",
+              "associated_symptoms": "Grietas dolorosas, bebé se duerme al pecho y despierta al retirarla.",
+              "past_history": "Nacida de término, perdió 8% y ya está subiendo; ictericia leve en mejoría.",
+              "medications_allergies": "Lactancia exclusiva, una mamadera ayer ofrecida por abuela; sin fármacos maternos.",
+              "family_social": "Madre primeriza, pareja colabora, abuela presiona por fórmula.",
+              "function": "Seis pañales húmedos al día, activa al despertar y buen tono.",
+              "red_flags": "Sin fiebre, letargo, rechazo, signos de deshidratación ni ictericia progresiva."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta ayuda para agarre y plan sin fórmula mientras evalúa peso.",
+            "patient_knowledge": "Cree que dolor intenso es parte normal inevitable de amamantar.",
+            "physical_exam": [
+              {
+                "maneuver": "Lactante",
+                "findings": "Vigil, hidratada, ictericia leve escleral, peso en recuperación."
+              },
+              {
+                "maneuver": "Mamada y mamas",
+                "findings": "Agarre superficial y dolor al inicio, pezón con grieta; deglución audible tras ajuste."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "suplemento",
+        "label": "Suplementación iniciada por percepción de poca leche",
+        "overrides": {
+          "patient": {
+            "name": "Mateo Ignacio Flores",
+            "age": 0,
+            "gender": "Masculino",
+            "occupation": "Lactante de 2 meses",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Carolina",
+            "attitude": "Quiere mantener lactancia, pero su familia insiste en aumentar fórmula.",
+            "opening": "Desde que le damos mamadera toma menos pecho. Mi guagua llora y todos dicen que mi leche es poca."
+          },
+          "public": {
+            "context": "Lactante de 2 meses, crecimiento conservado, suplemento reciente de fórmula y menor frecuencia al pecho."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos meses, llanto vespertino y tomas frecuentes, fórmula añadida hace una semana por presión familiar.",
+              "associated_symptoms": "Menor interés por pecho tras mamadera, sin vómitos ni diarrea.",
+              "past_history": "Nacido de término, peso y desarrollo adecuados, vacunas al día.",
+              "medications_allergies": "Fórmula 2–3 veces al día y lactancia; madre toma té para aumentar leche.",
+              "family_social": "Vive con familia extensa, poco espacio para madre, pareja apoya lactancia.",
+              "function": "Pañales adecuados y crecimiento en curva; buen contacto e interacción.",
+              "red_flags": "Sin rechazo completo, letargo, deshidratación o falla de medro."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta plan para reducir interferencias sin culpabilizar a la familia.",
+            "patient_knowledge": "Cree que el llanto vespertino demuestra leche insuficiente.",
+            "physical_exam": [
+              {
+                "maneuver": "Lactante",
+                "findings": "Activo, hidratado, peso y talla en trayectoria previa."
+              },
+              {
+                "maneuver": "Mamada y mamas",
+                "findings": "Agarre correcto, transferencia presente; madre sin dolor ni signos de mastitis."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ped_desarrollo_psicomotor_alerta",
+    "title": "Alerta de lenguaje o desarrollo en control infantil",
+    "topic": "Pediatría",
+    "subtopic": "Evaluación del desarrollo psicomotor y derivación oportuna",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "desarrollo psicomotor",
+      "EEDP",
+      "TEPSI",
+      "lenguaje"
+    ],
+    "setting": "Control de salud infantil en CESFAM",
+    "summary": "Cuidador o equipo detecta posible retraso del lenguaje/desarrollo. Se debe revisar trayectoria, regresión, audición y contexto, aplicar instrumentos y derivar sin esperas innecesarias.",
+    "sources": [
+      {
+        "title": "Evaluación del componente de Desarrollo Psicomotor del sistema Chile Crece Contigo",
+        "file": "presentación Niño Sano/Evaluación-del-componente-de-desarrollo-psicomotor-del-sistema-Chile-Crece-Contigo.pdf",
+        "locator": "Tabla de contenido, página 3: desarrollo psicomotor, flujo en CESFAM y rol del cuidador"
+      },
+      {
+        "title": "Norma Técnica para la Supervisión de Salud de Niños y Niñas de 0 a 9 años en APS",
+        "file": "entrenador_ecoe/data/references/Norma-Tecnica-Supervision-Salud-Ninos-0-a-9-APS.pdf",
+        "locator": "Apartados de evaluación del desarrollo psicomotor, instrumentos y derivación en controles por edad"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre, padre o cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Explore hitos, preocupación familiar y evolución longitudinal.",
+        "Pregunte por regresión, audición, visión y entorno.",
+        "Aplique el instrumento correspondiente a la edad.",
+        "Acuerde derivación y apoyo sin etiquetar ni tranquilizar falsamente."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Preocupación por lenguaje, interacción, motricidad o aprendizaje detectada por cuidador, sala cuna o control de salud.",
+        "associated_symptoms": "Puede haber pocas palabras, no seguir instrucciones, escasa imitación, dificultad motora o pérdida de habilidades.",
+        "past_history": "Embarazo, parto, prematurez, audición, hospitalizaciones y controles previos del desarrollo.",
+        "medications_allergies": "Medicamentos, suplementos y terapias actuales; evaluar otitis e instrumentos previos.",
+        "family_social": "Estimulación, pantallas, asistencia a jardín, idiomas del hogar, apoyo y condiciones sociales.",
+        "function": "Impacto en comunicación, juego, autonomía y participación familiar/escolar.",
+        "red_flags": "Regresión, crisis, compromiso motor agudo, negligencia o ausencia total de respuesta requieren evaluación prioritaria."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general y crecimiento",
+          "findings": "Crecimiento según curva, estado general conservado, sin signos de enfermedad aguda."
+        },
+        {
+          "maneuver": "Desarrollo y observación",
+          "findings": "Observar interacción, juego, lenguaje, motricidad y respuesta al nombre; audición/visión según disponibilidad."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. El cuidador alterna preocupación y esperanza de que 'se le pase'; necesita información clara y plan concreto.",
+      "patient_knowledge": "Cree que todo niño habla a cualquier edad o que una pantalla puede enseñar lenguaje sin interacción."
+    },
+    "expected": {
+      "diagnosis": "Alerta del desarrollo psicomotor/lenguaje que requiere evaluación estandarizada, estudio de factores asociados y derivación oportuna.",
+      "differentials": [
+        "Variación del desarrollo",
+        "Hipoacusia",
+        "Trastorno del espectro autista",
+        "Trastorno específico del lenguaje",
+        "Déficit de estimulación o condición neurológica"
+      ],
+      "checklist": [
+        {
+          "id": "hitos",
+          "domain": "Anamnesis",
+          "item": "Reconstruye hitos y compara con trayectoria e instrumentos previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "regresion",
+          "domain": "Seguridad",
+          "item": "Pregunta explícitamente por pérdida de habilidades y crisis.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "sensorial",
+          "domain": "Anamnesis",
+          "item": "Explora audición, visión, otitis y respuesta a estímulos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "contexto",
+          "domain": "Anamnesis",
+          "item": "Evalúa juego, interacción, pantallas, idiomas y protección.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "observacion",
+          "domain": "Examen físico",
+          "item": "Observa lenguaje, motricidad, juego e interacción y examina causas asociadas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "instrumento",
+          "domain": "Diagnóstico",
+          "item": "Aplica EEDP/TEPSI u otro instrumento según edad y norma.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "deriva",
+          "domain": "Manejo",
+          "item": "Deriva por alteración o regresión sin esperar que simplemente madure.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "apoyo",
+          "domain": "Seguimiento",
+          "item": "Acuerda estimulación, coordinación y control del proceso.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Alerta del desarrollo: confirmar con instrumento según edad, evaluar audición/visión y derivar oportunamente con apoyo a la familia.",
+        "studies": [
+          "Audiometría/evaluación sensorial y estudios dirigidos según hallazgos; no neuroimagen rutinaria."
+        ],
+        "treatment": [
+          "Aplicar instrumento y activar apoyo al desarrollo o especialidad según resultado.",
+          "Promover interacción, juego y comunicación cotidiana mientras se espera evaluación."
+        ],
+        "education": [
+          "Explicar que derivar no etiqueta ni confirma diagnóstico definitivo y que la regresión siempre requiere evaluación."
+        ],
+        "follow_up": [
+          "Registrar derivación, coordinar con sala cuna/escuela y controlar acceso y evolución."
+        ],
+        "referral": [
+          "Evaluación prioritaria por regresión, déficit confirmado o preocupación persistente; urgencia si deterioro agudo o crisis."
+        ]
+      },
+      "teaching_points": [
+        "La regresión de habilidades es una alarma y nunca debe observarse pasivamente.",
+        "La derivación oportuna y el apoyo familiar pueden iniciarse antes de un diagnóstico definitivo."
+      ]
+    },
+    "variants": [
+      {
+        "id": "lenguaje_18_meses",
+        "label": "Pocas palabras a los 18 meses",
+        "overrides": {
+          "patient": {
+            "name": "Catalina Isabel Núñez",
+            "age": 1,
+            "gender": "Femenino",
+            "occupation": "Asiste a sala cuna",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Verónica",
+            "attitude": "Preocupada, pero su familia dice que su hermano habló tarde.",
+            "opening": "Tiene 18 meses y solo dice dos palabras. No sé si esperar o pedir una evaluación."
+          },
+          "public": {
+            "context": "Niña de 18 meses con dos palabras, buena interacción y sin regresión. Requiere EEDP y evaluación auditiva."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "A los 18 meses dice dos palabras y señala para pedir; trayectoria motora normal.",
+              "associated_symptoms": "Juega con madre, imita acciones y entiende instrucciones simples; sin pérdida de habilidades.",
+              "past_history": "Nacida de término, otitis repetidas el último año, sin hospitalizaciones.",
+              "medications_allergies": "Sin fármacos actuales ni terapia previa; vacunas al día.",
+              "family_social": "Sala cuna de mediodía, pantalla una hora diaria, hogar monolingüe.",
+              "function": "Se comunica con gestos y mirada, pero frustración al no hacerse entender.",
+              "red_flags": "Sin regresión, crisis, alteración motora aguda o negligencia."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta evaluación al distinguir apoyo temprano de etiquetar.",
+            "patient_knowledge": "Cree que si mira y juega no es necesario evaluar lenguaje ni audición.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Crecimiento normal, oídos sin otitis actual, marcha independiente."
+              },
+              {
+                "maneuver": "Desarrollo observado",
+                "findings": "Contacto ocular y juego compartido presentes, dos palabras y señalamiento; EEDP pendiente de completar."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "regresion",
+        "label": "Pérdida de palabras previamente adquiridas",
+        "overrides": {
+          "patient": {
+            "name": "Tomás Alejandro Mora",
+            "age": 2,
+            "gender": "Masculino",
+            "occupation": "No asiste a sala cuna",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su padre, Andrés",
+            "attitude": "Muy angustiado, busca respuesta inmediata y teme autismo.",
+            "opening": "A los dos años decía unas diez palabras y hace un mes dejó de decirlas. Antes también respondía mejor a su nombre."
+          },
+          "public": {
+            "context": "Regresión del lenguaje y respuesta social en niño de 2 años. Requiere evaluación médica prioritaria y estudio del desarrollo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Hasta los 23 meses usaba diez palabras y saludaba; en el último mes dejó de usarlas y responde menos.",
+              "associated_symptoms": "Menor juego compartido, sin crisis presenciadas ni debilidad aguda.",
+              "past_history": "Nacido de término, audición neonatal informada normal, sin controles recientes.",
+              "medications_allergies": "Sin fármacos ni terapias; no enfermedad aguda actual.",
+              "family_social": "En casa con abuela, mucha pantalla desde que cambió rutina, padres trabajan.",
+              "function": "Menor comunicación y juego social respecto de su propio basal.",
+              "red_flags": "Regresión documentada: derivación prioritaria, no esperar próximo control anual."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Validar preocupación y explicar pasos sin confirmar diagnóstico en la primera consulta.",
+            "patient_knowledge": "El padre cree que retirar pantallas basta para revertir cualquier regresión.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Crecimiento estable, sin signos de infección ni déficit motor agudo."
+              },
+              {
+                "maneuver": "Desarrollo observado",
+                "findings": "Contacto ocular fluctuante, no usa palabras durante evaluación, camina y manipula objetos."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

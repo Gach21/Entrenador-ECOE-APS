@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ecoe/case_schema.json",
+  "title": "Caso clínico ECOE APS",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "topic",
+    "subtopic",
+    "difficulty",
+    "duration_minutes",
+    "tags",
+    "setting",
+    "summary",
+    "sources",
+    "patient",
+    "public",
+    "confidential",
+    "expected",
+    "variants"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "title": {"type": "string", "minLength": 5},
+    "topic": {"type": "string", "minLength": 3},
+    "subtopic": {"type": "string", "minLength": 3},
+    "difficulty": {"enum": ["Básico", "Intermedio", "Avanzado"]},
+    "duration_minutes": {"type": "integer", "minimum": 5, "maximum": 20},
+    "tags": {
+      "type": "array",
+      "minItems": 2,
+      "items": {"type": "string"},
+      "uniqueItems": true
+    },
+    "setting": {"type": "string", "minLength": 3},
+    "summary": {"type": "string", "minLength": 10},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "file", "locator"],
+        "additionalProperties": false,
+        "properties": {
+          "title": {"type": "string"},
+          "file": {"type": "string"},
+          "locator": {"type": "string"}
+        }
+      }
+    },
+    "patient": {
+      "type": "object",
+      "required": ["name", "age", "gender", "occupation", "voice", "interviewee", "attitude", "opening"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string"},
+        "age": {"type": "integer", "minimum": 0, "maximum": 110},
+        "gender": {"type": "string"},
+        "occupation": {"type": "string"},
+        "voice": {"enum": ["es-CL-CatalinaNeural", "es-CL-LorenzoNeural"]},
+        "interviewee": {"type": "string"},
+        "attitude": {"type": "string"},
+        "opening": {"type": "string"}
+      }
+    },
+    "public": {
+      "type": "object",
+      "required": ["context", "candidate_instructions", "tasks"],
+      "additionalProperties": false,
+      "properties": {
+        "context": {"type": "string"},
+        "candidate_instructions": {"type": "string"},
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "confidential": {
+      "type": "object",
+      "required": ["history", "physical_exam", "communication", "patient_knowledge"],
+      "additionalProperties": false,
+      "properties": {
+        "history": {
+          "type": "object",
+          "minProperties": 5,
+          "additionalProperties": {"type": ["string", "array", "object"]}
+        },
+        "physical_exam": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["maneuver", "findings"],
+            "additionalProperties": false,
+            "properties": {
+              "maneuver": {"type": "string"},
+              "findings": {"type": "string"}
+            }
+          }
+        },
+        "communication": {"type": "string"},
+        "patient_knowledge": {"type": "string"}
+      }
+    },
+    "expected": {
+      "type": "object",
+      "required": ["diagnosis", "differentials", "checklist", "model_answer", "teaching_points"],
+      "additionalProperties": false,
+      "properties": {
+        "diagnosis": {"type": "string"},
+        "differentials": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string"}
+        },
+        "checklist": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 14,
+          "items": {
+            "type": "object",
+            "required": ["id", "domain", "item", "points", "critical"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+              "domain": {"enum": ["Anamnesis", "Comunicación", "Examen físico", "Diagnóstico", "Manejo", "Seguridad", "Seguimiento"]},
+              "item": {"type": "string"},
+              "points": {"type": "integer", "minimum": 1, "maximum": 2},
+              "critical": {"type": "boolean"}
+            }
+          }
+        },
+        "model_answer": {
+          "type": "object",
+          "required": ["summary", "studies", "treatment", "education", "follow_up", "referral"],
+          "additionalProperties": false,
+          "properties": {
+            "summary": {"type": "string"},
+            "studies": {"type": "array", "items": {"type": "string"}},
+            "treatment": {"type": "array", "items": {"type": "string"}},
+            "education": {"type": "array", "items": {"type": "string"}},
+            "follow_up": {"type": "array", "items": {"type": "string"}},
+            "referral": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "teaching_points": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "overrides"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "label": {"type": "string"},
+          "overrides": {
+            "type": "object",
+            "minProperties": 3,
+            "properties": {
+              "summary": {"type": "string"},
+              "patient": {"type": "object"},
+              "public": {"type": "object"},
+              "confidential": {"type": "object"},
+              "expected": {"type": "object"}
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

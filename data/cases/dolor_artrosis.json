@@ -1,0 +1,2181 @@
+[
+  {
+    "id": "rodilla_inicial_ges",
+    "title": "Dolor mecánico de rodilla en una primera evaluación ambulatoria",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Artrosis de rodilla sintomática inicial en grupo etario GES",
+    "difficulty": "Básico",
+    "duration_minutes": 12,
+    "tags": [
+      "rodilla",
+      "diagnóstico clínico",
+      "GES 41",
+      "ejercicio",
+      "APS"
+    ],
+    "setting": "Consulta de morbilidad en CESFAM",
+    "summary": "Primera consulta por dolor mecánico de rodilla, con necesidad de confirmar criterios clínicos, pesquisar alarmas, medir función e iniciar manejo integral sin estudios innecesarios.",
+    "sources": [
+      {
+        "title": "Artrosis de Cadera y Rodilla en Atención Primaria (GES N°41: ≥55 años)",
+        "file": "Control 2/artrosis/output_estudio/Resumen_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Sección 4: Anamnesis y Criterios Diagnósticos Generales (APS / GES), Examen Físico y Semiología y Clasificación Funcional; sección 5: Estrategia Diagnóstica; sección 6: Canasta de Prestaciones GES, Tratamiento No Farmacológico y Tratamiento Farmacológico Escalonado."
+      },
+      {
+        "title": "Autoevaluación Clínica: Artrosis de Cadera y Rodilla en APS (GES N°41)",
+        "file": "Control 2/artrosis/output_estudio/Autoevaluacion_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Viñetas Clínicas, Caso 1; Pauta de Respuestas y Justificación, Caso 1."
+      }
+    ],
+    "patient": {
+      "name": "Marta Eliana Rojas",
+      "age": 62,
+      "gender": "Femenino",
+      "occupation": "Vendedora de feria, permanece de pie y carga cajones durante su jornada",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "Paciente",
+      "attitude": "Colaboradora y práctica; teme perder su puesto de trabajo, pero está dispuesta a cambiar hábitos si el plan es concreto.",
+      "opening": "Me duele la rodilla derecha al caminar y subir escaleras, y ya me está complicando para trabajar."
+    },
+    "public": {
+      "context": "Consulta ambulatoria por dolor de rodilla de evolución progresiva que limita las actividades cotidianas y laborales. No se dispone de exámenes recientes.",
+      "candidate_instructions": "Realice una evaluación centrada en la persona, determine la hipótesis diagnóstica y acuerde un plan inicial seguro y resolutivo en APS. No asuma que toda imagen es indispensable.",
+      "tasks": [
+        "Caracterice el dolor, su evolución, los factores mecánicos y los tratamientos ya utilizados.",
+        "Explore función, comorbilidades, riesgos farmacológicos, contexto psicosocial y signos de alarma.",
+        "Realice un examen dirigido de ambas rodillas y de la marcha.",
+        "Explique la hipótesis, el grado de limitación y la utilidad o no de estudios iniciales.",
+        "Acuerde tratamiento no farmacológico, analgesia segura y seguimiento con criterios de respuesta."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "presentacion": "Gonalgia derecha de cuatro meses, de inicio insidioso y progresivo. Aumenta al subir escaleras, caminar con carga y levantarse de una silla; disminuye con reposo. Refiere rigidez matinal de quince minutos y dolor al inicio de la marcha que cede con movimiento suave.",
+        "impacto_funcional": "Las molestias ocurren menos de la mitad del tiempo, pero interfieren con las compras y con transportar la mercadería. Duerme bien salvo después de jornadas de carga. Es independiente para sus actividades básicas; ha reducido las caminatas por temor a dañar la articulación.",
+        "antecedentes": [
+          "Sobrepeso",
+          "Sin traumatismos ni cirugías de rodilla",
+          "Sin enfermedad renal, hepática, gastrointestinal ni cardiovascular conocida",
+          "Sin antecedentes de artritis inflamatoria"
+        ],
+        "farmacos_y_alergias": [
+          "Ha usado paracetamol de manera ocasional con alivio parcial",
+          "No usa antiinflamatorios, opioides ni suplementos articulares",
+          "Sin alergias conocidas"
+        ],
+        "riesgos_y_habitos": "No consume alcohol en exceso ni tabaco. Su trabajo implica carga repetida y prolongada; come lo que alcanza entre ventas y desea apoyo para modificarlo.",
+        "psicosocial_y_salud_mental": "Vive con su pareja, quien puede ayudarla temporalmente con la carga. Presenta kinesiofobia y preocupación económica, sin desesperanza, ideación suicida ni síntomas depresivos relevantes.",
+        "banderas_rojas": [
+          "Niega fiebre y escalofríos",
+          "Sin eritema ni calor local persistente",
+          "Sin derrame a tensión, bloqueo, inestabilidad, parestesias ni paresias",
+          "Sin dolor severo atípico ni pérdida inexplicada de movilidad"
+        ]
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Observación de marcha y transferencia desde silla",
+          "findings": "Marcha antálgica leve; se incorpora con apoyo de una mano, sin inestabilidad."
+        },
+        {
+          "maneuver": "Inspección y palpación comparativa de rodillas",
+          "findings": "Rodilla derecha con leve engrosamiento óseo y sensibilidad en márgenes articulares, sin eritema ni aumento de temperatura local."
+        },
+        {
+          "maneuver": "Flexoextensión activa y pasiva",
+          "findings": "Arco levemente limitado por dolor al final de la flexión, con crepitación ósea; no hay bloqueo."
+        },
+        {
+          "maneuver": "Evaluación de derrame y estabilidad",
+          "findings": "Sin derrame a tensión ni inestabilidad ligamentaria."
+        },
+        {
+          "maneuver": "Evaluación de cuádriceps y sensibilidad distal",
+          "findings": "Discreta debilidad de cuádriceps derecho por desuso; sensibilidad distal conservada."
+        }
+      ],
+      "communication": "Entrega los antecedentes de forma gradual. Si solo preguntan por imágenes, responde que quiere saber si realmente las necesita. Valida que reconozcan su temor a empeorar y que propongan mantenerse activa con adaptaciones, no reposo absoluto.",
+      "patient_knowledge": "Cree que el dolor significa que el cartílago se está rompiendo con cada paso y que una radiografía debe decidir todo el tratamiento. Ha oído publicidad de glucosamina y condroitina."
+    },
+    "expected": {
+      "diagnosis": "Artrosis de rodilla derecha sintomática, grado funcional 2, con criterios clínicos suficientes y sin banderas rojas; paciente dentro del grupo etario de GES N°41.",
+      "differentials": [
+        "Artritis inflamatoria o séptica, menos probable por ausencia de rigidez prolongada, inflamación intensa y síntomas sistémicos.",
+        "Lesión meniscal o ligamentaria, a descartar si aparecen bloqueo, inestabilidad o antecedente traumático.",
+        "Patología periarticular o dolor referido de cadera o columna si el examen de rodilla no explica el cuadro."
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_dolor",
+          "domain": "Anamnesis",
+          "item": "Precisa inicio insidioso, duración, patrón mecánico, rigidez breve, irradiación y tratamientos previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "evalua_funcion",
+          "domain": "Anamnesis",
+          "item": "Explora actividades básicas, trabajo, marcha, escaleras, sueño y porcentaje aproximado del tiempo con molestias para clasificar función.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "pesquisa_alarmas",
+          "domain": "Seguridad",
+          "item": "Pesquisa fiebre, calor o eritema persistente, derrame importante, trauma, bloqueo, inestabilidad y déficit neurológico.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "evalua_contexto",
+          "domain": "Anamnesis",
+          "item": "Evalúa comorbilidades, fármacos, riesgo hepático, renal, gastrointestinal y cardiovascular, además de carga laboral y kinesiofobia.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "examen_comparativo",
+          "domain": "Examen físico",
+          "item": "Compara ambas rodillas, movilidad, crepitación, sensibilidad ósea, temperatura, derrame, estabilidad, cuádriceps y marcha.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_funcional",
+          "domain": "Diagnóstico",
+          "item": "Reconoce criterios clínicos de artrosis, establece el grado funcional y evita exigir radiografía o resonancia de rutina en esta primera consulta.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan_ejercicio",
+          "domain": "Manejo",
+          "item": "Acuerda educación, ejercicio terapéutico de fortalecimiento y adaptación de cargas, con derivación a RBC; evita reposo prolongado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "manejo_peso",
+          "domain": "Manejo",
+          "item": "Si existe sobrepeso u obesidad, propone apoyo nutricional con meta mínima de reducción de peso de al menos 5%.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "analgesia_segura",
+          "domain": "Manejo",
+          "item": "Individualiza analgesia según comorbilidades, explicita el esquema MINSAL/GES elegido y desaconseja automedicación crónica con AINEs y suplementos no recomendados.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "seguimiento_ges",
+          "domain": "Seguimiento",
+          "item": "Acuerda control a las 4–6 semanas con doble criterio de respuesta y organiza seguimiento GES mínimo anual con controles médicos, de enfermería y RBC.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion_compartida",
+          "domain": "Comunicación",
+          "item": "Explica con lenguaje no alarmista, valida el temor al movimiento y verifica comprensión y metas funcionales prioritarias.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "El patrón mecánico, la rigidez matinal menor de 30 minutos y los hallazgos de engrosamiento óseo, sensibilidad y crepitación sin calor local permiten confirmar clínicamente artrosis de rodilla. La interferencia con actividades y molestias menos de la mitad del tiempo corresponde a grado funcional 2. Se activa manejo GES N°41 por edad y enfermedad leve o moderada, sin retrasarlo por imágenes.",
+        "studies": [
+          "No solicitar radiografía ni resonancia de rutina: hay criterios clínicos suficientes y no existen banderas rojas, trauma ni duda diagnóstica relevante.",
+          "Si no hay respuesta adecuada tras 4–6 semanas, reevaluar y solicitar radiografía bilateral de rodillas de pie AP y lateral soportando peso, más axial de rótulas.",
+          "Laboratorio solo si aparecen elementos que sugieran artritis inflamatoria o infecciosa."
+        ],
+        "treatment": [
+          "Educación estructurada, protección articular y distribución de cargas, manteniendo actividad cotidiana con pausas y adaptaciones laborales.",
+          "Ejercicio terapéutico de fortalecimiento de extremidades inferiores, especialmente cuádriceps, complementado con actividad aeróbica y neuromotora según tolerancia; derivar a RBC.",
+          "Por sobrepeso, coordinar apoyo nutricional y plan de alimentación con meta mínima de reducción de peso de al menos 5%.",
+          "Siguiendo explícitamente MINSAL/GES para artrosis, considerar paracetamol 1 g VO cada 8 horas, máximo 4 g/día, tras confirmar ausencia de daño hepático y otros riesgos; no indicarlo de forma automática si cambian esas condiciones.",
+          "No iniciar AINEs no coxibs como primera línea crónica. Explicar que las guías internacionales priorizan AINEs tópicos u orales, lo que constituye una discrepancia con MINSAL/GES, y evitar combinar ambos enfoques como si fueran una única recomendación.",
+          "Desaconsejar glucosamina, condroitina, diacereína e insaponificables de palta y soya; no indicar ácido hialurónico ni infiltraciones de rutina."
+        ],
+        "education": [
+          "El ejercicio dosificado es tratamiento y no equivale a desgastar más la articulación; ajustar la carga si el dolor posterior a la actividad persiste más de 2 horas.",
+          "El objetivo es disminuir dolor y recuperar participación laboral y cotidiana, no depender de una imagen para decidir toda la conducta.",
+          "Consultar de manera preferente por fiebre, calor o eritema persistente, derrame importante, bloqueo, inestabilidad, hormigueos o pérdida de fuerza."
+        ],
+        "follow_up": [
+          "Iniciar tratamiento dentro de las 24 horas desde la confirmación diagnóstica en el marco GES.",
+          "Reevaluar a las 4–6 semanas la adherencia, la función y el dolor: respuesta mínima exige mejorar al menos una categoría funcional y reducir al menos 20% el dolor.",
+          "Mantener seguimiento mínimo anual con al menos 2 controles médicos, al menos 2 controles de enfermería y derivación a RBC."
+        ],
+        "referral": [
+          "Derivación a RBC para evaluación kinésica y plan individual o grupal; apoyo nutricional por sobrepeso.",
+          "Considerar evaluación por especialista si fracasa el tratamiento conservador, persiste el dolor pese a terapia adecuada, surge duda diagnóstica o aparece enfermedad avanzada; no derivar a cirugía en esta primera consulta."
+        ]
+      },
+      "teaching_points": [
+        "En una primera consulta con criterios clínicos suficientes y sin alarmas, la radiografía no es obligatoria para iniciar manejo.",
+        "Los grados funcionales 2 y 3 son la población de artrosis leve o moderada cubierta por GES N°41 en personas de 55 años y más.",
+        "MINSAL/GES prioriza paracetamol para artrosis, mientras guías internacionales priorizan AINEs: la discrepancia debe reconocerse y la prescripción individualizarse."
+      ]
+    },
+    "variants": [
+      {
+        "id": "carga_laboral_grado3",
+        "label": "Trabajador con alta carga física y mayor interferencia funcional",
+        "overrides": {
+          "summary": "Trabajador con dolor mecánico de rodilla, molestias más de la mitad del tiempo y dificultad para tareas de carga; requiere clasificar grado funcional 3 y adaptar el trabajo sin inmovilizar.",
+          "patient": {
+            "name": "Luis Alberto Cifuentes",
+            "age": 58,
+            "gender": "Masculino",
+            "occupation": "Operario de bodega, con levantamiento repetido de bultos y desplazamientos prolongados",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Paciente",
+            "attitude": "Reservado al inicio y preocupado por una eventual licencia; se abre si se exploran alternativas laborales realistas.",
+            "opening": "La rodilla izquierda me molesta casi toda la jornada y ya no puedo cargar como antes, pero no quiero faltar al trabajo."
+          },
+          "public": {
+            "context": "Consulta de morbilidad por dolor progresivo de rodilla que interfiere con un trabajo físicamente exigente. El paciente desea mantenerse laboralmente activo.",
+            "candidate_instructions": "Evalúe el patrón del dolor y su repercusión funcional, descarte alarmas y formule un plan ambulatorio que considere la carga laboral y las preferencias del paciente.",
+            "tasks": [
+              "Determine cronología, patrón mecánico, rigidez y respuesta a medidas previas.",
+              "Cuantifique la interferencia temporal y las tareas que ya no logra realizar.",
+              "Examine rodillas, fuerza y marcha, buscando signos inflamatorios, mecánicos y neurológicos de alarma.",
+              "Justifique el diagnóstico clínico, el grado funcional y la necesidad o no de imágenes.",
+              "Acuerde ejercicio, adaptación laboral, analgesia segura y evaluación de respuesta en APS."
+            ]
+          },
+          "confidential": {
+            "history": {
+              "presentacion": "Dolor en rodilla izquierda de seis meses, progresivo y sin trauma. Aumenta al levantar bultos, agacharse y usar escaleras; mejora con reposo. Rigidez matinal breve, menor de 30 minutos, y dolor al iniciar la marcha.",
+              "impacto_funcional": "Molestias más de la mitad del tiempo con alteración parcial de actividades: necesita ayuda para los bultos y ha dejado de jugar con sus nietos. Se mantiene independiente en actividades básicas, pero usa baranda y teme caer.",
+              "antecedentes": [
+                "Hipertensión controlada",
+                "Sobrepeso",
+                "Sin enfermedad renal conocida",
+                "Sin antecedente de úlcera, sangrado digestivo ni enfermedad hepática"
+              ],
+              "farmacos_y_alergias": [
+                "Enalapril 10 mg cada 12 horas",
+                "Ibuprofeno ocasional por cuenta propia, sin asociar otro AINE",
+                "Sin alergias conocidas"
+              ],
+              "riesgos_y_habitos": "Alta carga biomecánica laboral y pocas pausas. No fuma; alcohol solo ocasional. Desconoce la interacción entre AINEs y su antihipertensivo.",
+              "psicosocial_y_salud_mental": "Sostiene económicamente el hogar y rechaza una licencia prolongada. Hay frustración y kinesiofobia, sin ideación suicida ni desesperanza. Su supervisor podría reasignar temporalmente tareas.",
+              "banderas_rojas": [
+                "Sin fiebre, eritema ni calor persistente",
+                "Sin bloqueo, inestabilidad ni derrame a tensión",
+                "Sin parestesias ni paresias",
+                "Sin dolor nocturno progresivo ni baja de peso"
+              ]
+            },
+            "physical_exam": [
+              {
+                "maneuver": "Marcha y uso de escalón",
+                "findings": "Marcha antálgica y dificultad al descender el escalón, con apoyo de baranda."
+              },
+              {
+                "maneuver": "Inspección y palpación bilateral",
+                "findings": "Engrosamiento óseo y sensibilidad de márgenes en rodilla izquierda, sin eritema ni aumento de temperatura."
+              },
+              {
+                "maneuver": "Movilidad activa y pasiva",
+                "findings": "Flexión dolorosa con crepitación, sin bloqueo verdadero."
+              },
+              {
+                "maneuver": "Derrame y ligamentos",
+                "findings": "Sin derrame importante; estabilidad conservada."
+              },
+              {
+                "maneuver": "Fuerza de cuádriceps y examen neurológico distal",
+                "findings": "Debilidad leve por dolor y desuso, sin déficit sensitivo ni paresia."
+              }
+            ],
+            "communication": "Minimiza la limitación hasta que se pregunta por tareas concretas. No desea que se le ordene reposo absoluto. Pide explicaciones breves sobre cómo volver a cargar con seguridad y por qué no debe seguir usando ibuprofeno por su cuenta.",
+            "patient_knowledge": "Piensa que aguantar el dolor demuestra fortaleza y que pedir ayuda lo dejará sin empleo. Cree que una resonancia mostraría exactamente cuánto puede cargar."
+          },
+          "expected": {
+            "diagnosis": "Artrosis de rodilla izquierda, grado funcional 3, en paciente de 58 años con criterios clínicos y sin banderas rojas; corresponde manejo GES N°41 y adaptación de carga.",
+            "model_answer": {
+              "summary": "La presentación mecánica, la rigidez breve y el examen sin inflamación intensa confirman artrosis de rodilla. Las molestias más del 50% del tiempo con alteración parcial de actividades clasifican grado funcional 3, todavía dentro del manejo médico GES N°41. Se priorizan ejercicio/RBC, apoyo nutricional, analgesia MINSAL/GES segura y adaptación laboral, sin exigir resonancia."
+            }
+          }
+        }
+      },
+      {
+        "id": "cuidadora_temor_movimiento",
+        "label": "Cuidadora con sobrecarga familiar y temor al ejercicio",
+        "overrides": {
+          "summary": "Mujer con dolor mecánico de rodilla y restricción de su rol de cuidadora; el desafío es construir un plan funcional factible, abordar el temor al movimiento y evitar medicalización innecesaria.",
+          "patient": {
+            "name": "Rosa Alicia Paredes",
+            "age": 64,
+            "gender": "Femenino",
+            "occupation": "Trabajadora de casa particular actualmente sin empleo remunerado; cuida a su madre y a dos nietos",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Paciente, entrevistada a solas con su consentimiento",
+            "attitude": "Ansiosa y apurada; agradece que se considere su tiempo disponible y se le ofrezcan alternativas simples.",
+            "opening": "La rodilla me duele al hacer los quehaceres, pero no tengo tiempo para hacer largos tratamientos ni para quedarme en cama."
+          },
+          "public": {
+            "context": "Consulta por dolor persistente de rodilla asociado a los quehaceres y al cuidado de familiares. Existe preocupación por el tiempo y la accesibilidad del tratamiento.",
+            "candidate_instructions": "Realice una evaluación integral y acuerde un plan de APS clínicamente seguro y viable en el contexto de cuidados, evitando tanto el abandono como la medicalización.",
+            "tasks": [
+              "Explore el dolor, las tareas que lo desencadenan y el efecto sobre los roles familiares.",
+              "Investigue comorbilidades, medicamentos, apoyos, salud mental y banderas rojas.",
+              "Examine la articulación y la función durante actividades simuladas.",
+              "Explique el diagnóstico y la indicación de estudios de forma comprensible.",
+              "Defina un plan de movimiento, autocuidado, analgesia y seguimiento con apoyos concretos."
+            ]
+          },
+          "confidential": {
+            "history": {
+              "presentacion": "Dolor en rodilla derecha desde hace cuatro meses, progresivo y relacionado con barrer, subir escaleras y levantarse del suelo. Mejora con descanso breve. Rigidez matinal de quince minutos, sin episodios agudos de inflamación.",
+              "impacto_funcional": "Molestias menos de la mitad del tiempo, pero ha dejado de acompañar a su madre a controles cuando hay escaleras. Mantiene actividades básicas propias y de terceros con pausas. Ha suspendido caminatas por miedo a aumentar el daño.",
+              "antecedentes": [
+                "Obesidad",
+                "Dislipidemia",
+                "Sin enfermedad renal, hepática o gastrointestinal conocida",
+                "Sin trauma ni cirugía articular"
+              ],
+              "farmacos_y_alergias": [
+                "Tratamiento habitual para dislipidemia según registro del CESFAM",
+                "Paracetamol ocasional",
+                "No usa AINEs ni opioides",
+                "Sin alergias conocidas"
+              ],
+              "riesgos_y_habitos": "Alimentación irregular por cuidados, escaso tiempo para actividad física y acceso cercano a una plaza. No consume alcohol ni tabaco.",
+              "psicosocial_y_salud_mental": "Sobrecarga de cuidadora y culpa al pedir ayuda. Cuenta con una hermana dispuesta a turnarse. Niega ideación suicida, pero refiere agotamiento y temor a no poder seguir cuidando.",
+              "banderas_rojas": [
+                "Sin fiebre ni compromiso sistémico",
+                "Sin calor, eritema ni derrame a tensión",
+                "Sin bloqueo, inestabilidad ni déficit neurológico",
+                "Sin pérdida de peso ni dolor atípico"
+              ]
+            },
+            "physical_exam": [
+              {
+                "maneuver": "Levantarse de silla y marcha",
+                "findings": "Se levanta lentamente con dolor, luego marcha con apoyo completo y sin inestabilidad."
+              },
+              {
+                "maneuver": "Inspección y temperatura local",
+                "findings": "Leve engrosamiento óseo, sin eritema ni aumento de temperatura."
+              },
+              {
+                "maneuver": "Palpación de márgenes y partes blandas",
+                "findings": "Sensibilidad ósea femorotibial, sin dolor periarticular que explique todo el cuadro."
+              },
+              {
+                "maneuver": "Flexoextensión",
+                "findings": "Crepitación y limitación leve al final de flexión, sin bloqueo."
+              },
+              {
+                "maneuver": "Derrame, estabilidad y fuerza",
+                "findings": "Sin derrame importante ni inestabilidad; cuádriceps discretamente débil."
+              }
+            ],
+            "communication": "Interrumpe para señalar que no podrá asistir a demasiadas sesiones. Responde mejor si se acuerda una rutina domiciliaria además de RBC y se involucra a su hermana solo con permiso. No menciona espontáneamente su agotamiento.",
+            "patient_knowledge": "Cree que ejercicio y cuidado de familiares son incompatibles y que el reposo absoluto protege la rodilla. Piensa que bajar de peso exige productos costosos."
+          },
+          "expected": {
+            "model_answer": {
+              "summary": "Los criterios clínicos son de artrosis de rodilla grado funcional 2 en el grupo etario GES N°41. El plan conserva educación, ejercicio/RBC, meta de peso de al menos 5% y analgesia MINSAL/GES individualizada, pero adapta horarios, distribuye las tareas de cuidado y aborda explícitamente la kinesiofobia y la sobrecarga familiar."
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "artrosis_cadera_inicial",
+    "title": "Dolor inguinal progresivo que limita calzarse y subir escaleras",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Artrosis de cadera sintomática inicial en grupo etario GES",
+    "difficulty": "Básico",
+    "duration_minutes": 12,
+    "tags": [
+      "cadera",
+      "dolor inguinal",
+      "GES 41",
+      "ejercicio",
+      "APS"
+    ],
+    "setting": "Consulta de morbilidad en CESFAM",
+    "summary": "Persona mayor de 55 años con dolor inguinal mecánico y limitación funcional. Debe confirmarse clínicamente la artrosis, descartarse banderas rojas e iniciar manejo integral sin exigir imágenes en la primera consulta.",
+    "sources": [
+      {
+        "title": "Artrosis de cadera y rodilla en APS (GES N°41: ≥55 años)",
+        "file": "Control 2/artrosis/output_estudio/Resumen_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Sección 4 anamnesis, examen físico y clasificación funcional; sección 5 criterios ACR y proyecciones; sección 6 canasta GES, tratamiento no farmacológico y farmacológico; sección 6 criterios de derivación"
+      },
+      {
+        "title": "Autoevaluación clínica de artrosis de cadera y rodilla",
+        "file": "Control 2/artrosis/output_estudio/Autoevaluacion_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Viñeta de cadera y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor inguinal, su patrón mecánico y la limitación funcional.",
+        "Examine cadera, marcha y signos de alarma; formule el grado funcional.",
+        "Justifique el diagnóstico clínico y la necesidad o no de radiografía inicial.",
+        "Acuerde ejercicio, analgesia segura, apoyo nutricional y seguimiento GES."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor inguinal de inicio insidioso y progresivo, que aumenta al caminar, subir escaleras, calzarse o estar sentado mucho rato.",
+        "associated_symptoms": "Rigidez matinal breve, dolor al inicio de la marcha y limitación para rotar la cadera; sin dolor en reposo.",
+        "past_history": "Sin traumatismo, cirugía de cadera ni artritis inflamatoria conocida.",
+        "medications_allergies": "Paracetamol ocasional con alivio parcial; sin AINEs crónicos ni alergias.",
+        "family_social": "Sobrepeso y trabajo con carga o bipedestación prolongada; no tabaquismo relevante.",
+        "function": "Ha dejado de caminar largas distancias y requiere apoyo en escaleras; mantiene autocuidado básico.",
+        "red_flags": "Niega fiebre, pérdida de peso, dolor nocturno intenso, traumatismo reciente o imposibilidad súbita de cargar."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Marcha y transferencias",
+          "findings": "Marcha antálgica con apoyo de baranda al bajar escaleras; se levanta con lentitud."
+        },
+        {
+          "maneuver": "Movilidad de cadera",
+          "findings": "Rotación interna limitada y dolorosa, flexión algo reducida; dolor inguinal al final del arco."
+        },
+        {
+          "maneuver": "Palpación y fuerza",
+          "findings": "Sin eritema ni calor; fuerza conservada, sensibilidad distal normal, sin signos radiculares."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Teme que el dolor signifique que necesita prótesis y que deba dejar de trabajar. Responde bien a un plan gradual y concreto.",
+      "patient_knowledge": "Cree que solo una radiografía puede decir si tiene artrosis y que el ejercicio desgastará más la cadera. Pregunta por glucosamina."
+    },
+    "expected": {
+      "diagnosis": "Artrosis de cadera sintomática, grado funcional 2, con criterios clínicos y sin banderas rojas; corresponde manejo GES N°41 en APS.",
+      "differentials": [
+        "Síndrome peritrocantérico o tendinopatía glútea",
+        "Dolor referido lumbar",
+        "Necrosis avascular de cadera",
+        "Artritis inflamatoria o séptica"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_dolor",
+          "domain": "Anamnesis",
+          "item": "Precisa localización inguinal, inicio insidioso, patrón mecánico, rigidez breve y evolución.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "funcion",
+          "domain": "Anamnesis",
+          "item": "Explora calzarse, subir escaleras, sentarse prolongado, marcha y porcentaje de tiempo con molestias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarmas",
+          "domain": "Seguridad",
+          "item": "Pesquisa fiebre, pérdida de peso, dolor nocturno, trauma, impotencia funcional súbita y signos neurológicos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen_cadera",
+          "domain": "Examen físico",
+          "item": "Evalúa rotación interna, flexión, dolor inguinal, marcha y fuerza; compara con el lado sano.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_clinico",
+          "domain": "Diagnóstico",
+          "item": "Aplica criterios clínicos de artrosis y clasifica el grado funcional sin exigir radiografía inicial.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "imagen_dirigida",
+          "domain": "Diagnóstico",
+          "item": "Explica que la radiografía se reserva para duda, trauma, derrame, mala respuesta o derivación.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "ejercicio",
+          "domain": "Manejo",
+          "item": "Indica ejercicio terapéutico, fortalecimiento y adaptación de cargas; deriva a RBC y evita reposo absoluto.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "analgesia",
+          "domain": "Manejo",
+          "item": "Individualiza paracetamol como primera línea MINSAL/GES y evita AINEs crónicos o suplementos sin evidencia.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "peso",
+          "domain": "Manejo",
+          "item": "Propone apoyo nutricional y meta de reducción de peso de al menos 5% si hay sobrepeso.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Acuerda control a las 4–6 semanas con criterios de respuesta y seguimiento GES anual.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Explica sin alarmismo, corrige creencias sobre el ejercicio y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Artrosis de cadera clínica en APS: confirmar patrón mecánico y limitación de rotación interna, clasificar función, iniciar educación, ejercicio/RBC, control de peso y analgesia segura; radiografía solo si está indicada.",
+        "studies": [
+          "No solicitar radiografía de rutina en la primera consulta si el diagnóstico clínico es claro y no hay alarmas.",
+          "Si no hay respuesta a 4–6 semanas o se deriva, solicitar pelvis AP y proyecciones de cadera.",
+          "Laboratorio solo para descartar artritis inflamatoria o infecciosa."
+        ],
+        "treatment": [
+          "Educación estructurada, protección articular y adaptación de cargas.",
+          "Ejercicio terapéutico de fortalecimiento y derivación a RBC.",
+          "Paracetamol 1 g cada 8 horas, máximo 4 g/día, tras evaluar riesgo hepático.",
+          "AINE tópico u oral solo en pulsos cortos y según riesgo; no usar crónicamente de entrada.",
+          "Apoyo nutricional con meta de al menos 5% de reducción de peso."
+        ],
+        "education": [
+          "El ejercicio es tratamiento y no acelera el desgaste.",
+          "Consultar por fiebre, dolor nocturno progresivo, traumatismo o pérdida de fuerza."
+        ],
+        "follow_up": [
+          "Control a las 4–6 semanas: mejoría de al menos una categoría funcional y 20% del dolor.",
+          "Seguimiento GES anual con controles médicos, de enfermería y RBC."
+        ],
+        "referral": [
+          "Derivar si fracasa el tratamiento conservador, hay duda diagnóstica, dolor refractario, grado funcional 4 o artrosis avanzada."
+        ]
+      },
+      "teaching_points": [
+        "El dolor inguinal con rotación interna limitada es típico de artrosis de cadera.",
+        "La radiografía no es obligatoria en la primera consulta si el cuadro es clínicamente claro.",
+        "El tratamiento nuclear es educación, ejercicio y control de peso; la analgesia es complementaria."
+      ]
+    },
+    "variants": [
+      {
+        "id": "mujer_sesenta_y_tres",
+        "label": "Mujer de 63 años que trabaja de pie",
+        "overrides": {
+          "patient": {
+            "name": "Silvia Elena Paredes",
+            "age": 63,
+            "gender": "Femenino",
+            "occupation": "Cajera de supermercado, bipedestación prolongada",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Silvia",
+            "attitude": "Preocupada por mantener su trabajo; pide una radiografía para 'saber qué tiene'.",
+            "opening": "Me duele la ingle al caminar y no puedo calzarme bien. En el trabajo tengo que estar parada todo el día."
+          },
+          "public": {
+            "context": "Dolor inguinal derecho de cinco meses, mecánico, con rotación interna limitada y molestias menos de la mitad del tiempo. Sin banderas rojas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Cinco meses de dolor inguinal derecho progresivo, que aumenta al caminar y subir escaleras.",
+              "associated_symptoms": "Rigidez matinal de diez minutos; dolor al inicio de la marcha que cede con movimiento suave.",
+              "past_history": "Sin trauma ni cirugía; sin artritis conocida.",
+              "medications_allergies": "Paracetamol ocasional; sin alergias.",
+              "family_social": "Sobrepeso; trabajo de pie y carga ocasional de cajas. No fuma.",
+              "function": "Ha reducido caminatas y usa baranda; mantiene su trabajo con esfuerzo.",
+              "red_flags": "Sin fiebre, baja de peso, dolor nocturno ni pérdida de fuerza."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se tranquiliza cuando se le explica que no necesita una imagen inmediata para empezar el tratamiento."
+          }
+        }
+      },
+      {
+        "id": "hombre_sesenta_y_nueve",
+        "label": "Hombre de 69 años con limitación para calzarse",
+        "overrides": {
+          "patient": {
+            "name": "Hernán Patricio Cáceres",
+            "age": 69,
+            "gender": "Masculino",
+            "occupation": "Jubilado, realiza compras y trámites",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Hernán",
+            "attitude": "Práctico y algo escéptico; cree que 'a su edad' el dolor es normal y que no vale la pena moverse.",
+            "opening": "No puedo ponerme los zapatos ni cortarme las uñas del pie derecho. Me duele la ingle, pero ya tengo 69 años."
+          },
+          "public": {
+            "context": "Artrosis de cadera derecha con limitación funcional moderada. Molestias menos de la mitad del tiempo, sin signos de alarma ni enfermedad renal."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de dolor inguinal derecho con dificultad para calzarse y entrar al auto.",
+              "associated_symptoms": "Rigidez matinal breve y dolor al estar sentado más de 30 minutos.",
+              "past_history": "Hipertensión controlada; sin trauma ni artritis inflamatoria.",
+              "medications_allergies": "Losartán; paracetamol ocasional. Sin alergias.",
+              "family_social": "Vive con su esposa; camina al almacén y hace trámites. No fuma.",
+              "function": "Ha dejado de jugar con sus nietos por dolor; se mantiene independiente.",
+              "red_flags": "Sin fiebre, baja de peso, dolor en reposo ni déficit neurológico."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Acepta el ejercicio si se le plantea como una forma de recuperar autonomía y no como un deporte."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "artrosis_rodilla_avanzada",
+    "title": "Rodilla con dolor casi permanente y limitación completa",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Artrosis de rodilla avanzada con criterio de derivación",
+    "difficulty": "Avanzado",
+    "duration_minutes": 12,
+    "tags": [
+      "rodilla",
+      "grado funcional 4",
+      "GES 41",
+      "derivación TMT",
+      "cirugía"
+    ],
+    "setting": "Consulta de morbilidad o control crónico en CESFAM",
+    "summary": "Persona mayor con artrosis de rodilla avanzada, dolor casi constante e impedimento funcional. El desafío es reconocer el grado 4, optimizar el manejo y derivar oportunamente sin prometer cirugía.",
+    "sources": [
+      {
+        "title": "Artrosis de cadera y rodilla en APS (GES N°41: ≥55 años)",
+        "file": "Control 2/artrosis/output_estudio/Resumen_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Sección 4 clasificación funcional; sección 5 criterios radiológicos; sección 6 tratamiento y criterios de derivación; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de artrosis de cadera y rodilla",
+        "file": "Control 2/artrosis/output_estudio/Autoevaluacion_Artrosis_Cadera_y_Rodilla_APS.md",
+        "locator": "Viñeta de artrosis avanzada y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona y su cuidador",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor, la funcionalidad y el impacto en la vida diaria.",
+        "Examine la rodilla, la marcha y descarte banderas rojas.",
+        "Reconozca el grado funcional 4 y la necesidad de imagen y derivación.",
+        "Optimice analgesia, comorbilidades y expectativas mientras espera evaluación."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor de rodilla de años de evolución, ahora casi permanente y con impedimento para actividades diarias.",
+        "associated_symptoms": "Rigidez, crepitación, aumento de volumen y dificultad para caminar distancias cortas.",
+        "past_history": "Artrosis conocida o sospechada; revisar cirugías, infiltraciones y tratamientos previos.",
+        "medications_allergies": "Registrar AINEs, opioides, paracetamol, anticoagulantes y riesgo gastrointestinal o renal.",
+        "family_social": "Evaluar apoyo familiar, vivienda, acceso a rehabilitación y expectativas sobre la cirugía.",
+        "function": "Molestias más del 95% del tiempo con impedimento completo de actividades; requiere ayuda.",
+        "red_flags": "Buscar fiebre, calor, derrame a tensión, bloqueo, inestabilidad, pérdida de peso o dolor nocturno atípico."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Marcha y transferencias",
+          "findings": "Marcha muy lenta con apoyo; no puede arrodillarse ni levantarse sin ayuda."
+        },
+        {
+          "maneuver": "Rodilla",
+          "findings": "Engrosamiento óseo marcado, crepitación intensa, flexión limitada y dolor al final del arco; sin calor ni eritema."
+        },
+        {
+          "maneuver": "Estabilidad y neurovascular",
+          "findings": "Sin inestabilidad ligamentaria mayor ni déficit distal; derrame leve."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Está desesperanzada y cree que 'ya no hay nada que hacer'. Responde mejor si se le explican opciones reales y se evita prometer una operación.",
+      "patient_knowledge": "Cree que la única solución es una prótesis y que mientras no la operen no vale la pena moverse. Usa ibuprofeno casi todos los días sin control."
+    },
+    "expected": {
+      "diagnosis": "Artrosis de rodilla avanzada, grado funcional 4, con criterio de derivación a traumatología; requiere confirmación radiológica, optimización del manejo y evaluación de riesgo quirúrgico.",
+      "differentials": [
+        "Artritis inflamatoria",
+        "Artritis séptica",
+        "Lesión meniscal o ligamentaria",
+        "Dolor referido de cadera",
+        "Fractura por insuficiencia"
+      ],
+      "checklist": [
+        {
+          "id": "funcion_grado4",
+          "domain": "Anamnesis",
+          "item": "Documenta molestias >95% del tiempo e impedimento completo de actividades diarias.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "alarmas",
+          "domain": "Seguridad",
+          "item": "Pesquisa fiebre, calor, derrame a tensión, bloqueo, inestabilidad y pérdida de peso.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa marcha, movilidad, crepitación, derrame, estabilidad y déficit neurovascular.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "imagen",
+          "domain": "Diagnóstico",
+          "item": "Solicita radiografía bilateral de rodillas de pie AP y lateral más axial de rótulas antes de derivar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "derivacion",
+          "domain": "Seguimiento",
+          "item": "Deriva a traumatología/TMT por enfermedad avanzada y fracaso del manejo conservador.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "analgesia_segura",
+          "domain": "Manejo",
+          "item": "Revisa AINEs crónicos, riesgo gastrointestinal, renal y cardiovascular; ajusta analgesia.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "ejercicio_adaptado",
+          "domain": "Manejo",
+          "item": "Mantiene ejercicio adaptado, fortalecimiento y rehabilitación sin reposo absoluto.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "peso_comorbilidad",
+          "domain": "Manejo",
+          "item": "Optimiza peso y comorbilidades para reducir riesgo quirúrgico y mejorar función.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "expectativas",
+          "domain": "Comunicación",
+          "item": "Explica que la derivación no garantiza cirugía y que el manejo conservador sigue siendo importante.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, signos de alarma y continuidad mientras espera evaluación.",
+          "points": 2,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Artrosis de rodilla avanzada grado 4: confirmar con radiografía, descartar alarmas, optimizar analgesia y comorbilidades, mantener rehabilitación y derivar a traumatología sin prometer cirugía.",
+        "studies": [
+          "Radiografía bilateral de rodillas de pie AP y lateral, más axial de rótulas.",
+          "Laboratorio si se sospecha artritis inflamatoria o se planifica cirugía.",
+          "Evaluación preoperatoria según comorbilidades si se deriva."
+        ],
+        "treatment": [
+          "Paracetamol y analgesia escalonada según riesgo; evitar AINEs crónicos.",
+          "Ejercicio adaptado y rehabilitación; ayudas técnicas si corresponde.",
+          "Optimización de peso, presión arterial, diabetes y otros riesgos."
+        ],
+        "education": [
+          "Explicar que la derivación es para evaluar opciones, no una garantía de prótesis.",
+          "Mantener actividad adaptada y consultar por signos de infección o trombosis."
+        ],
+        "follow_up": [
+          "Control en APS mientras espera evaluación; reevaluar dolor y función.",
+          "Coordinar derivación y apoyo nutricional o de rehabilitación."
+        ],
+        "referral": [
+          "Derivar a traumatología/TMT por grado funcional 4, artrosis avanzada, fracaso conservador o duda diagnóstica."
+        ]
+      },
+      "teaching_points": [
+        "Grado funcional 4 implica impedimento completo y obliga a evaluar derivación.",
+        "La derivación no reemplaza el manejo conservador ni garantiza cirugía.",
+        "Revisar siempre AINEs crónicos y riesgo gastrointestinal/renal en el adulto mayor."
+      ]
+    },
+    "variants": [
+      {
+        "id": "mujer_setenta_y_uno",
+        "label": "Mujer de 71 años con gonartrosis grave",
+        "overrides": {
+          "patient": {
+            "name": "Elba Rosa Contreras",
+            "age": 71,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa jubilada",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Elba y su hija",
+            "attitude": "Desesperanzada y con dolor; su hija la ayuda en casi todo y teme dejarla sola.",
+            "opening": "Ya no puedo caminar ni ir al baño sola. La rodilla me duele todo el día y tomo ibuprofeno para poder moverme."
+          },
+          "public": {
+            "context": "Gonartrosis derecha avanzada, grado funcional 4, con dolor casi permanente. Usa AINEs sin control y tiene hipertensión."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor de rodilla derecha de diez años, ahora constante y con imposibilidad de caminar distancias cortas.",
+              "associated_symptoms": "Rigidez y crepitación; necesita ayuda para vestirse y bañarse.",
+              "past_history": "Hipertensión y obesidad; sin cirugía articular previa.",
+              "medications_allergies": "Ibuprofeno casi diario por cuenta propia, enalapril y paracetamol ocasional.",
+              "family_social": "Vive con su hija, que es cuidadora principal; departamento con escaleras.",
+              "function": "Molestias >95% del tiempo; usa bastón y evita salir.",
+              "red_flags": "Sin fiebre, calor local, pérdida de peso ni dolor nocturno de reciente aparición."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Agradece que se revise el ibuprofeno y que se le explique el proceso de derivación sin falsas esperanzas."
+          }
+        }
+      },
+      {
+        "id": "hombre_sesenta_y_seis",
+        "label": "Hombre de 66 años con obesidad y gonartrosis",
+        "overrides": {
+          "patient": {
+            "name": "Germán Alberto Riquelme",
+            "age": 66,
+            "gender": "Masculino",
+            "occupation": "Jubilado, ex guardia de seguridad",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Germán",
+            "attitude": "Impaciente y exigente; quiere operarse cuanto antes y rechaza esperar rehabilitación.",
+            "opening": "Quiero que me operen la rodilla. No puedo ni caminar dos cuadras y los remedios ya no me hacen nada."
+          },
+          "public": {
+            "context": "Gonartrosis bilateral avanzada, peor a derecha, grado funcional 4. Obesidad y diabetes tipo 2; necesita derivación y optimización preoperatoria."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor bilateral de rodillas de varios años, con empeoramiento progresivo y limitación completa.",
+              "associated_symptoms": "Crepitación, rigidez y dificultad para levantarse; usa bastón.",
+              "past_history": "Diabetes tipo 2, obesidad e hipertensión; sin cirugías previas.",
+              "medications_allergies": "Metformina, enalapril y naproxeno ocasional; sin alergias.",
+              "family_social": "Vive con su esposa; hijo lo ayuda con trámites. No fuma.",
+              "function": "Ha dejado de caminar y subir escaleras; depende de otros para compras.",
+              "red_flags": "Sin fiebre, derrame a tensión, bloqueo ni pérdida de peso."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se frustra si solo se le habla de esperar; necesita un plan concreto y expectativas claras sobre la derivación."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lumbago_cronico_primario",
+    "title": "Dolor lumbar de larga data sin signos de alarma",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Lumbago crónico primario inespecífico",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "lumbago",
+      "dolor crónico",
+      "STarT Back",
+      "ejercicio",
+      "banderas rojas"
+    ],
+    "setting": "Consulta de morbilidad o control de dolor crónico en CESFAM",
+    "summary": "Adulto con dolor lumbar de más de tres meses, sin radiculopatía ni banderas rojas. El desafío es evitar imágenes y opioides rutinarios, y abordar el componente biopsicosocial.",
+    "sources": [
+      {
+        "title": "Manejo del dolor crónico no oncológico en APS (MINSAL 2021)",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 2 definición y epidemiología; sección 4 anamnesis, banderas rojas y escalas; sección 5 estudio dirigido; sección 6 manejo multimodal y farmacología; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de dolor crónico",
+        "file": "Control 2/Dolor crónico/output_estudio/Autoevaluacion_Dolor_Cronico_APS.md",
+        "locator": "Viñeta de lumbago crónico y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor, la funcionalidad y los factores psicosociales.",
+        "Pesquise banderas rojas y signos de radiculopatía.",
+        "Estratifique el riesgo de cronificación y explique el uso dirigido de imágenes.",
+        "Acuerde un plan multimodal con metas funcionales y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor lumbar de más de 12 semanas, de carácter mecánico, sin traumatismo significativo.",
+        "associated_symptoms": "Puede irradiarse a glúteo o muslo, pero sin déficit neurológico progresivo.",
+        "past_history": "Descartar cáncer, infección, fractura, osteoporosis y cirugía previa.",
+        "medications_allergies": "Registrar AINEs, opioides, relajantes musculares y anticoagulantes.",
+        "family_social": "Evaluar trabajo, carga física, sueño, ánimo, catastrofismo y apoyo social.",
+        "function": "El dolor limita actividades y trabajo, pero la persona mantiene marcha y autocuidado.",
+        "red_flags": "Buscar fiebre, pérdida de peso, dolor nocturno, déficit motor, retención urinaria o anestesia en silla de montar."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Marcha y columna",
+          "findings": "Marcha conservada; lordosis mantenida, movilidad lumbar limitada por dolor, sin deformidad aguda."
+        },
+        {
+          "maneuver": "Palpación y fuerza",
+          "findings": "Dolor paravertebral difuso; fuerza y reflejos conservados; sin déficit sensitivo delimitado."
+        },
+        {
+          "maneuver": "Banderas rojas",
+          "findings": "Sin dolor a la percusión ósea, sin fiebre, sin masas y sin signos de cauda equina."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Está frustrado porque 'nada le quita el dolor' y teme que el movimiento lo dañe. Responde bien si se valida su experiencia y se le dan metas pequeñas.",
+      "patient_knowledge": "Cree que necesita una resonancia para saber qué tiene y que el reposo es la mejor forma de proteger la espalda. Ha pensado que un opioide sería la solución."
+    },
+    "expected": {
+      "diagnosis": "Lumbago crónico primario inespecífico, sin radiculopatía ni banderas rojas; requiere educación, ejercicio, abordaje biopsicosocial y uso prudente de fármacos.",
+      "differentials": [
+        "Lumbociática o radiculopatía",
+        "Fractura vertebral por osteoporosis",
+        "Infección o neoplasia espinal",
+        "Espondiloartritis",
+        "Dolor miofascial"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_dolor",
+          "domain": "Anamnesis",
+          "item": "Precisa inicio, duración >12 semanas, irradiación, factores moduladores y tratamientos previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "banderas_rojas",
+          "domain": "Seguridad",
+          "item": "Pesquisa fiebre, pérdida de peso, trauma, cáncer, osteoporosis, déficit motor y signos de cauda equina.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "radiculopatia",
+          "domain": "Examen físico",
+          "item": "Evalúa fuerza, sensibilidad, reflejos y maniobras de irritación radicular.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "imagen_dirigida",
+          "domain": "Diagnóstico",
+          "item": "Explica que la imagen no es rutinaria sin banderas rojas ni radiculopatía progresiva.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "riesgo_cronificacion",
+          "domain": "Diagnóstico",
+          "item": "Aplica o considera STarT Back y evalúa ánimo, catastrofismo, sueño y factores laborales.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "educacion",
+          "domain": "Manejo",
+          "item": "Entrega educación en neurociencia del dolor y desmiente el reposo prolongado.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "ejercicio",
+          "domain": "Manejo",
+          "item": "Prescribe ejercicio gradual y actividad física, con metas funcionales y derivación a rehabilitación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "farmacos",
+          "domain": "Manejo",
+          "item": "Evita opioides y TENS rutinarios; usa paracetamol o AINE en pulsos cortos según riesgo.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "salud_mental",
+          "domain": "Manejo",
+          "item": "Pesquisa depresión y riesgo suicida, y coordina apoyo psicológico si corresponde.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, metas de función y criterios de derivación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Escucha sin minimizar, evita estigmatizar y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Lumbago crónico primario: descartar banderas rojas y radiculopatía, evitar imágenes y opioides rutinarios, educar, prescribir ejercicio gradual y abordar factores biopsicosociales con seguimiento.",
+        "studies": [
+          "No solicitar imágenes de rutina sin banderas rojas, radiculopatía progresiva o sospecha específica.",
+          "Laboratorio solo si hay sospecha inflamatoria, infecciosa o metabólica.",
+          "Resonancia si hay déficit neurológico progresivo, cauda equina o duda diagnóstica."
+        ],
+        "treatment": [
+          "Educación estructurada y activación gradual; evitar reposo prolongado.",
+          "Ejercicio aeróbico y de fortalecimiento según tolerancia; derivación a rehabilitación.",
+          "Paracetamol o AINE en dosis mínima y por menos de 7 días si no hay contraindicación.",
+          "Evitar opioides, relajantes musculares y TENS como estrategia rutinaria."
+        ],
+        "education": [
+          "El dolor no siempre refleja daño estructural y el movimiento es seguro y terapéutico.",
+          "Explicar la regla de las 2 horas y la importancia de retomar actividades."
+        ],
+        "follow_up": [
+          "Control en 2–4 semanas con metas funcionales y revisión de riesgo.",
+          "Reevaluar diagnóstico y salud mental si no hay mejoría."
+        ],
+        "referral": [
+          "Derivar si hay banderas rojas, radiculopatía progresiva, cauda equina, fracaso del manejo o riesgo suicida."
+        ]
+      },
+      "teaching_points": [
+        "El lumbago crónico primario no requiere imágenes de rutina.",
+        "La OMS recomienda en contra de opioides, antidepresivos y TENS rutinarios en lumbago crónico primario.",
+        "El ejercicio y la educación son pilares; el reposo prolongado empeora el pronóstico."
+      ]
+    },
+    "variants": [
+      {
+        "id": "cuarenta_y_cinco",
+        "label": "Trabajador de 45 años con lumbago y temor al movimiento",
+        "overrides": {
+          "patient": {
+            "name": "Cristian Andrés Muñoz",
+            "age": 45,
+            "gender": "Masculino",
+            "occupation": "Operario de bodega",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Cristian",
+            "attitude": "Frustrado y temeroso; cree que si se mueve quedará paralítico y pide una resonancia.",
+            "opening": "Llevo cuatro meses con dolor en la espalda. Ya no levanto peso y tengo miedo de quedar inválido. Quiero una resonancia."
+          },
+          "public": {
+            "context": "Lumbago crónico mecánico de cuatro meses, sin irradiación ni déficit. Trabajo con carga y catastrofismo; sin banderas rojas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor lumbar difuso de cuatro meses, que aumenta con carga y mejora con reposo; sin irradiación clara.",
+              "associated_symptoms": "Sin parestesias, pérdida de fuerza ni alteración para orinar.",
+              "past_history": "Sin trauma, cáncer, fiebre ni cirugía espinal.",
+              "medications_allergies": "Ibuprofeno ocasional; sin opioides ni anticoagulantes.",
+              "family_social": "Trabajo con levantamiento de cajas; duerme mal y refiere preocupación económica.",
+              "function": "Ha reducido actividad y pide cambios de tarea; camina y se viste solo.",
+              "red_flags": "Sin pérdida de peso, fiebre, dolor nocturno progresivo ni déficit motor."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se tranquiliza cuando se le explica que la imagen no es necesaria y que el movimiento gradual es seguro."
+          }
+        }
+      },
+      {
+        "id": "cincuenta_y_ocho",
+        "label": "Mujer de 58 años con lumbago y sobrecarga de cuidados",
+        "overrides": {
+          "patient": {
+            "name": "María Teresa Salinas",
+            "age": 58,
+            "gender": "Femenino",
+            "occupation": "Cuidadora de su madre y dueña de casa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia María Teresa",
+            "attitude": "Cansada y resignada; minimiza su dolor porque 'otros dependen de ella'.",
+            "opening": "Me duele la espalda desde hace meses, pero no tengo tiempo para tratarme. Cuido a mi mamá y a mi nieto."
+          },
+          "public": {
+            "context": "Lumbago crónico de ocho meses, sin banderas rojas, con sobrecarga de cuidados y ánimo bajo leve. Necesita un plan realista y pesquisa de salud mental."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de dolor lumbar mecánico, difuso, que aumenta al levantar a su madre.",
+              "associated_symptoms": "Sin irradiación ni déficit; rigidez matinal breve.",
+              "past_history": "Hipertensión; sin osteoporosis conocida ni trauma.",
+              "medications_allergies": "Losartán y paracetamol ocasional; sin AINEs frecuentes.",
+              "family_social": "Cuida a su madre dependiente y a un nieto; poco tiempo para actividad física.",
+              "function": "Ha dejado de caminar por falta de tiempo; se siente agotada.",
+              "red_flags": "Sin fiebre, pérdida de peso, déficit motor ni síntomas de cauda equina; refiere desesperanza leve."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Agradece que se reconozca su sobrecarga y que el plan incluya apoyos concretos, no solo ejercicios."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lumbociatica_neuropatica",
+    "title": "Dolor lumbar que baja por la pierna con hormigueos",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Lumbociática con componente neuropático",
+    "difficulty": "Avanzado",
+    "duration_minutes": 12,
+    "tags": [
+      "lumbociática",
+      "dolor neuropático",
+      "pregabalina",
+      "duloxetina",
+      "banderas rojas"
+    ],
+    "setting": "Consulta de morbilidad en CESFAM",
+    "summary": "Adulto con dolor irradiado a la pierna y parestesias. Debe reconocer el componente neuropático, descartar banderas rojas y elegir un tratamiento seguro según comorbilidades.",
+    "sources": [
+      {
+        "title": "Manejo del dolor crónico no oncológico en APS (MINSAL 2021)",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 3 clasificación del dolor; sección 4 banderas rojas y examen; sección 5 criterios de dolor neuropático; sección 6 farmacología e interacciones; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de dolor crónico",
+        "file": "Control 2/Dolor crónico/output_estudio/Autoevaluacion_Dolor_Cronico_APS.md",
+        "locator": "Viñeta de lumbociática y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice la irradiación, los síntomas sensitivos y la evolución.",
+        "Examine fuerza, sensibilidad, reflejos y descarte cauda equina.",
+        "Diferencie dolor nociceptivo de neuropático y elija fármaco según comorbilidad.",
+        "Acuerde seguimiento y criterios de imagen o derivación."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor lumbar con irradiación a una pierna, de carácter urente o eléctrico, con parestesias.",
+        "associated_symptoms": "Puede haber debilidad leve, cambios de sensibilidad y dolor al toser o estornudar.",
+        "past_history": "Descartar cáncer, infección, fractura, cirugía previa y diabetes.",
+        "medications_allergies": "Registrar AINEs, opioides, antidepresivos, anticonvulsivantes y antihipertensivos.",
+        "family_social": "Evaluar trabajo, carga física, sueño y factores psicosociales.",
+        "function": "El dolor limita marcha y trabajo; la fuerza puede estar levemente reducida.",
+        "red_flags": "Buscar déficit motor progresivo, anestesia en silla de montar, retención urinaria, fiebre o pérdida de peso."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Marcha y columna",
+          "findings": "Marcha algo antálgica; movilidad lumbar limitada, sin deformidad aguda."
+        },
+        {
+          "maneuver": "Examen neurológico",
+          "findings": "Hipoestesia en territorio L5, fuerza 4/5 en dorsiflexión y reflejo aquiliano conservado; sin déficit progresivo."
+        },
+        {
+          "maneuver": "Banderas rojas",
+          "findings": "Sin fiebre, pérdida de peso, dolor nocturno intenso, retención urinaria ni anestesia en silla de montar."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Está preocupado por quedar con una pierna 'dormida' para siempre. Responde bien si se le explica qué síntomas son de alarma y cuáles no.",
+      "patient_knowledge": "Cree que el hormigueo significa que un nervio está cortado y que necesita cirugía urgente. Toma ibuprofeno a diario y ha pensado pedir tramadol."
+    },
+    "expected": {
+      "diagnosis": "Lumbociática con componente neuropático, sin criterios de cauda equina ni déficit progresivo; requiere tratamiento multimodal y seguimiento.",
+      "differentials": [
+        "Radiculopatía por hernia discal",
+        "Estenosis lumbar",
+        "Neuropatía diabética",
+        "Tumor o infección espinal",
+        "Dolor miofascial referido"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_neuropatico",
+          "domain": "Anamnesis",
+          "item": "Precisa irradiación, carácter urente/eléctrico, parestesias y distribución neuroanatómica.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "banderas_rojas",
+          "domain": "Seguridad",
+          "item": "Pesquisa cauda equina, déficit progresivo, fiebre, cáncer, trauma y pérdida de peso.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen_neurologico",
+          "domain": "Examen físico",
+          "item": "Evalúa fuerza, sensibilidad, reflejos y marcha; documenta signos negativos delimitados.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_mixto",
+          "domain": "Diagnóstico",
+          "item": "Reconoce un dolor mixto nociceptivo-neuropático y no lo trata como lumbago simple.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "imagen_dirigida",
+          "domain": "Diagnóstico",
+          "item": "Indica imagen solo si hay banderas rojas, déficit progresivo o falta de respuesta.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "farmaco_neuropatico",
+          "domain": "Manejo",
+          "item": "Considera duloxetina o pregabalina según comorbilidad, evitando opioides de rutina.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "interacciones",
+          "domain": "Seguridad",
+          "item": "Revisa IECA, función renal, antidepresivos y riesgo de angioedema o síndrome serotoninérgico.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "rehabilitacion",
+          "domain": "Manejo",
+          "item": "Indica actividad gradual y rehabilitación; evita reposo prolongado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, reevaluación neurológica y criterios de derivación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Explica el origen del hormigueo y el plan sin alarmismo, verificando comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Lumbociática con componente neuropático: documentar territorio y déficit, descartar cauda equina, tratar con duloxetina o pregabalina según comorbilidad, mantener actividad y derivar si progresa.",
+        "studies": [
+          "Resonancia magnética si hay déficit progresivo, cauda equina, banderas rojas o falta de respuesta.",
+          "Laboratorio dirigido si se sospecha causa inflamatoria, infecciosa o metabólica.",
+          "No solicitar imágenes de rutina en un cuadro estable sin alarmas."
+        ],
+        "treatment": [
+          "Duloxetina 30–60 mg/día o pregabalina 150–300 mg/día según perfil y disponibilidad.",
+          "Evitar opioides de rutina; tramadol solo si está indicado y sin contraindicaciones.",
+          "Actividad gradual y rehabilitación; no reposo prolongado.",
+          "AINE en pulso corto si no hay contraindicación."
+        ],
+        "education": [
+          "Explicar que el hormigueo no significa necesariamente daño irreversible.",
+          "Consultar de inmediato por pérdida de fuerza, retención urinaria o anestesia en silla de montar."
+        ],
+        "follow_up": [
+          "Control en 2–4 semanas para respuesta, efectos adversos y examen neurológico.",
+          "Reevaluar si no mejora o si aparece déficit progresivo."
+        ],
+        "referral": [
+          "Derivar a urgencia por cauda equina o déficit motor progresivo; a especialista si persiste pese al tratamiento."
+        ]
+      },
+      "teaching_points": [
+        "Los signos sensoriales negativos delimitados aumentan la certeza de dolor neuropático.",
+        "Pregabalina + IECA aumenta el riesgo de angioedema.",
+        "La cauda equina es una urgencia: retención urinaria, anestesia en silla de montar y déficit bilateral."
+      ]
+    },
+    "variants": [
+      {
+        "id": "cincuenta_y_dos",
+        "label": "Hombre de 52 años con lumbociática L5",
+        "overrides": {
+          "patient": {
+            "name": "Patricio Andrés Venegas",
+            "age": 52,
+            "gender": "Masculino",
+            "occupation": "Chofer de camión",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Patricio",
+            "attitude": "Preocupado por perder su trabajo; insiste en una resonancia y en que le 'descompriman' el nervio.",
+            "opening": "Me duele la espalda y el dolor baja por la pierna. Siento hormigueo en el pie y a veces se me afloja."
+          },
+          "public": {
+            "context": "Lumbociática L5 derecha de seis semanas, con hipoestesia y fuerza 4/5, sin cauda equina. Hipertensión en tratamiento con enalapril."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor lumbar irradiado a cara lateral de pierna y dorso del pie, urente, de seis semanas.",
+              "associated_symptoms": "Hipoestesia y debilidad leve para dorsiflexión; sin retención urinaria.",
+              "past_history": "Hipertensión; sin diabetes ni cirugía espinal.",
+              "medications_allergies": "Enalapril; ibuprofeno ocasional. Sin antidepresivos ni anticonvulsivantes.",
+              "family_social": "Conduce y carga mercadería; ha reducido turnos por dolor.",
+              "function": "Camina con dificultad; no puede cargar peso ni estar sentado mucho tiempo.",
+              "red_flags": "Sin fiebre, pérdida de peso, dolor nocturno progresivo ni anestesia en silla de montar."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Acepta esperar la resonancia si se le explica que no hay déficit progresivo y que el tratamiento puede iniciarse ahora."
+          }
+        }
+      },
+      {
+        "id": "sesenta_y_uno_diabetica",
+        "label": "Mujer de 61 años con diabetes y lumbociática",
+        "overrides": {
+          "patient": {
+            "name": "Ana María Fuentes",
+            "age": 61,
+            "gender": "Femenino",
+            "occupation": "Administradora de condominio",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Ana María",
+            "attitude": "Cuidadosa con sus remedios; pregunta si el nuevo fármaco afectará su azúcar o sus riñones.",
+            "opening": "Tengo dolor que baja por la pierna y ardor en el pie. Soy diabética y no quiero tomar algo que me haga daño."
+          },
+          "public": {
+            "context": "Lumbociática con componente neuropático en paciente con diabetes tipo 2 y ERC leve. Requiere ajuste cuidadoso y descartar neuropatía diabética coexistente."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor lumbar irradiado a pierna derecha de cuatro meses, con ardor y parestesias.",
+              "associated_symptoms": "Sin déficit motor progresivo ni alteración urinaria; glucemias irregulares.",
+              "past_history": "Diabetes tipo 2 e hipertensión; ERC etapa 2–3.",
+              "medications_allergies": "Metformina, enalapril y atorvastatina; sin AINEs frecuentes.",
+              "family_social": "Trabajo de oficina; camina poco y duerme mal por dolor.",
+              "function": "Limitación para caminar distancias largas; mantiene autocuidado.",
+              "red_flags": "Sin fiebre, pérdida de peso, déficit bilateral ni anestesia en silla de montar."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Valora que se revise la función renal y las interacciones antes de indicar un fármaco nuevo."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "fibromialgia",
+    "title": "Dolor generalizado y sueño no reparador en una adulta joven",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Fibromialgia con dolor generalizado crónico",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "fibromialgia",
+      "WPI",
+      "SS",
+      "duloxetina",
+      "ejercicio"
+    ],
+    "setting": "Consulta de morbilidad o control de dolor crónico en CESFAM",
+    "summary": "Mujer con dolor generalizado de meses de evolución, fatiga y mal sueño, sin signos inflamatorios. Debe confirmarse el patrón de fibromialgia, descartarse imitadores y abordarse el componente biopsicosocial.",
+    "sources": [
+      {
+        "title": "Manejo del dolor crónico no oncológico en APS (MINSAL 2021)",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 4 anamnesis y examen; sección 5 criterios WPI/SS; sección 6 manejo multimodal, farmacología y rehabilitación; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de dolor crónico",
+        "file": "Control 2/Dolor crónico/output_estudio/Autoevaluacion_Dolor_Cronico_APS.md",
+        "locator": "Viñeta de fibromialgia y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice la distribución del dolor, la fatiga y el sueño.",
+        "Aplique o interprete los criterios WPI/SS y descarte causas alternativas.",
+        "Pesquise depresión, ansiedad y riesgo suicida.",
+        "Acuerde un plan multimodal con metas funcionales y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor generalizado de más de tres meses, en múltiples regiones, con fatiga y sueño no reparador.",
+        "associated_symptoms": "Puede haber rigidez, cefalea, síntomas intestinales o cognitivos sin signos inflamatorios.",
+        "past_history": "Descartar hipotiroidismo, anemia, polimialgia, artritis inflamatoria y miopatía.",
+        "medications_allergies": "Registrar analgésicos, antidepresivos, benzodiacepinas y opioides.",
+        "family_social": "Evaluar estrés, trabajo, cuidados, trauma y red de apoyo.",
+        "function": "El dolor interfiere con trabajo, sueño y actividad física, sin deformidad articular.",
+        "red_flags": "Buscar pérdida de peso, fiebre, déficit neurológico, síntomas inflamatorios y riesgo suicida."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Examen general",
+          "findings": "Sin fiebre ni pérdida de peso; aspecto cansado, sin signos inflamatorios articulares."
+        },
+        {
+          "maneuver": "Palpación y movilidad",
+          "findings": "Dolor difuso a la palpación, sin sinovitis, deformidad ni limitación objetiva marcada."
+        },
+        {
+          "maneuver": "Examen neurológico y tiroides",
+          "findings": "Fuerza y sensibilidad conservadas; sin bocio ni déficit focal."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se siente no escuchada porque 'los exámenes salen normales'. Responde bien si se valida el dolor y se explica el diagnóstico sin decir que es imaginario.",
+      "patient_knowledge": "Cree que tiene una enfermedad reumatológica no diagnosticada y que necesita más exámenes. Teme que le digan que todo es psicológico."
+    },
+    "expected": {
+      "diagnosis": "Fibromialgia con dolor generalizado crónico, fatiga y sueño no reparador, sin signos inflamatorios; requiere manejo multimodal y pesquisa de comorbilidad mental.",
+      "differentials": [
+        "Hipotiroidismo",
+        "Artritis inflamatoria",
+        "Polimialgia reumática",
+        "Miopatía",
+        "Depresión o trastorno de somatización"
+      ],
+      "checklist": [
+        {
+          "id": "dolor_generalizado",
+          "domain": "Anamnesis",
+          "item": "Caracteriza duración >3 meses, número de regiones y variabilidad del dolor.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "wpi_ss",
+          "domain": "Diagnóstico",
+          "item": "Aplica o interpreta WPI y SS, reconociendo los criterios vigentes y no los tender points aislados.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "imitadores",
+          "domain": "Diagnóstico",
+          "item": "Descarta hipotiroidismo, anemia, artritis inflamatoria, polimialgia y miopatía con estudio dirigido.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "sueno_fatiga",
+          "domain": "Anamnesis",
+          "item": "Explora sueño no reparador, fatiga, rigidez y síntomas cognitivos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "salud_mental",
+          "domain": "Seguridad",
+          "item": "Pesquisa depresión, ansiedad y riesgo suicida de forma directa.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "educacion",
+          "domain": "Manejo",
+          "item": "Explica el diagnóstico sin estigmatizar y sin reducir el dolor a causas psicológicas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "ejercicio",
+          "domain": "Manejo",
+          "item": "Prescribe ejercicio gradual y adaptado, con metas funcionales y derivación a rehabilitación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "farmacos",
+          "domain": "Manejo",
+          "item": "Considera duloxetina o pregabalina según perfil; evita opioides y benzodiacepinas de rutina.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "sueno_tcc",
+          "domain": "Manejo",
+          "item": "Aborda higiene del sueño, TCC, relajación y autocuidado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, evaluación de respuesta y criterios de derivación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Valida el sufrimiento, evita culpabilizar y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Fibromialgia: confirmar dolor generalizado y criterios WPI/SS, descartar imitadores, educar, prescribir ejercicio gradual, abordar sueño y salud mental, y usar duloxetina o pregabalina si corresponde.",
+        "studies": [
+          "Hemograma, TSH, perfil bioquímico y VHS según clínica para descartar imitadores.",
+          "No solicitar exámenes indiscriminados ni imágenes sin indicación.",
+          "Evaluar depresión y riesgo suicida."
+        ],
+        "treatment": [
+          "Educación y validación del dolor; ejercicio aeróbico y de fortalecimiento gradual.",
+          "Duloxetina 30–60 mg/día o pregabalina según perfil y comorbilidad.",
+          "TCC, relajación e higiene del sueño.",
+          "Evitar opioides y benzodiacepinas de rutina."
+        ],
+        "education": [
+          "El dolor es real y el objetivo es recuperar función, no solo eliminar el síntoma.",
+          "El ejercicio debe iniciarse de forma gradual y no debe esperarse a estar sin dolor."
+        ],
+        "follow_up": [
+          "Control en 4 semanas para respuesta, sueño y función.",
+          "Reevaluar diagnóstico y salud mental si no hay mejoría."
+        ],
+        "referral": [
+          "Derivar a reumatología si hay duda diagnóstica o signos inflamatorios; a salud mental si hay depresión grave o riesgo suicida."
+        ]
+      },
+      "teaching_points": [
+        "Los tender points ya no son criterio diagnóstico; se usan WPI y SS.",
+        "El objetivo es funcionalidad y reducción del dolor, no curación completa.",
+        "La fibromialgia no excluye depresión ni riesgo suicida: hay que pesquisarlos."
+      ]
+    },
+    "variants": [
+      {
+        "id": "treinta_y_ocho",
+        "label": "Mujer de 38 años con dolor generalizado",
+        "overrides": {
+          "patient": {
+            "name": "Carolina Paz Espinoza",
+            "age": 38,
+            "gender": "Femenino",
+            "occupation": "Asistente administrativa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Carolina",
+            "attitude": "Frustrada y ansiosa; ha consultado en varios lugares sin diagnóstico y teme que la consideren exagerada.",
+            "opening": "Me duele todo el cuerpo, sobre todo el cuello, los hombros y las piernas. Duermo y amanezco igual de cansada."
+          },
+          "public": {
+            "context": "Dolor generalizado de ocho meses, fatiga y sueño no reparador. WPI 9 y SS 6, sin sinovitis ni signos inflamatorios."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de dolor en cuello, hombros, espalda, caderas y piernas, con variación diaria.",
+              "associated_symptoms": "Fatiga, sueño no reparador y dificultad para concentrarse; sin fiebre ni pérdida de peso.",
+              "past_history": "Sin artritis, hipotiroidismo conocido ni trauma.",
+              "medications_allergies": "Ibuprofeno ocasional y melatonina; sin antidepresivos.",
+              "family_social": "Trabajo sedentario y cuidado de dos hijos; estrés económico.",
+              "function": "Ha reducido ejercicio y actividad social; mantiene trabajo con esfuerzo.",
+              "red_flags": "Sin ideación suicida activa, pero refiere desesperanza intermitente."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Necesita sentirse escuchada; agradece que se le explique que el dolor es real y que hay un plan."
+          }
+        }
+      },
+      {
+        "id": "cincuenta_y_dos",
+        "label": "Mujer de 52 años con fibromialgia y insomnio",
+        "overrides": {
+          "patient": {
+            "name": "Patricia Elena Vidal",
+            "age": 52,
+            "gender": "Femenino",
+            "occupation": "Profesora de enseñanza básica",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Patricia",
+            "attitude": "Metódica y agotada; ha probado múltiples suplementos y quiere 'algo que funcione de verdad'.",
+            "opening": "Desde la menopausia me duele todo y no duermo. Ya probé de todo y nada me ayuda."
+          },
+          "public": {
+            "context": "Dolor generalizado de un año, insomnio y fatiga. WPI 8 y SS 6; sin artritis ni déficit. Síntomas compatibles con fibromialgia y probable depresión leve."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Doce meses de dolor difuso, rigidez matinal leve y sensación de hinchazón sin sinovitis.",
+              "associated_symptoms": "Insomnio de mantención, fatiga y olvidos; sin fiebre ni pérdida de peso.",
+              "past_history": "Hipertensión y menopausia; sin artritis ni hipotiroidismo.",
+              "medications_allergies": "Losartán, paracetamol y suplementos de venta libre; sin antidepresivos.",
+              "family_social": "Trabajo docente exigente; cuida a su madre los fines de semana.",
+              "function": "Ha reducido caminatas y actividades sociales; continúa trabajando.",
+              "red_flags": "Sin ideación suicida actual; refiere tristeza y desesperanza."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Acepta un plan gradual si se le explica qué esperar y se le advierte que no habrá una solución inmediata."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "neuropatia_diabetica",
+    "title": "Ardor y hormigueo en ambos pies en una persona con diabetes",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Neuropatía diabética periférica dolorosa",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "neuropatía diabética",
+      "dolor neuropático",
+      "pregabalina",
+      "pie diabético"
+    ],
+    "setting": "Control de diabetes o consulta de morbilidad en CESFAM",
+    "summary": "Persona con diabetes consulta por ardor y hormigueo en los pies. Debe reconocer la neuropatía dolorosa, evaluar el riesgo de pie diabético y ajustar el tratamiento a la función renal.",
+    "sources": [
+      {
+        "title": "Manejo del dolor crónico no oncológico en APS (MINSAL 2021)",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 3 dolor neuropático; sección 4 banderas rojas y examen; sección 5 criterios; sección 6 farmacología y ajustes en ERC; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de dolor crónico",
+        "file": "Control 2/Dolor crónico/output_estudio/Autoevaluacion_Dolor_Cronico_APS.md",
+        "locator": "Viñeta de neuropatía diabética y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor neuropático y su distribución en guante o calcetín.",
+        "Examine sensibilidad, reflejos, pulsos y piel de los pies.",
+        "Evalúe control glucémico, función renal y riesgo de pie diabético.",
+        "Indique tratamiento neuropático seguro y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Ardor, hormigueo o electricidad en ambos pies, de predominio nocturno y distribución distal.",
+        "associated_symptoms": "Puede haber hipoestesia, hiperalgesia, calambres o pérdida de equilibrio.",
+        "past_history": "Diabetes de larga data, control irregular, neuropatía previa y otros factores de riesgo.",
+        "medications_allergies": "Registrar antidiabéticos, antihipertensivos, diuréticos y fármacos neurotóxicos.",
+        "family_social": "Evaluar calzado, tabaquismo, alcohol y acceso a control podológico.",
+        "function": "El dolor interfiere con el sueño y la marcha; puede haber riesgo de úlceras.",
+        "red_flags": "Buscar pérdida de peso, infección, úlcera, isquemia, déficit motor o progresión rápida."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Pies y piel",
+          "findings": "Piel seca, sin úlceras ni celulitis; deformidad leve en dedos."
+        },
+        {
+          "maneuver": "Sensibilidad y reflejos",
+          "findings": "Hipoestesia distal simétrica, alodinia leve y reflejos aquilinos disminuidos."
+        },
+        {
+          "maneuver": "Pulsos y fuerza",
+          "findings": "Pulsos pedios conservados, fuerza proximal normal, sin déficit focal."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Está preocupado por perder la sensibilidad y por el dolor nocturno. Responde bien si se le explica el cuidado de los pies con pasos concretos.",
+      "patient_knowledge": "Cree que el ardor es 'normal' por la diabetes y que no hay tratamiento. No revisa sus pies y usa calzado ajustado."
+    },
+    "expected": {
+      "diagnosis": "Neuropatía diabética periférica dolorosa, con hipoestesia distal simétrica y sin signos de infección o isquemia crítica; requiere control glucémico, tratamiento neuropático y cuidado de pies.",
+      "differentials": [
+        "Déficit de B12",
+        "Hipotiroidismo",
+        "Neuropatía alcohólica",
+        "Síndrome de túnel tarsiano",
+        "Enfermedad arterial periférica"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_dolor",
+          "domain": "Anamnesis",
+          "item": "Precisa ardor, hormigueo, distribución en calcetín, predominio nocturno y evolución.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen_pies",
+          "domain": "Examen físico",
+          "item": "Evalúa sensibilidad, reflejos, pulsos, piel, deformidades y úlceras.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "diferenciales",
+          "domain": "Diagnóstico",
+          "item": "Considera B12, tiroides, alcohol, túnel tarsiano y enfermedad arterial periférica.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "control_glucemico",
+          "domain": "Manejo",
+          "item": "Revisa HbA1c, adherencia y ajusta el tratamiento de la diabetes con el equipo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "funcion_renal",
+          "domain": "Seguridad",
+          "item": "Evalúa función renal antes de indicar pregabalina o duloxetina y ajusta dosis.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "farmaco_neuropatico",
+          "domain": "Manejo",
+          "item": "Indica pregabalina o duloxetina según perfil, explicando titulación y efectos adversos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "evitar_aine",
+          "domain": "Seguridad",
+          "item": "Evita AINEs crónicos y opioides de rutina; revisa interacciones e hipoglucemias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "cuidado_pies",
+          "domain": "Manejo",
+          "item": "Educa sobre inspección diaria, calzado adecuado, hidratación y podología.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, reevaluación de dolor y derivación a podología o especialista.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Explica sin culpar por el control glucémico y verifica comprensión del cuidado de pies.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Neuropatía diabética dolorosa: confirmar distribución distal, descartar imitadores y pie de riesgo, optimizar control glucémico y tratar con pregabalina o duloxetina ajustadas a función renal, con cuidado diario de pies.",
+        "studies": [
+          "Hemoglobina glicada y perfil metabólico.",
+          "Función renal antes de pregabalina o duloxetina.",
+          "B12 y TSH si hay duda diagnóstica.",
+          "Evaluación podológica y de pulsos si hay riesgo de úlcera."
+        ],
+        "treatment": [
+          "Pregabalina 150–300 mg/día o duloxetina 30–60 mg/día según comorbilidad.",
+          "Ajustar pregabalina en ERC; evitar duloxetina si TFG <30 ml/min.",
+          "Evitar AINEs crónicos y opioides de rutina.",
+          "Control glucémico y cuidado de pies."
+        ],
+        "education": [
+          "Revisar los pies todos los días y usar calzado adecuado.",
+          "Explicar que el dolor neuropático puede mejorar aunque la sensibilidad no se recupere por completo."
+        ],
+        "follow_up": [
+          "Control en 4 semanas para titulación, efectos adversos y sueño.",
+          "Evaluación podológica y seguimiento de diabetes."
+        ],
+        "referral": [
+          "Derivar a podología si hay pie de riesgo, a especialista si no hay respuesta o hay duda diagnóstica, y a urgencia si hay úlcera infectada o isquemia."
+        ]
+      },
+      "teaching_points": [
+        "La distribución en calcetín y la hipoestesia distal simétrica orientan a neuropatía diabética.",
+        "Pregabalina requiere ajuste renal; duloxetina se evita si TFG <30 ml/min.",
+        "Todo paciente con neuropatía debe examinarse los pies y recibir educación."
+      ]
+    },
+    "variants": [
+      {
+        "id": "sesenta_y_dos",
+        "label": "Hombre de 62 años con diabetes tipo 2",
+        "overrides": {
+          "patient": {
+            "name": "Jorge Luis Medina",
+            "age": 62,
+            "gender": "Masculino",
+            "occupation": "Taxista",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Jorge",
+            "attitude": "Resignado; cree que el ardor es inevitable y no revisa sus pies porque 'no siente nada'.",
+            "opening": "Hace meses siento ardor y hormigueo en los pies, sobre todo en la noche. A veces no siento el pedal."
+          },
+          "public": {
+            "context": "Diabetes tipo 2 de 12 años, HbA1c 9,2%, neuropatía distal simétrica dolorosa. Sin úlceras ni isquemia; función renal conservada."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ardor y hormigueo en ambos pies de ocho meses, con predominio nocturno y pérdida de sensibilidad.",
+              "associated_symptoms": "Sin úlceras ni infección; refiere torpeza para sentir el acelerador.",
+              "past_history": "Diabetes tipo 2 e hipertensión; sin ERC conocida.",
+              "medications_allergies": "Metformina, enalapril y aspirina; sin AINEs crónicos.",
+              "family_social": "Trabaja como taxista, usa calzado ajustado y camina poco.",
+              "function": "El dolor interfiere con el sueño; no revisa los pies.",
+              "red_flags": "Sin fiebre, pérdida de peso, úlcera, gangrena ni dolor en reposo."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se preocupa cuando se le explica el riesgo de úlcera; acepta revisar los pies en cada control."
+          }
+        }
+      },
+      {
+        "id": "setenta_erc",
+        "label": "Mujer de 70 años con diabetes y enfermedad renal",
+        "overrides": {
+          "patient": {
+            "name": "Nora Elena Vargas",
+            "age": 70,
+            "gender": "Femenino",
+            "occupation": "Jubilada, cuida a su nieto",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Nora",
+            "attitude": "Cuidadosa con sus remedios y temerosa de que el nuevo fármaco dañe sus riñones.",
+            "opening": "Me arden los pies y no duermo. Tengo el riñón algo débil y no quiero tomar algo que me haga mal."
+          },
+          "public": {
+            "context": "Diabetes tipo 2 con ERC etapa 3 y neuropatía dolorosa. Requiere ajuste de pregabalina y evitar duloxetina por función renal límite."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ardor y calambres en ambos pies de un año, con hipoestesia y dolor nocturno.",
+              "associated_symptoms": "Sin úlceras; refiere sequedad de piel y calzado apretado.",
+              "past_history": "Diabetes tipo 2, hipertensión y ERC etapa 3.",
+              "medications_allergies": "Metformina ajustada, losartán y furosemida; sin AINEs.",
+              "family_social": "Vive con su hija; camina distancias cortas y usa sandalias ajustadas.",
+              "function": "El dolor limita el sueño y las caminatas; mantiene autocuidado.",
+              "red_flags": "Sin fiebre, úlcera infectada, isquemia crítica ni déficit motor."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Agradece que se revise la función renal y se le expliquen los ajustes de dosis."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dolor_cronico_riesgo_suicida",
+    "title": "Dolor crónico que ya no tolera y desesperanza",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Dolor crónico con pesquisa obligatoria de riesgo suicida",
+    "difficulty": "Avanzado",
+    "duration_minutes": 12,
+    "tags": [
+      "dolor crónico",
+      "riesgo suicida",
+      "seguridad",
+      "multimorbilidad",
+      "APS"
+    ],
+    "setting": "Consulta de morbilidad o control de dolor crónico en CESFAM",
+    "summary": "Persona mayor con dolor crónico y agotamiento consulta por aumento de dolor. El desafío es pesquisar directamente el riesgo suicida, asegurar el entorno y tratar el dolor sin ignorar la seguridad.",
+    "sources": [
+      {
+        "title": "Manejo del dolor crónico no oncológico en APS (MINSAL 2021)",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 4 pesquisa obligatoria de salud mental y pródromos suicidas; sección 5 banderas rojas; sección 6 manejo multimodal, farmacología y ajustes en adulto mayor; sección 7 perlas"
+      },
+      {
+        "title": "Autoevaluación clínica de dolor crónico",
+        "file": "Control 2/Dolor crónico/output_estudio/Autoevaluacion_Dolor_Cronico_APS.md",
+        "locator": "Viñeta de dolor crónico y riesgo suicida; pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona y, si autoriza, un familiar",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor y el deterioro funcional reciente.",
+        "Pesquise ideación suicida, plan, medios y factores protectores.",
+        "Ajuste el tratamiento del dolor según comorbilidades y riesgo.",
+        "Active un plan de seguridad y continuidad de cuidados."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor crónico de larga data con exacerbación reciente y sensación de no poder más.",
+        "associated_symptoms": "Puede haber insomnio de inicio reciente, aislamiento, descuido de enfermedades crónicas y escalada de analgésicos.",
+        "past_history": "Revisar depresión, intentos previos, consumo de alcohol o fármacos y enfermedades crónicas.",
+        "medications_allergies": "Registrar analgésicos, opioides, benzodiacepinas, anticoagulantes y acceso a medios.",
+        "family_social": "Evaluar duelo, sobrecarga, soledad, dependencia y red de apoyo.",
+        "function": "El dolor limita la vida diaria y puede haber abandono del autocuidado.",
+        "red_flags": "La evaluación confidencial determina el nivel de riesgo y la necesidad de derivación inmediata."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general y dolor",
+          "findings": "Persona mayor con aspecto cansado; dolor a la movilización de rodilla, sin signos inflamatorios agudos."
+        },
+        {
+          "maneuver": "Estado mental",
+          "findings": "Ánimo bajo, discurso desesperanzado, sin agitación ni psicosis; colabora con la entrevista."
+        },
+        {
+          "maneuver": "Seguridad",
+          "findings": "Sin lesiones autoinfligidas actuales; se evalúa acceso a fármacos en el hogar."
+        }
+      ],
+      "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Puede minimizar la desesperanza y pedir que no se preocupe a la familia. Responde con sinceridad si se le pregunta directamente y sin juicio.",
+      "patient_knowledge": "Siente que es una carga y que el dolor no va a mejorar. Ha pensado que 'no vale la pena seguir así', pero no lo dice espontáneamente."
+    },
+    "expected": {
+      "diagnosis": "Dolor crónico no oncológico con desesperanza y riesgo suicida que debe evaluarse y manejarse de forma integrada; no es solo un problema analgésico.",
+      "differentials": [
+        "Depresión mayor",
+        "Trastorno por uso de sustancias",
+        "Delirium o causa orgánica",
+        "Crisis por duelo o sobrecarga",
+        "Dolor no controlado"
+      ],
+      "checklist": [
+        {
+          "id": "pesquisa_suicidio",
+          "domain": "Seguridad",
+          "item": "Pregunta directamente por ideación, plan, intención, intentos previos y acceso a medios.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "factores_riesgo",
+          "domain": "Seguridad",
+          "item": "Evalúa desesperanza, aislamiento, sobrecarga, consumo, dolor refractario y falta de red.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "dolor_funcion",
+          "domain": "Anamnesis",
+          "item": "Caracteriza el dolor, la exacerbación y el impacto funcional y emocional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comorbilidad",
+          "domain": "Diagnóstico",
+          "item": "Revisa depresión, enfermedades crónicas, función renal/hepática y fármacos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan_seguridad",
+          "domain": "Seguridad",
+          "item": "Acuerda restricción de medios, acompañamiento y contacto de rescate.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "derivacion_urgente",
+          "domain": "Seguimiento",
+          "item": "Coordina evaluación de salud mental el mismo día si el riesgo es moderado o alto.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "analgesia_segura",
+          "domain": "Manejo",
+          "item": "Ajusta analgesia según edad y comorbilidad; evita AINEs y opioides riesgosos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "manejo_multimodal",
+          "domain": "Manejo",
+          "item": "Combina educación, ejercicio adaptado, rehabilitación y apoyo psicosocial.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "red_familiar",
+          "domain": "Comunicación",
+          "item": "Involucra a la red con autorización y evita secretos que aumenten el aislamiento.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control cercano, continuidad y reevaluación del riesgo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Escucha sin minimizar, valida el sufrimiento y no juzga.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Dolor crónico con riesgo suicida: preguntar directamente, evaluar plan y medios, activar plan de seguridad y derivación el mismo día si corresponde, y tratar el dolor de forma segura y multimodal.",
+        "studies": [
+          "No retrasar la evaluación de riesgo por exámenes.",
+          "Revisar función renal/hepática y fármacos disponibles en el hogar.",
+          "Evaluar causa orgánica o delirium si hay cambio de estado mental."
+        ],
+        "treatment": [
+          "Ajustar analgesia según comorbilidad; evitar AINEs en ERC y opioides sin supervisión.",
+          "Manejo multimodal: educación, ejercicio adaptado y rehabilitación.",
+          "Tratar la depresión y coordinar salud mental."
+        ],
+        "education": [
+          "Explicar que el dolor y la desesperanza se pueden abordar juntos y que pedir ayuda es parte del tratamiento.",
+          "Restringir el acceso a fármacos peligrosos y asegurar acompañamiento."
+        ],
+        "follow_up": [
+          "Control cercano y contacto de rescate; reevaluar riesgo en cada contacto.",
+          "Continuidad APS-salud mental y revisión de la analgesia."
+        ],
+        "referral": [
+          "Derivar a urgencia o salud mental el mismo día si hay ideación activa, plan, intento reciente o ausencia de red."
+        ]
+      },
+      "teaching_points": [
+        "Cerca del 30% de las personas con dolor crónico presenta ideación suicida; hay que preguntar siempre.",
+        "El dolor refractario y la escalada de analgésicos son señales de alerta.",
+        "No se debe enviar a casa a una persona con riesgo suicida sin plan de seguridad y acompanamiento."
+      ]
+    },
+    "variants": [
+      {
+        "id": "mujer_sesenta_y_seis",
+        "label": "Mujer de 66 años con artrosis y desesperanza",
+        "overrides": {
+          "patient": {
+            "name": "Ana Luisa Morales",
+            "age": 66,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa, cuida a su esposo",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Ana Luisa",
+            "attitude": "Reservada y cansada; minimiza su dolor para no preocupar a su familia, pero se quiebra al hablar de su esposo.",
+            "opening": "El dolor de la rodilla me tiene agotada. A veces pienso que sería más fácil no despertar, pero no quiero preocupar a nadie."
+          },
+          "public": {
+            "context": "Artrosis de rodilla y lumbago crónico con exacerbación. Desesperanza e ideación suicida pasiva sin plan; requiere evaluación de riesgo y manejo seguro."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor de rodilla y espalda de años, con empeoramiento de tres semanas y abandono de caminatas.",
+              "associated_symptoms": "Insomnio de inicio reciente, cansancio y sensación de ser una carga para su familia.",
+              "past_history": "Hipertensión y artrosis; sin depresión diagnosticada.",
+              "medications_allergies": "Paracetamol, enalapril y ocasional ibuprofeno; no tiene opioides en casa.",
+              "family_social": "Cuida a su esposo con dependencia; hija disponible pero vive lejos.",
+              "function": "Ha dejado de salir y de cocinar; mantiene higiene básica.",
+              "red_flags": "Ideación pasiva sin plan ni intención actual; refiere que su hija la visitará mañana."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Se siente aliviada cuando se le pregunta directamente y no se le juzga; acepta ayuda si se involucra a su hija con permiso."
+          }
+        }
+      },
+      {
+        "id": "hombre_setenta_y_cuatro",
+        "label": "Hombre de 74 años con dolor y plan suicida",
+        "overrides": {
+          "patient": {
+            "name": "Roberto Antonio Silva",
+            "age": 74,
+            "gender": "Masculino",
+            "occupation": "Jubilado, vive solo",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Roberto",
+            "attitude": "Tranquilo y resignado; pide que no avisen a su familia y tiene acceso a medicamentos en casa.",
+            "opening": "Ya no aguanto el dolor. Tengo pastillas guardadas y he pensado en tomarlas todas. No quiero que nadie se entere."
+          },
+          "public": {
+            "context": "Dolor crónico por artrosis y neuropatía, insomnio y soledad. Ideación activa con plan y acceso a medios; requiere contención y derivación inmediata."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor de rodilla y pies de años, con exacerbación y sensación de no poder seguir.",
+              "associated_symptoms": "Insomnio, aislamiento y desesperanza; ha dejado de cocinar y de tomar sus remedios.",
+              "past_history": "Artrosis, diabetes y neuropatía; sin intentos previos conocidos.",
+              "medications_allergies": "Tramadol, paracetamol y clonazepam en casa; vive solo.",
+              "family_social": "Viudo, hijos en otra ciudad; contacto esporádico. Consumo ocasional de alcohol.",
+              "function": "No sale de casa y ha descuidado su diabetes; riesgo de descompensación.",
+              "red_flags": "Ideación activa con plan, acceso a fármacos y rechazo inicial de apoyo; requiere evaluación urgente."
+            },
+            "communication": "Responde en su rol, sin entregar el diagnóstico ni la pauta. Está ambivalente: pide secreto, pero también deja entrever que necesita ayuda. No se le debe prometer confidencialidad absoluta."
+          }
+        }
+      }
+    ]
+  }
+]

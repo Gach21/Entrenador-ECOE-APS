@@ -1,0 +1,1942 @@
+[
+  {
+    "id": "dolor_cervicalgia_mecanica",
+    "title": "Dolor cervical persistente asociado a pantallas y sobrecarga muscular",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Cervicalgia mecánica crónica sin signos neurológicos",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "cervicalgia",
+      "dolor crónico",
+      "ergonomía",
+      "rehabilitación"
+    ],
+    "setting": "Consulta de morbilidad y rehabilitación en CESFAM",
+    "summary": "Persona con dolor cervical mecánico prolongado. Requiere descartar banderas rojas, evaluar función y salud mental y acordar un plan activo sin estudios innecesarios.",
+    "sources": [
+      {
+        "title": "Manejo integral del dolor crónico no oncológico en APS",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 4 anamnesis, banderas rojas y función; sección 5 estudio dirigido; sección 6 manejo multimodal"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el dolor y su repercusión funcional.",
+        "Descarte compromiso neurológico y banderas rojas.",
+        "Evite imágenes y tratamientos pasivos sin indicación.",
+        "Acuerde ejercicio, ergonomía y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor cervical y trapecios de meses, relacionado con pantallas y sobrecarga, variable durante el día.",
+        "associated_symptoms": "Rigidez matinal breve, cefalea muscular ocasional y alteración del sueño; sin irradiación neurológica.",
+        "past_history": "Sin trauma, cáncer, infección ni enfermedad inflamatoria conocida.",
+        "medications_allergies": "Analgésicos ocasionales; no opioides ni corticoides; sin alergias relevantes.",
+        "family_social": "Trabajo sedentario, estrés laboral y poca actividad física; no consumo de sustancias.",
+        "function": "Limita pausas laborales, ejercicio y sueño, pero conserva actividades básicas.",
+        "red_flags": "Sin pérdida de fuerza, alteración de marcha, fiebre, pérdida ponderal, trauma mayor ni dolor nocturno progresivo."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Signos vitales y estado general",
+          "findings": "Hemodinámicamente estable, sin fiebre ni compromiso sistémico."
+        },
+        {
+          "maneuver": "Columna cervical y neurología",
+          "findings": "Dolor a la palpación paravertebral y trapecios, rango reducido por dolor; fuerza, sensibilidad y reflejos conservados."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Frustrada por la cronificación; acepta un plan gradual si recibe metas concretas.",
+      "patient_knowledge": "Cree que necesita resonancia y collarín permanente para evitar daño."
+    },
+    "expected": {
+      "diagnosis": "Cervicalgia mecánica crónica con sobrecarga miofascial, sin banderas rojas ni déficit neurológico.",
+      "differentials": [
+        "Síndrome facetario",
+        "Radiculopatía cervical",
+        "Cefalea cervicogénica",
+        "Dolor miofascial por estrés"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza",
+          "domain": "Anamnesis",
+          "item": "Precisa cronología, intensidad, gatillantes mecánicos e impacto funcional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "banderas",
+          "domain": "Seguridad",
+          "item": "Busca trauma, fiebre, cáncer, pérdida ponderal, dolor progresivo y síntomas neurológicos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "neurologico",
+          "domain": "Examen físico",
+          "item": "Evalúa rango cervical, palpación, fuerza, sensibilidad y reflejos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "funcion",
+          "domain": "Anamnesis",
+          "item": "Explora sueño, ánimo, trabajo, actividad física y expectativas.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "sin_imagen",
+          "domain": "Diagnóstico",
+          "item": "No indica radiografía ni resonancia de rutina sin banderas rojas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "activo",
+          "domain": "Manejo",
+          "item": "Propone ejercicio gradual, pausas activas y medidas ergonómicas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "analgesia",
+          "domain": "Manejo",
+          "item": "Usa analgesia simple prudente y evita opioides y collarín prolongado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Acuerda metas funcionales, control y signos de alarma.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Cervicalgia mecánica sin alarma: manejo activo, ergonomía y seguimiento funcional, sin imágenes rutinarias.",
+        "studies": [
+          "No indicar imágenes de rutina; reservar para trauma, sospecha sistémica o compromiso neurológico."
+        ],
+        "treatment": [
+          "Ejercicio cervical y escapular gradual, pausas activas y ajuste del puesto de trabajo.",
+          "Analgesia simple por tiempo limitado según comorbilidad; evitar opioides."
+        ],
+        "education": [
+          "Explicar que dolor no equivale a daño estructural y que el movimiento dosificado es seguro."
+        ],
+        "follow_up": [
+          "Reevaluar en 3–4 semanas con metas de sueño, trabajo y actividad física."
+        ],
+        "referral": [
+          "Derivar si aparece déficit neurológico, signos sistémicos, trauma relevante o dolor progresivo refractario."
+        ]
+      },
+      "teaching_points": [
+        "El examen neurológico normal y la ausencia de banderas rojas permiten manejo ambulatorio.",
+        "La recuperación se mide por función, no solo por intensidad del dolor."
+      ]
+    },
+    "variants": [
+      {
+        "id": "teletrabajo",
+        "label": "Cervicalgia asociada a teletrabajo",
+        "overrides": {
+          "patient": {
+            "name": "Carolina Fuentes Rojas",
+            "age": 38,
+            "gender": "Femenino",
+            "occupation": "Diseñadora en teletrabajo",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Cansada, pide una resonancia antes de considerar ejercicio.",
+            "opening": "Llevo ocho meses con el cuello tenso; trabajo todo el día sentada y ya no duermo bien."
+          },
+          "public": {
+            "context": "Dolor cervical de ocho meses, sin trauma ni irradiación. Examen neurológico normal y trabajo prolongado con notebook."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de dolor cervical bilateral que aumenta al final de la jornada con notebook.",
+              "associated_symptoms": "Rigidez y cefalea occidental ocasional; sin parestesias ni debilidad.",
+              "past_history": "Sin enfermedades crónicas ni traumatismos.",
+              "medications_allergies": "Paracetamol ocasional; sin otros fármacos.",
+              "family_social": "Teletrabajo, dos pantallas bajas, pocas pausas y alta carga laboral.",
+              "function": "Ha suspendido yoga y duerme fragmentado; autocuidado independiente.",
+              "red_flags": "Niega fiebre, pérdida de peso, dolor nocturno progresivo, alteración de marcha o fuerza."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta probar un plan de cuatro semanas si se explica por qué no requiere imagen.",
+            "patient_knowledge": "Asocia toda contractura con una hernia de disco cervical.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Afebril, PA controlada, sin compromiso sistémico."
+              },
+              {
+                "maneuver": "Cervical y neurológico",
+                "findings": "Trapecios dolorosos, rotación cervical disminuida por rigidez; fuerza 5/5 y sensibilidad conservada."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "adulto_mayor",
+        "label": "Sobrecarga cervical en adulto mayor",
+        "overrides": {
+          "patient": {
+            "name": "Jorge Luis Peña",
+            "age": 67,
+            "gender": "Masculino",
+            "occupation": "Jubilado, cuida a sus nietos",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Preocupado por artrosis y por quedar inválido.",
+            "opening": "Me duele el cuello desde hace un año. Quiero saber si puedo seguir levantando a mis nietos."
+          },
+          "public": {
+            "context": "Hombre de 67 años con dolor mecánico crónico y temor al movimiento. Sin déficit ni banderas rojas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Un año de dolor cervical intermitente, peor al leer o cargar bolsas.",
+              "associated_symptoms": "Rigidez leve y sueño no reparador; sin mareo ni síntomas neurológicos.",
+              "past_history": "HTA controlada; sin cáncer ni osteoporosis conocida.",
+              "medications_allergies": "Losartán habitual e ibuprofeno esporádico de corta duración.",
+              "family_social": "Jubilado, sedentario; esposa colabora en cuidados.",
+              "function": "Evita cargar y caminar por miedo al daño; independiente.",
+              "red_flags": "Sin caídas recientes, mielopatía, fiebre ni pérdida ponderal."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Responde bien a metas relacionadas con nietos y caminatas.",
+            "patient_knowledge": "Piensa que toda actividad física acelerará el desgaste.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Estable, marcha normal, sin fiebre."
+              },
+              {
+                "maneuver": "Cervical y funcional",
+                "findings": "Dolor paravertebral sin déficit segmentario; fuerza y coordinación conservadas."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dolor_opioides_reevaluacion",
+    "title": "Reevaluación de opioide en dolor crónico no oncológico",
+    "topic": "Dolor y artrosis",
+    "subtopic": "Seguridad, interacciones y plan de desprescripción compartida",
+    "difficulty": "Avanzado",
+    "duration_minutes": 12,
+    "tags": [
+      "opioides",
+      "dolor crónico",
+      "seguridad",
+      "desprescripción"
+    ],
+    "setting": "Control de dolor crónico en CESFAM",
+    "summary": "Paciente con dolor persistente y uso prolongado de opioide, sin mejoría funcional. Se debe pesquisar sedación, interacciones y salud mental y acordar cambios graduales.",
+    "sources": [
+      {
+        "title": "Manejo integral del dolor crónico no oncológico en APS",
+        "file": "Control 2/Dolor crónico/output_estudio/Resumen_Dolor_Cronico_APS.md",
+        "locator": "Sección 4 evaluación integral y salud mental; sección 6 farmacología, interacciones críticas y manejo multimodal"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona, con apoyo de un cuidador si lo autoriza",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Revise indicación, dosis, adherencia y beneficio funcional.",
+        "Pesquice sedación, depresión respiratoria, caídas y consumo concomitante.",
+        "Evalúe ánimo y riesgo suicida sin estigmatizar.",
+        "Acuerde plan gradual y alternativas multimodales."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dolor musculoesquelético prolongado con opioide iniciado años atrás y aumento progresivo sin recuperación funcional.",
+        "associated_symptoms": "Sedación, constipación, niebla mental y sueño no reparador; dolor sigue afectando actividades.",
+        "past_history": "Comorbilidades cardiometabólicas según variante; revisar antecedente de caídas y consumo de alcohol.",
+        "medications_allergies": "Opioide de uso crónico más posible benzodiacepina o gabapentinoide; verificar duplicidad de recetas.",
+        "family_social": "Puede existir aislamiento, conflicto por licencias y temor a retiro; indagar red de apoyo.",
+        "function": "Dependencia en actividades complejas, baja actividad física y objetivos poco definidos.",
+        "red_flags": "Nunca suspender de golpe; buscar sobredosis, hipoventilación, ideación suicida y consumo de alcohol u otros sedantes."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "Consciente y orientado; puede presentar somnolencia leve, sin hipoventilación en consulta."
+        },
+        {
+          "maneuver": "Dolor y función",
+          "findings": "Dolor difuso sin signo neurológico nuevo, marcha lenta y riesgo de caída por sedación."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Temerosa de que le retiren el fármaco; requiere validación y decisiones compartidas.",
+      "patient_knowledge": "Cree que aumentar la dosis es la única forma de recuperar función."
+    },
+    "expected": {
+      "diagnosis": "Dolor crónico con uso prolongado de opioide y balance riesgo–beneficio desfavorable, sin indicación de escalada automática.",
+      "differentials": [
+        "Trastorno por uso de opioides",
+        "Dolor nociplástico",
+        "Depresión o insomnio asociado",
+        "Sedación por interacción farmacológica"
+      ],
+      "checklist": [
+        {
+          "id": "reconcilia",
+          "domain": "Anamnesis",
+          "item": "Reconcilia fármacos, dosis, prescriptores, alcohol y automedicación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "seguridad",
+          "domain": "Seguridad",
+          "item": "Pesquisa somnolencia, hipoventilación, caídas y sobredosis previa.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "funcion",
+          "domain": "Anamnesis",
+          "item": "Compara beneficio analgésico con función, sueño y metas personales.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "mental",
+          "domain": "Anamnesis",
+          "item": "Explora ánimo, ansiedad e ideación suicida de forma directa y respetuosa.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa conciencia, signos de sedación, marcha y hallazgos dirigidos de dolor.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "no_escala",
+          "domain": "Manejo",
+          "item": "Evita aumentar opioide o agregar sedantes sin reevaluación del plan.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gradual",
+          "domain": "Manejo",
+          "item": "Propone ajuste o descenso gradual acordado y evita explícitamente el retiro abrupto.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "multimodal",
+          "domain": "Seguimiento",
+          "item": "Coordina rehabilitación, apoyo psicosocial, educación y controles cercanos.",
+          "points": 2,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Reevaluar riesgo–beneficio del opioide y priorizar seguridad, función y plan multimodal, con cambios graduales compartidos.",
+        "studies": [
+          "No solicitar imágenes repetidas sin cambio clínico; revisar laboratorio solo si comorbilidad o fármacos lo justifican."
+        ],
+        "treatment": [
+          "Evitar escalada automática y coprescripción de sedantes.",
+          "Acordar reducción gradual si el riesgo supera al beneficio; nunca suspender bruscamente."
+        ],
+        "education": [
+          "Explicar tolerancia, hiperalgesia, riesgo de sobredosis y plan de acción ante sedación marcada."
+        ],
+        "follow_up": [
+          "Controles cercanos para abstinencia, dolor, función y salud mental; revisar red de apoyo."
+        ],
+        "referral": [
+          "Derivar a urgencia ante hipoventilación o compromiso de conciencia; a programa especializado si hay trastorno por uso de opioides o riesgo complejo."
+        ]
+      },
+      "teaching_points": [
+        "El alivio parcial no justifica escalada si empeoran sedación y función.",
+        "La desprescripción segura es gradual y nunca punitiva."
+      ]
+    },
+    "variants": [
+      {
+        "id": "tramadol_bzd",
+        "label": "Tramadol asociado a benzodiacepina",
+        "overrides": {
+          "patient": {
+            "name": "Marta Eliana Soto",
+            "age": 62,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Ansiosa por que le cambien la receta, pero reconoce somnolencia.",
+            "opening": "El tramadol ya casi no me hace efecto y ando dormida. No me lo pueden sacar de una vez."
+          },
+          "public": {
+            "context": "Uso prolongado de tramadol y clonazepam para dolor e insomnio. Somnolencia y una caída reciente sin fractura."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho años de dolor lumbar y difuso, con tramadol diario desde hace cuatro años y aumento progresivo.",
+              "associated_symptoms": "Somnolencia diurna, constipación y una caída sin pérdida de conciencia.",
+              "past_history": "HTA, artrosis y caída reciente; no cirugía pendiente.",
+              "medications_allergies": "Tramadol y clonazepam nocturno, además de antihipertensivo; niega alcohol.",
+              "family_social": "Vive con su hija, quien ayuda en medicamentos; se siente incomprendida.",
+              "function": "Casi no camina por miedo al dolor y a caer.",
+              "red_flags": "Sin hipoventilación actual ni ideación suicida; sedación aumenta con ambos fármacos."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta una reducción lenta si participa su hija y hay controles frecuentes.",
+            "patient_knowledge": "Cree que clonazepam es solo para dormir y no aumenta el riesgo.",
+            "physical_exam": [
+              {
+                "maneuver": "Conciencia y signos vitales",
+                "findings": "Somnolienta pero despertable, respiración 14/min, SatO2 97%, sin cianosis."
+              },
+              {
+                "maneuver": "Marcha y examen dirigido",
+                "findings": "Marcha lenta con apoyo, sin déficit neurológico focal."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "codificacion_funcional",
+        "label": "Codeína sin beneficio funcional",
+        "overrides": {
+          "patient": {
+            "name": "Luis Alberto Rivas",
+            "age": 49,
+            "gender": "Masculino",
+            "occupation": "Guardia nocturno",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Irritable por controles previos; quiere mantener su trabajo.",
+            "opening": "Necesito más codeína porque ya no rindo en el turno. No vine para que me traten de dependiente."
+          },
+          "public": {
+            "context": "Dolor crónico de hombro y espalda, codeína prolongada, consumo ocasional de alcohol y deterioro funcional."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres años de dolor de hombro y espalda, codeína diaria desde hace dos años sin metas funcionales.",
+              "associated_symptoms": "Niebla mental, estreñimiento y episodios de sueño en el trabajo.",
+              "past_history": "Sin enfermedad respiratoria; dos licencias prolongadas por dolor.",
+              "medications_allergies": "Codeína/paracetamol, ibuprofeno ocasional; consume alcohol los fines de semana.",
+              "family_social": "Turnos nocturnos, conflicto laboral y poca red durante el día.",
+              "function": "Ha reducido ejercicio y actividades familiares; teme perder empleo.",
+              "red_flags": "Niega sobredosis, pero combina alcohol y opioide; pesquisar ánimo y riesgo suicida."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Mejora cuando el plan se enfoca en mantener empleo y no en etiquetarlo.",
+            "patient_knowledge": "Cree que el alcohol solo ayuda a dormir y no interactúa.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Despierto, respiración 15/min, Sin signos de intoxicación actual."
+              },
+              {
+                "maneuver": "Hombro y función",
+                "findings": "Dolor con arco de movimiento, sin déficit motor nuevo ni signo sistémico."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_ansiedad_generalizada",
+    "title": "Preocupación persistente, tensión y deterioro funcional",
+    "topic": "Salud mental",
+    "subtopic": "Trastorno de ansiedad generalizada en APS",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "ansiedad",
+      "TCC",
+      "salud mental",
+      "manejo escalonado"
+    ],
+    "setting": "Consulta de salud mental en CESFAM",
+    "summary": "Persona con preocupación difícil de controlar, tensión e insomnio. Requiere evaluar seguridad, duración y función, descartar causas orgánicas dirigidas y acordar manejo escalonado.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.2 trastornos ansiosos; sección 5.1 descarte orgánico; sección 6.1 manejo escalonado"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Explore preocupaciones, duración y deterioro.",
+        "Evalúe riesgo suicida, sustancias y síntomas de alarma.",
+        "Considere causas orgánicas según clínica sin estudios indiscriminados.",
+        "Acuerde psicoeducación, psicoterapia y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Preocupación excesiva por múltiples ámbitos durante meses, difícil de controlar y desproporcionada al contexto.",
+        "associated_symptoms": "Tensión muscular, fatiga, irritabilidad, dificultad de concentración e insomnio.",
+        "past_history": "Sin episodios de manía ni psicosis; revisar tiroides, cardiopatía y fármacos según clínica.",
+        "medications_allergies": "Puede usar benzodiacepinas ocasionales; indagar cafeína, energéticos y automedicación.",
+        "family_social": "Sobrecarga laboral o familiar, aislamiento y apoyo disponible.",
+        "function": "Afecta trabajo, relaciones y sueño; evita decisiones por temor a equivocarse.",
+        "red_flags": "Pesquisar ideación suicida, pánico con síncope, dolor torácico, consumo de sustancias y disminución marcada de necesidades básicas."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "Vigil, orientado, sin agitación psicomotora grave; signos vitales según variante."
+        },
+        {
+          "maneuver": "Examen dirigido",
+          "findings": "Sin focalidad; observar temblor, taquicardia y tensión, sin atribuirlos automáticamente a ansiedad."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Necesita validación sin reforzar rumiación; acepta un plan por pasos.",
+      "patient_knowledge": "Teme estar perdiendo el control y solicita benzodiacepinas para uso diario."
+    },
+    "expected": {
+      "diagnosis": "Trastorno de ansiedad generalizada con deterioro funcional, sin datos de causa orgánica aguda en la evaluación inicial.",
+      "differentials": [
+        "Trastorno adaptativo",
+        "Trastorno de pánico",
+        "Hipertiroidismo o arritmia",
+        "Depresión con ansiedad",
+        "Efecto de cafeína o sustancias"
+      ],
+      "checklist": [
+        {
+          "id": "curso",
+          "domain": "Anamnesis",
+          "item": "Precisa duración, preocupaciones múltiples, control y repercusión funcional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguridad",
+          "domain": "Seguridad",
+          "item": "Evalúa ideación suicida, autolesiones y capacidad de autocuidado.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "sustancias",
+          "domain": "Anamnesis",
+          "item": "Indaga cafeína, alcohol, drogas, fármacos y benzodiacepinas.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "organico",
+          "domain": "Diagnóstico",
+          "item": "Considera causas orgánicas según hallazgos sin solicitar baterías indiscriminadas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diferenciales",
+          "domain": "Diagnóstico",
+          "item": "Distingue ansiedad generalizada de pánico, adaptación, depresión y bipolaridad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "escalonado",
+          "domain": "Manejo",
+          "item": "Propone psicoeducación, activación y psicoterapia breve/TCC como primera línea.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "bzd",
+          "domain": "Manejo",
+          "item": "Evita benzodiacepinas crónicas y explica riesgos y límites de uso.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Acuerda control, red de apoyo y signos de alarma.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Ansiedad generalizada: confirmar persistencia y deterioro, evaluar seguridad y causas diferenciales, e iniciar manejo escalonado con seguimiento.",
+        "studies": [
+          "Laboratorio dirigido por clínica, por ejemplo TSH si hay sospecha tiroidea; no solicitar estudios extensos de rutina."
+        ],
+        "treatment": [
+          "Psicoeducación, higiene del sueño, actividad física y psicoterapia breve/TCC.",
+          "Considerar ISRS si intensidad y deterioro lo justifican; evitar benzodiacepinas crónicas."
+        ],
+        "education": [
+          "Explicar curso esperado, latencia de tratamiento y manejo de cafeína y automedicación."
+        ],
+        "follow_up": [
+          "Control en 2–4 semanas o antes si empeora; evaluar función y riesgo suicida."
+        ],
+        "referral": [
+          "Derivar a urgencia si hay riesgo suicida alto, psicosis o incapacidad de autocuidado; coordinar COSAM si refractaria o compleja."
+        ]
+      },
+      "teaching_points": [
+        "La ansiedad es diagnóstico clínico tras evaluar contexto y diferenciales, no una etiqueta para cualquier taquicardia.",
+        "El tratamiento debe abordar función y seguridad, no solo suprimir síntomas."
+      ]
+    },
+    "variants": [
+      {
+        "id": "cuidadora",
+        "label": "Ansiedad en cuidadora con insomnio",
+        "overrides": {
+          "patient": {
+            "name": "Paula Andrea Muñoz",
+            "age": 44,
+            "gender": "Femenino",
+            "occupation": "Cuidadora de su madre y vendedora",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Habla rápido, pide pastillas y se culpa por no rendir.",
+            "opening": "Hace siete meses que no paro de preocuparme por todo. No puedo dormir y siento que algo malo va a pasar."
+          },
+          "public": {
+            "context": "Siete meses de preocupación diaria, insomnio y tensión, asociados a cuidado de madre dependiente. Sin riesgo suicida activo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Siete meses de preocupación incontrolable por salud de su madre, dinero y trabajo.",
+              "associated_symptoms": "Insomnio de conciliación, dolor de hombros, fatiga e irritabilidad.",
+              "past_history": "Sin patología tiroidea conocida ni episodios previos de manía.",
+              "medications_allergies": "Clonazepam ocasional prestado por su hermana; dos cafés diarios.",
+              "family_social": "Cuida a su madre, apoyo hermano solo fines de semana.",
+              "function": "Ha faltado a turnos y evita salir por temor a que su madre sufra un problema.",
+              "red_flags": "Niega ideación suicida; reconoce agotamiento sin desesperanza intensa."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta plan de apoyo al cuidador y TCC si también se aborda la sobrecarga.",
+            "patient_knowledge": "Cree que clonazepam es inofensivo si se usa todas las noches.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FC 92/min, PA 128/82, afebril, sin disnea."
+              },
+              {
+                "maneuver": "Neurológico y tiroides",
+                "findings": "Sin bocio ni focalidad; temblor fino leve."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "estudiante",
+        "label": "Ansiedad en estudiante con cafeína elevada",
+        "overrides": {
+          "patient": {
+            "name": "Felipe Ignacio Araya",
+            "age": 23,
+            "gender": "Masculino",
+            "occupation": "Estudiante universitario",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Avergonzado, minimiza cuánto ha dejado de estudiar.",
+            "opening": "Desde hace ocho meses mi cabeza no para. Tomo energéticos para rendir, pero cada vez estoy peor."
+          },
+          "public": {
+            "context": "Ansiedad persistente e insomnio en estudiante, alto consumo de energéticos y deterioro académico. Sin síntomas psicóticos."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de preocupación por notas, empleo y familia, casi todos los días.",
+              "associated_symptoms": "Palpitaciones, tensión, irritabilidad y despertares; sin dolor torácico ni síncope.",
+              "past_history": "Sin enfermedades conocidas ni crisis de pánico previas.",
+              "medications_allergies": "Cuatro bebidas energéticas al día; no fármacos ni drogas declaradas.",
+              "family_social": "Vive con compañeros, trabaja fines de semana, red familiar distante.",
+              "function": "Ha dejado de asistir a clases y de hacer deporte.",
+              "red_flags": "Niega ideación suicida y manía; pesquisar consumo real de sustancias."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Colabora al plantear reducir energéticos como experimento medible.",
+            "patient_knowledge": "Atribuye todas las palpitaciones a ansiedad sin reconocer el efecto de la cafeína.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FC 104/min, PA 122/76, sin signos de compromiso cardiopulmonar."
+              },
+              {
+                "maneuver": "Examen dirigido",
+                "findings": "Temblor leve, resto sin alteraciones; ECG no disponible en consulta."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_trastorno_panico",
+    "title": "Crisis recurrentes de miedo intenso y evitación",
+    "topic": "Salud mental",
+    "subtopic": "Trastorno de pánico y descarte de urgencias médicas",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "pánico",
+      "crisis de ansiedad",
+      "TCC",
+      "diagnóstico diferencial"
+    ],
+    "setting": "Consulta de morbilidad y salud mental en CESFAM",
+    "summary": "Paciente con episodios súbitos de miedo y síntomas autonómicos, seguidos de temor a nuevas crisis y evitación. El foco es seguridad, diferencial médico y tratamiento sin cronificar sedantes.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.2 trastornos ansiosos y pánico; sección 5.2 diferencial; sección 6.1 manejo escalonado"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Reconstruya las crisis y descarte datos de urgencia médica.",
+        "Evalúe agorafobia, evitación, sustancias y riesgo suicida.",
+        "Explique el fenómeno de pánico sin minimizar los síntomas.",
+        "Proponga TCC, exposición gradual y uso racional de fármacos."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Crisis súbitas de miedo intenso con taquicardia, disnea, temblor y temor a morir o perder el control, que alcanzan máxima intensidad en minutos.",
+        "associated_symptoms": "Entre crisis hay preocupación anticipatoria, hipervigilancia y evitación de lugares o actividades.",
+        "past_history": "Revisar cardiopatía, asma, epilepsia, hipertiroidismo y episodios similares previos; no asumir origen psicológico.",
+        "medications_allergies": "Uso de benzodiacepinas de rescate, cafeína, nicotina, cannabis u otras sustancias según variante.",
+        "family_social": "Consultas repetidas a urgencia, familia preocupada y posible sobreprotección.",
+        "function": "Evita transporte, ejercicio, multitudes o quedarse solo; mantiene autocuidado.",
+        "red_flags": "Dolor torácico persistente, síncope, focalidad, hipoxemia, arritmia sostenida y riesgo suicida exigen evaluación específica."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Entre crisis",
+          "findings": "Signos vitales estables o taquicardia leve, saturación normal, sin compromiso respiratorio."
+        },
+        {
+          "maneuver": "Cardiovascular y neurológico",
+          "findings": "Sin dolor torácico actual, soplo nuevo, focalidad ni alteración de conciencia."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Avergonzada por consultas repetidas; requiere validación y explicación clara de los pasos.",
+      "patient_knowledge": "Cree que cada crisis es un infarto y que solo una benzodiacepina puede detenerla."
+    },
+    "expected": {
+      "diagnosis": "Trastorno de pánico con ansiedad anticipatoria y conductas de evitación, tras evaluación dirigida de causas médicas y sustancias.",
+      "differentials": [
+        "Arritmia o cardiopatía isquémica",
+        "Asma o trastorno respiratorio",
+        "Hipertiroidismo",
+        "Hipoglucemia",
+        "Ansiedad inducida por sustancias"
+      ],
+      "checklist": [
+        {
+          "id": "fenomenologia",
+          "domain": "Anamnesis",
+          "item": "Describe inicio, duración, síntomas, frecuencia y recuperación de las crisis.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "urgencias",
+          "domain": "Seguridad",
+          "item": "Busca dolor persistente, síncope, focalidad, hipoxemia y arritmia sostenida.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "evitacion",
+          "domain": "Anamnesis",
+          "item": "Evalúa ansiedad anticipatoria, agorafobia y limitación funcional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "sustancias",
+          "domain": "Anamnesis",
+          "item": "Indaga cafeína, nicotina, cannabis, drogas y automedicación.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "suicida",
+          "domain": "Seguridad",
+          "item": "Evalúa depresión, desesperanza e ideación suicida.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "estudio",
+          "domain": "Diagnóstico",
+          "item": "Indica estudios según clínica y evita repetir evaluaciones sin nuevos hallazgos.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "tratamiento",
+          "domain": "Manejo",
+          "item": "Propone psicoeducación, TCC y exposición gradual con seguimiento.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "sedantes",
+          "domain": "Manejo",
+          "item": "Evita benzodiacepinas crónicas y entrega plan de alarma y control.",
+          "points": 2,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Crisis compatibles con pánico tras descartar alarma médica, con evitación secundaria: psicoeducación, TCC y plan de seguimiento.",
+        "studies": [
+          "ECG, laboratorio u otros estudios solo según edad, clínica y hallazgos; evitar repetición indiscriminada."
+        ],
+        "treatment": [
+          "TCC con reestructuración y exposición gradual; reducir evitación y conductas de seguridad.",
+          "Considerar ISRS si corresponde; no indicar benzodiacepinas como solución crónica."
+        ],
+        "education": [
+          "Explicar que los síntomas son intensos pero autolimitados una vez evaluada la urgencia, y entrenar respiración sin hiperventilar."
+        ],
+        "follow_up": [
+          "Control en 2–4 semanas con registro de crisis, evitación, función y sustancias."
+        ],
+        "referral": [
+          "Derivar a urgencia por signos médicos o riesgo suicida; a COSAM si hay agorafobia grave o respuesta insuficiente."
+        ]
+      },
+      "teaching_points": [
+        "El diagnóstico de pánico no debe impedir reconocer una urgencia médica cuando cambia el patrón.",
+        "La evitación mantiene el trastorno; el tratamiento busca recuperar actividades gradualmente."
+      ]
+    },
+    "variants": [
+      {
+        "id": "transporte",
+        "label": "Evitación del transporte público",
+        "overrides": {
+          "patient": {
+            "name": "Camila Antonia Reyes",
+            "age": 29,
+            "gender": "Femenino",
+            "occupation": "Secretaria administrativa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Avergonzada por haber ido tres veces a urgencia.",
+            "opening": "Me dan ataques en la micro: siento que me ahogo y me va a dar un infarto. Ahora voy caminando a todas partes."
+          },
+          "public": {
+            "context": "Cuatro crisis en dos meses, dos en transporte, con estudios urgentes previos sin alteración. Evita micro y metro."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos meses de crisis súbitas de 10–20 minutos con palpitaciones, disnea y miedo a morir.",
+              "associated_symptoms": "Entre crisis teme repetirlas y evita transporte; sin dolor torácico persistente ni síncope.",
+              "past_history": "Sin cardiopatía conocida; ECG de urgencia informado normal.",
+              "medications_allergies": "Alprazolam ocasional indicado en urgencia; dos cafés diarios.",
+              "family_social": "Pareja la acompaña a todas partes; apoyo disponible pero sobreprotector.",
+              "function": "Llega tarde al trabajo por caminar y ha dejado de ver amigos.",
+              "red_flags": "Niega ideación suicida, drogas y síntomas fuera de las crisis."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta un plan de exposición si comienza con trayectos breves acompañados.",
+            "patient_knowledge": "Interpreta la taquicardia como evidencia de daño cardíaco.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación entre crisis",
+                "findings": "FC 82/min, PA 118/74, SatO2 99%, afebril."
+              },
+              {
+                "maneuver": "Cardiopulmonar y neurológico",
+                "findings": "Auscultación normal, sin dolor a palpación ni focalidad."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "cannabis",
+        "label": "Crisis posteriores a consumo de cannabis",
+        "overrides": {
+          "patient": {
+            "name": "Diego Andrés Pizarro",
+            "age": 21,
+            "gender": "Masculino",
+            "occupation": "Estudiante técnico",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Reticente a hablar de sustancias por temor a ser juzgado.",
+            "opening": "Desde hace un mes me dan ataques de pánico. A veces me tiembla todo y pienso que voy a quedar loco."
+          },
+          "public": {
+            "context": "Crisis de pánico iniciadas tras consumo de cannabis, posterior ansiedad anticipatoria y evitación del gimnasio."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Un mes de cuatro crisis, la primera durante consumo de cannabis, posteriormente sin consumo directo.",
+              "associated_symptoms": "Palpitaciones, parestesias y miedo a perder control; niega síncope y dolor sostenido.",
+              "past_history": "Sin enfermedades conocidas ni crisis previas.",
+              "medications_allergies": "Cannabis semanal, tabaco ocasional y energéticos; alprazolam no usado.",
+              "family_social": "Vive con padres que desconocen consumo; buen apoyo de un amigo.",
+              "function": "Evita gimnasio y clases con mucha gente; duerme menos.",
+              "red_flags": "Niega ideación suicida, alucinaciones y uso de otras drogas."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Se abre cuando se asegura enfoque confidencial y no punitivo.",
+            "patient_knowledge": "Cree que la primera crisis dañó su cerebro y que evitar todo esfuerzo lo protege.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FC 88/min, PA 124/78, SatO2 99%, sin compromiso respiratorio."
+              },
+              {
+                "maneuver": "Mental y neurológico",
+                "findings": "Orientado, sin psicosis ni focalidad; ansiedad al relatar episodios."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_insomnio_cronico",
+    "title": "Insomnio persistente y uso prolongado de hipnóticos sedantes",
+    "topic": "Salud mental",
+    "subtopic": "Insomnio crónico, TCC-I y desprescripción segura de sedantes",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "insomnio",
+      "hipnóticos sedantes",
+      "TCC-I",
+      "desprescripción"
+    ],
+    "setting": "Consulta de salud mental y control crónico en CESFAM",
+    "summary": "Persona con insomnio de meses y dependencia de un sedante nocturno. Se debe revisar causa, seguridad y comorbilidad, priorizar TCC-I y acordar descenso gradual cuando corresponda.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 6.1 manejo escalonado; sección 6.3 benzodiacepinas, TCC-I y desprescripción ASAM 2025, diferenciando otros sedantes"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el insomnio y hábitos de sueño.",
+        "Revise fármacos, sustancias, caídas y síntomas diurnos.",
+        "Descarte depresión, apnea, trabajo por turnos y otras causas.",
+        "Priorice TCC-I y acuerde desprescripción gradual."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Dificultad para iniciar o mantener el sueño durante meses, con preocupación por dormir y uso habitual de benzodiacepina u otro hipnótico sedante.",
+        "associated_symptoms": "Fatiga, somnolencia, irritabilidad, siestas prolongadas y temor a pasar una noche sin fármaco.",
+        "past_history": "Revisar depresión, dolor, apnea, movimientos periódicos, menopausia y enfermedades crónicas.",
+        "medications_allergies": "Benzodiacepina o hipnótico Z como zolpidem, antihistamínicos, alcohol u otros sedantes; reconciliar dosis real.",
+        "family_social": "Turnos, cuidados, ronquidos referidos y red de apoyo; posible temor a suspender.",
+        "function": "Conduce o trabaja con somnolencia; puede haber caídas, olvidos o menor rendimiento.",
+        "red_flags": "Evitar retiros bruscos y pesquisar ideación suicida, apnea grave, caídas y conducción con somnolencia."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "Despierto en consulta, sin intoxicación; puede presentar fatiga y lentitud leve."
+        },
+        {
+          "maneuver": "Evaluación dirigida",
+          "findings": "Signos vitales según variante, sin focalidad; evaluar vía aérea y somnolencia si la clínica sugiere apnea."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Frustrada por años de insomnio; necesita un plan realista y no una indicación de suspensión inmediata.",
+      "patient_knowledge": "Cree que sin pastilla no podrá dormir nunca y que las siestas recuperan el sueño perdido."
+    },
+    "expected": {
+      "diagnosis": "Insomnio crónico con uso prolongado de hipnótico-sedante y conductas que perpetúan el problema, candidato a TCC-I y reevaluación gradual del fármaco.",
+      "differentials": [
+        "Depresión o ansiedad",
+        "Apnea obstructiva del sueño",
+        "Trastorno del sueño por trabajo por turnos",
+        "Insomnio por dolor, sustancias o fármacos"
+      ],
+      "checklist": [
+        {
+          "id": "patron",
+          "domain": "Anamnesis",
+          "item": "Describe latencia, despertares, horario, turnos, siestas, duración y repercusiones.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "farmacos",
+          "domain": "Anamnesis",
+          "item": "Reconcilia benzodiacepinas, zolpidem, alcohol, antihistamínicos y otros sedantes.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "seguridad",
+          "domain": "Seguridad",
+          "item": "Pesquisa caídas, conducción con sueño, apnea e ideación suicida.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "causas",
+          "domain": "Diagnóstico",
+          "item": "Considera depresión, ansiedad, dolor, apnea, turnos y efectos de sustancias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa somnolencia, estado mental y signos dirigidos de comorbilidad.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "tcci",
+          "domain": "Manejo",
+          "item": "Propone TCC-I, horario regular y medidas conductuales específicas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "retiro",
+          "domain": "Manejo",
+          "item": "Evita retiro brusco y ajusta la reducción gradual al fármaco y dependencia.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda diario de sueño, controles y plan ante abstinencia o crisis.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Insomnio crónico con sedante prolongado: tratar causas y conductas, iniciar TCC-I y acordar reducción gradual segura.",
+        "studies": [
+          "No hay estudio rutinario para insomnio; solicitar evaluación de apnea u otros exámenes según clínica."
+        ],
+        "treatment": [
+          "TCC-I con control de estímulos y restricción del tiempo en cama adaptada a la persona y sus turnos.",
+          "Individualizar reducción del sedante: la pauta ASAM citada es específica de benzodiacepinas; zolpidem es un hipnótico Z y requiere evaluación propia."
+        ],
+        "education": [
+          "Explicar sueño, siestas, turnos, cafeína, alcohol y seguridad al conducir; anticipar posibles noches difíciles durante ajustes."
+        ],
+        "follow_up": [
+          "Controles cada 2–4 semanas durante TCC-I o descenso, con diario y evaluación de abstinencia."
+        ],
+        "referral": [
+          "Derivar por riesgo suicida, dependencia compleja, caídas graves o sospecha de apnea que requiera estudio especializado."
+        ]
+      },
+      "teaching_points": [
+        "La higiene del sueño aislada es insuficiente para insomnio crónico: la TCC-I es central.",
+        "El retiro debe ser compartido y adaptado al fármaco; zolpidem no es una benzodiacepina y el trabajo por turnos requiere abordaje específico."
+      ]
+    },
+    "variants": [
+      {
+        "id": "adulta_mayor",
+        "label": "Insomnio y caídas en adulta mayor",
+        "overrides": {
+          "patient": {
+            "name": "Elena Rosa Vera",
+            "age": 72,
+            "gender": "Femenino",
+            "occupation": "Jubilada",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente, acompañada por su hijo",
+            "attitude": "Teme quedar dependiente, pero no imagina dormir sin clonazepam.",
+            "opening": "Duermo mal hace años y tomo clonazepam todas las noches. Ayer casi me caigo camino al baño."
+          },
+          "public": {
+            "context": "Insomnio crónico, clonazepam prolongado, somnolencia matinal y episodio de inestabilidad nocturna."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres años de despertares frecuentes y una hora para volver a dormir, con clonazepam diario.",
+              "associated_symptoms": "Siestas de dos horas, mareo matinal y una caída sin lesión mayor.",
+              "past_history": "HTA y artrosis; refiere ronquidos leves sin pausas observadas.",
+              "medications_allergies": "Clonazepam nocturno, losartán e ibuprofeno ocasional; no alcohol.",
+              "family_social": "Vive sola, hijo visita a diario; teme perder independencia.",
+              "function": "Evita conducir, camina menos por inestabilidad y olvida pequeñas tareas.",
+              "red_flags": "Niega ideación suicida; sedación y caídas son prioridad."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta descenso lento con apoyo del hijo y cambios de horario.",
+            "patient_knowledge": "Cree que aumentar la dosis mejorará la caída por dormir mal.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 132/78, sin hipotensión ortostática marcada, orientada."
+              },
+              {
+                "maneuver": "Marcha y sueño",
+                "findings": "Marcha lenta pero estable con apoyo; somnolencia matinal referida."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "turnos",
+        "label": "Insomnio en trabajador por turnos",
+        "overrides": {
+          "patient": {
+            "name": "Sebastián Andrés Núñez",
+            "age": 36,
+            "gender": "Masculino",
+            "occupation": "Operario logístico nocturno",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Pragmático, solicita otra pastilla más fuerte.",
+            "opening": "Duermo cinco horas entre turnos y tomo zolpidem. En la pega me quedo dormido y necesito algo mejor."
+          },
+          "public": {
+            "context": "Insomnio asociado a turnos, zolpidem frecuente, cafeína alta y somnolencia durante conducción."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho meses de insomnio al dormir de día y despertares antes del turno nocturno.",
+              "associated_symptoms": "Somnolencia al conducir, irritabilidad y siestas impredecibles.",
+              "past_history": "Sin depresión previa ni ronquidos con apneas conocidas.",
+              "medications_allergies": "Zolpidem casi diario, seis cafés por turno y alcohol ocasional.",
+              "family_social": "Turnos rotativos, pareja e hijo pequeño en casa, dormitorio con luz.",
+              "function": "Conduce con sueño y ha reducido actividades familiares.",
+              "red_flags": "Priorizar riesgo vial; no ideación suicida ni psicosis."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Compromete cambios si se ofrecen medidas compatibles con turnos.",
+            "patient_knowledge": "Piensa que cambiar a otro hipnótico resolverá el problema sin modificar horarios.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FC 86/min, PA 126/80, despierto pero fatigado."
+              },
+              {
+                "maneuver": "Evaluación dirigida",
+                "findings": "Sin focalidad; cuello y vía aérea sin datos sugerentes de apnea grave."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "resp_epoc_estable",
+    "title": "Control de EPOC sin exacerbación actual",
+    "topic": "Respiratorio",
+    "subtopic": "EPOC estable: síntomas, prevención y broncodilatación",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "EPOC",
+      "GES 38",
+      "Sala ERA",
+      "técnica inhalatoria"
+    ],
+    "setting": "Sala ERA de CESFAM",
+    "summary": "Persona con EPOC confirmado en fase estable. Requiere revisar carga sintomática, exacerbaciones, tabaquismo, vacunas, técnica inhalatoria y tratamiento broncodilatador.",
+    "sources": [
+      {
+        "title": "Patologías respiratorias en APS: MINSAL, GINA y GOLD",
+        "file": "Control 2/Patologías Respiratorias/output_estudio/Resumen_Patologias_Respiratorias_APS.md",
+        "locator": "Secciones 2.2, 5.1 y 6.1–6.3: EPOC, mMRC/CAAT, GOLD y medidas generales"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Cuantifique disnea y exacerbaciones desde el último control.",
+        "Revise tabaquismo, exposiciones, vacunas y comorbilidades.",
+        "Evalúe técnica y adherencia inhalatoria.",
+        "Actualice plan broncodilatador, rehabilitación y alarmas."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "EPOC confirmado con espirometría previa, actualmente sin aumento agudo de disnea ni cambio reciente del esputo.",
+        "associated_symptoms": "Disnea de esfuerzo, tos y expectoración crónica; cuantificar mMRC/CAAT y exacerbaciones del último año.",
+        "past_history": "Tabaquismo o biomasa, comorbilidades cardiovasculares y hospitalizaciones previas.",
+        "medications_allergies": "Broncodilatadores de mantención y rescate según variante; revisar técnica y corticoides inhalados.",
+        "family_social": "Apoyo familiar, posibilidad de ejercicio y rehabilitación; exposición persistente a humo.",
+        "function": "Limitación para caminar, faenas o autocuidado; actividad física reducida.",
+        "red_flags": "Buscar exacerbación, hipoxemia, dolor torácico, signos de insuficiencia cardíaca y deterioro funcional agudo."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Signos vitales",
+          "findings": "Sin fiebre, frecuencia respiratoria y saturación según variante, sin dificultad aguda."
+        },
+        {
+          "maneuver": "Pulmón y técnica",
+          "findings": "Tórax hiperinsuflado leve o murmullo disminuido, sin crepitaciones focales; errores observables de inhalación."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Motivada por mantener independencia, pero cansada de repetir indicaciones.",
+      "patient_knowledge": "Usa el inhalador solo cuando recuerda y cree que los corticoides son necesarios en todo EPOC."
+    },
+    "expected": {
+      "diagnosis": "EPOC estable con síntomas persistentes y técnica inhalatoria subóptima, sin exacerbación actual.",
+      "differentials": [
+        "Asma o solapamiento asma–EPOC",
+        "Insuficiencia cardíaca",
+        "Bronquiectasias",
+        "Descondicionamiento físico"
+      ],
+      "checklist": [
+        {
+          "id": "sintomas",
+          "domain": "Anamnesis",
+          "item": "Cuantifica disnea con mMRC o CAAT y limitación funcional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "exacerbacion",
+          "domain": "Seguridad",
+          "item": "Busca cambio agudo de disnea/esputo y exacerbacines previas.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "confirmacion",
+          "domain": "Diagnóstico",
+          "item": "Verifica confirmación espirométrica y descarta diagnósticos alternativos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "exposicion",
+          "domain": "Anamnesis",
+          "item": "Explora tabaco, biomasa, comorbilidades y vacunación.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa saturación, trabajo respiratorio y signos cardiopulmonares.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "tecnica",
+          "domain": "Manejo",
+          "item": "Observa y corrige técnica y adherencia antes de escalar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan",
+          "domain": "Manejo",
+          "item": "Propone broncodilatación apropiada, cesación, ejercicio y vacunas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Entrega plan escrito, rehabilitación y criterios de consulta urgente.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "EPOC estable: evaluar síntomas y exacerbaciones, optimizar técnica y broncodilatación, prevenir nuevos episodios y coordinar rehabilitación.",
+        "studies": [
+          "No repetir espirometría ni imágenes sin cambio clínico; eosinófilos solo si se considera corticoide inhalado según guía."
+        ],
+        "treatment": [
+          "Mantener actividad física, cesación tabáquica y vacunación al día.",
+          "Ajustar broncodilatadores según síntomas/exacerbaciones y guía; evitar ICS indiscriminado."
+        ],
+        "education": [
+          "Practicar técnica, explicar diferencia entre mantención y rescate y revisar signos de exacerbación."
+        ],
+        "follow_up": [
+          "Control en Sala ERA con evaluación de mMRC/CAAT, adherencia y técnica."
+        ],
+        "referral": [
+          "Derivar por hipoxemia, exacerbación moderada/grave, diagnóstico dudoso o síntomas desproporcionados."
+        ]
+      },
+      "teaching_points": [
+        "En fase estable se evalúan síntomas y riesgo futuro, no solo la espirometría.",
+        "La técnica y la adherencia se revisan antes de cambiar terapia."
+      ]
+    },
+    "variants": [
+      {
+        "id": "fumador_activo",
+        "label": "EPOC sintomático con tabaquismo activo",
+        "overrides": {
+          "patient": {
+            "name": "Raúl Enrique Molina",
+            "age": 63,
+            "gender": "Masculino",
+            "occupation": "Mecánico independiente",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Defiende fumar para calmarse, aunque quiere caminar sin ahogarse.",
+            "opening": "Tengo EPOC hace cuatro años y me cuesta caminar dos cuadras. Uso el inhalador cuando me acuerdo."
+          },
+          "public": {
+            "context": "EPOC confirmado, disnea mMRC 2, sin exacerbación en un año y tabaquismo activo. Saturación 95% en reposo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "EPOC confirmado hace cuatro años, disnea progresiva al caminar dos cuadras, estable en las últimas semanas.",
+              "associated_symptoms": "Tos matinal con poco esputo claro; una exacerbación moderada hace dos años.",
+              "past_history": "40 paquetes/año de tabaco, HTA y trabajo con polvo.",
+              "medications_allergies": "Salbutamol de rescate, sin broncodilatador dual regular; técnica incorrecta.",
+              "family_social": "Vive con esposa no fumadora; fuma en el taller y en casa.",
+              "function": "Ha reducido trabajos y caminatas; mantiene independencia.",
+              "red_flags": "Sin purulencia, fiebre, edema, dolor torácico ni aumento reciente de disnea."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta fijar una fecha de cesación y aprender técnica con demostración.",
+            "patient_knowledge": "Cree que fumar ayuda a movilizar secreciones.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FR 18/min, SatO2 95%, PA 138/84, afebril."
+              },
+              {
+                "maneuver": "Pulmón e inhalador",
+                "findings": "Murmullo disminuido sin sibilancias agudas; inhala sin coordinación ni pausa."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "biomasa",
+        "label": "EPOC por exposición a biomasa",
+        "overrides": {
+          "patient": {
+            "name": "Rosa Isabel Cárdenas",
+            "age": 69,
+            "gender": "Femenino",
+            "occupation": "Ama de casa rural",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente, acompañada por su hija",
+            "attitude": "Cooperadora, preocupada por no poder cocinar como antes.",
+            "opening": "Me canso al cocinar y caminar. Nunca fumé, pero pasé años con el fogón encendido."
+          },
+          "public": {
+            "context": "EPOC confirmado por biomasa, disnea mMRC 1–2, una exacerbación el último año. Técnica con errores."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "EPOC diagnosticado hace dos años, disnea de esfuerzos moderados estable y tos diaria.",
+              "associated_symptoms": "Expectoración clara, una exacerbación tratada ambulatoriamente hace ocho meses.",
+              "past_history": "Exposición prolongada a leña, nunca tabaco; osteoporosis.",
+              "medications_allergies": "LAMA/LABA en envase presurizado, olvida dosis y no exhala antes de inhalar.",
+              "family_social": "Vivienda rural con mejor ventilación reciente; hija ayuda semanalmente.",
+              "function": "Limita cocina y caminatas, mantiene autocuidado básico.",
+              "red_flags": "Sin aumento actual de esputo, fiebre, dolor torácico ni desaturación nueva."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Aprende mejor con demostración y participación de su hija.",
+            "patient_knowledge": "Cree que dejar el fogón ya no sirve porque el daño está hecho.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FR 19/min, SatO2 94%, sin tiraje ni cianosis."
+              },
+              {
+                "maneuver": "Pulmón e inhalador",
+                "findings": "Sibilancias espiratorias aisladas, sin focalidad; no sella correctamente los labios."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "resp_asma_confirmacion",
+    "title": "Síntomas variables sugerentes de asma sin confirmación objetiva",
+    "topic": "Respiratorio",
+    "subtopic": "Confirmación diagnóstica de asma en adolescente o adulto",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "asma",
+      "espirometría",
+      "GES 61",
+      "Sala ERA"
+    ],
+    "setting": "Sala IRA/ERA según edad en CESFAM",
+    "summary": "Persona con sibilancias, tos u opresión variables. El desafío es documentar el patrón, confirmar limitación variable del flujo aéreo y evitar tratamiento crónico basado solo en salbutamol.",
+    "sources": [
+      {
+        "title": "Patologías respiratorias en APS: MINSAL, GINA y GOLD",
+        "file": "Control 2/Patologías Respiratorias/output_estudio/Resumen_Patologias_Respiratorias_APS.md",
+        "locator": "Secciones 2.2, 5.1 y 6.1–6.2: definición de asma, espirometría y respuesta broncodilatadora"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona o el cuidador en menores",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice variabilidad, gatillantes y síntomas nocturnos.",
+        "Evalúe gravedad actual y diagnósticos alternativos.",
+        "Coordine confirmación objetiva sin retrasar tratamiento necesario.",
+        "Evite esquema basado solo en SABA y entrege seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Episodios variables de sibilancias, tos, disnea u opresión torácica, con cambios en el tiempo y gatillantes identificables.",
+        "associated_symptoms": "Síntomas nocturnos, con ejercicio, aire frío, infecciones o alérgenos; puede haber atopia.",
+        "past_history": "Sin EPOC confirmada; revisar rinitis, dermatitis, cardiopatía y antecedentes familiares.",
+        "medications_allergies": "Salbutamol ocasional o sin tratamiento; no corticoide regular antes de estudio salvo necesidad clínica.",
+        "family_social": "Exposición a tabaco, humedad, mascotas o irritantes laborales; apoyo para controles.",
+        "function": "Limita deporte, sueño, estudio o trabajo de forma intermitente.",
+        "red_flags": "Buscar dificultad grave, tórax silencioso, SatO2 baja, estridor, dolor torácico o anafilaxia."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "Sin dificultad respiratoria en reposo, saturación normal en aire ambiente."
+        },
+        {
+          "maneuver": "Pulmón y ORL",
+          "findings": "Puede auscultarse normal entre episodios o con sibilancias leves; rinitis alérgica según variante."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Quiere una respuesta definitiva y puede frustrarse porque el examen entre crisis sea normal.",
+      "patient_knowledge": "Cree que usar salbutamol confirma asma y que no necesita antiinflamatorio."
+    },
+    "expected": {
+      "diagnosis": "Síndrome respiratorio variable compatible con asma, pendiente de confirmación objetiva de limitación variable del flujo aéreo.",
+      "differentials": [
+        "Disfunción de cuerdas vocales",
+        "EPOC",
+        "Rinitis con tos postnasal",
+        "Insuficiencia cardíaca",
+        "Hiperventilación"
+      ],
+      "checklist": [
+        {
+          "id": "patron",
+          "domain": "Anamnesis",
+          "item": "Documenta variabilidad, gatillantes, nocturnidad y respuesta a broncodilatador.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gravedad",
+          "domain": "Seguridad",
+          "item": "Descarta dificultad grave, tórax silencioso, hipoxemia y estridor.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "atopia",
+          "domain": "Anamnesis",
+          "item": "Explora rinitis, dermatitis, familia, exposiciones y tabaquismo.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "diferenciales",
+          "domain": "Diagnóstico",
+          "item": "Considera OLIE, EPOC, cardiopatía y otras causas según clínica.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa saturación, auscultación, ORL y signos de enfermedad alternativa.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "espirometria",
+          "domain": "Diagnóstico",
+          "item": "Coordina espirometría pre/post-BD e interpreta respuesta según edad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "no_saba",
+          "domain": "Manejo",
+          "item": "Evita mantener tratamiento basado únicamente en salbutamol.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda registro, técnica, plan de acción y reevaluación tras confirmar.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de asma: documentar patrón, confirmar variabilidad objetiva y tratar con antiinflamatorio según gravedad, no con SABA solo.",
+        "studies": [
+          "Espirometría pre y post broncodilatador; considerar registro de peak flow o derivación para provocación si persiste sospecha con prueba normal."
+        ],
+        "treatment": [
+          "Salbutamol como rescate mientras se confirma si hay síntomas, con técnica adecuada.",
+          "Iniciar esquema con corticoide inhalado según evaluación y guía, sin demorar si hay exacerbación."
+        ],
+        "education": [
+          "Explicar que una auscultación normal no descarta asma y enseñar registro de síntomas y alarma."
+        ],
+        "follow_up": [
+          "Control con resultado espirométrico, revisión de control, adherencia y técnica."
+        ],
+        "referral": [
+          "Urgencia por crisis grave; especialidad si diagnóstico dudoso, síntomas persistentes pese a tratamiento o pruebas no concluyentes."
+        ]
+      },
+      "teaching_points": [
+        "El asma combina síntomas variables y evidencia objetiva de limitación variable del flujo aéreo.",
+        "La respuesta a salbutamol orienta, pero no sustituye una evaluación diagnóstica completa."
+      ]
+    },
+    "variants": [
+      {
+        "id": "adolescente",
+        "label": "Adolescente con tos nocturna y ejercicio",
+        "overrides": {
+          "patient": {
+            "name": "Martina Joséfa Leiva",
+            "age": 16,
+            "gender": "Femenino",
+            "occupation": "Estudiante de enseñanza media",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia adolescente, acompañada por su madre",
+            "attitude": "Le preocupa que la dejen fuera del equipo de vóleibol.",
+            "opening": "Me da tos en la noche y cuando juego me silba el pecho. Solo he usado el inhalador de una amiga."
+          },
+          "public": {
+            "context": "Adolescente con síntomas variables seis meses, rinitis y buena respuesta referida a salbutamol. Sin crisis actual."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Seis meses de tos y sibilancias con ejercicio y aire frío, episodios intermitentes.",
+              "associated_symptoms": "Tos nocturna semanal y rinitis estacional; sin fiebre ni dolor torácico.",
+              "past_history": "Dermatitis atópica infantil; madre con asma.",
+              "medications_allergies": "Salbutamol prestado dos veces con mejoría; sin controlador.",
+              "family_social": "No fuma, vive con gato y madre fumadora en terraza.",
+              "function": "Evita educación física por vergüenza de los síntomas.",
+              "red_flags": "Sin estridor, disnea en reposo, hipoxemia o anafilaxia."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Participa si el objetivo es volver al deporte con seguridad.",
+            "patient_knowledge": "Cree que compartir inhaladores es seguro y suficiente para confirmar.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FR 16/min, SatO2 99%, sin trabajo respiratorio."
+              },
+              {
+                "maneuver": "Pulmón y ORL",
+                "findings": "Auscultación normal en reposo, mucosa nasal pálida y congestión."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "adulto",
+        "label": "Adulto con síntomas variables y tabaquismo",
+        "overrides": {
+          "patient": {
+            "name": "Andrés Felipe Sánchez",
+            "age": 42,
+            "gender": "Masculino",
+            "occupation": "Cocinero",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Duda entre asma y 'pulmón de fumador'; quiere dejar de despertar.",
+            "opening": "Despierto con opresión y silbidos desde hace un año. Fumo, pero los síntomas cambian mucho de una semana a otra."
+          },
+          "public": {
+            "context": "Adulto con síntomas variables, rinitis y tabaquismo moderado. Requiere diferenciar asma de EPOC."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Un año de opresión y sibilancias que cambian semana a semana, peores de noche y con humo.",
+              "associated_symptoms": "Rinitis crónica y tos matinal; sin expectoración purulenta.",
+              "past_history": "Diez paquetes/año; padre con rinitis alérgica, sin EPOC familiar.",
+              "medications_allergies": "Salbutamol ocasional con alivio rápido; no controlador.",
+              "family_social": "Trabaja con humo y vapores; vive con pareja no fumadora.",
+              "function": "Deja de trotar y duerme mal dos noches por semana.",
+              "red_flags": "Sin edema, dolor de pecho, hemoptisis ni dificultad en reposo."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta espirometría y cesación si se explica el objetivo diagnóstico.",
+            "patient_knowledge": "Asume que toda obstrucción en fumador es EPOC.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FR 17/min, SatO2 98%, afebril."
+              },
+              {
+                "maneuver": "Pulmón y ORL",
+                "findings": "Sibilancias espiratorias aisladas, rinitis; sin signos de insuficiencia cardíaca."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "resp_rehabilitacion_post_covid",
+    "title": "Limitación funcional persistente después de COVID-19",
+    "topic": "Respiratorio",
+    "subtopic": "Evaluación y rehabilitación posterior a COVID-19",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "COVID-19",
+      "rehabilitación",
+      "GES 87",
+      "disnea"
+    ],
+    "setting": "Control post-alta y rehabilitación en CESFAM",
+    "summary": "Paciente con fatiga o disnea tras COVID-19. Requiere descartar complicaciones, medir repercusión funcional y coordinar rehabilitación sin atribuir automáticamente los síntomas a ansiedad.",
+    "sources": [
+      {
+        "title": "Patologías respiratorias en APS: MINSAL, GINA y GOLD",
+        "file": "Control 2/Patologías Respiratorias/output_estudio/Resumen_Patologias_Respiratorias_APS.md",
+        "locator": "Sección 2.1 GES 87 rehabilitación SARS-CoV-2; sección 4 banderas rojas; sección 6 manejo y derivación"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona, con apoyo de cuidador si corresponde",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Reconstruya infección, tratamiento y trayectoria funcional.",
+        "Descarte hipoxemia, cardiopatía, tromboembolismo y otras alarmas.",
+        "Evalúe disnea, fatiga, sueño, ánimo y actividades diarias.",
+        "Coordine rehabilitación y autocuidado con metas graduales."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Tras COVID-19 confirmado persisten fatiga, disnea de esfuerzo o intolerancia al ejercicio, con curso estático o fluctuante.",
+        "associated_symptoms": "Puede haber tos, palpitaciones, alteración del sueño, niebla mental y ansiedad por los síntomas.",
+        "past_history": "Precisar hospitalización, oxígeno, comorbilidades cardiopulmonares y funcionalidad previa.",
+        "medications_allergies": "Broncodilatadores o fármacos iniciados sin indicación clara; revisar automedicación y suplementos.",
+        "family_social": "Red de apoyo, trabajo y barreras para rehabilitación; posible miedo al esfuerzo.",
+        "function": "Ha disminuido caminatas, trabajo o autocuidado respecto del basal.",
+        "red_flags": "Dolor torácico, síncope, disnea progresiva, hemoptisis, hipoxemia, edema o focalidad requieren evaluación urgente."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Signos vitales",
+          "findings": "Saturación y frecuencia según variante, sin dificultad respiratoria en reposo salvo alarma."
+        },
+        {
+          "maneuver": "Cardiopulmonar y funcional",
+          "findings": "Auscultación sin foco agudo; observar tolerancia a actividad simple sin provocar agotamiento."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Frustrada por no recuperar el nivel previo; necesita validación y metas medibles.",
+      "patient_knowledge": "Alterna entre temer hacer ejercicio y querer forzar entrenamiento para recuperarse rápido."
+    },
+    "expected": {
+      "diagnosis": "Secuelas funcionales posteriores a COVID-19 con necesidad de evaluación dirigida y rehabilitación, sin signos de urgencia en la presentación estable.",
+      "differentials": [
+        "Anemia o descondicionamiento",
+        "Trastorno cardiopulmonar",
+        "Ansiedad o depresión",
+        "Síndrome post-COVID",
+        "Asma o EPOC descompensada"
+      ],
+      "checklist": [
+        {
+          "id": "trayectoria",
+          "domain": "Anamnesis",
+          "item": "Precisa COVID, hospitalización, basal y evolución funcional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarmas",
+          "domain": "Seguridad",
+          "item": "Busca dolor torácico, síncope, disnea progresiva, hemoptisis e hipoxemia.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "funcion",
+          "domain": "Anamnesis",
+          "item": "Mide disnea, fatiga, sueño, cognición y actividades diarias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diferenciales",
+          "domain": "Diagnóstico",
+          "item": "Considera anemia, cardiopatía, EPOC/asma y salud mental sin atribución automática.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa saturación, signos cardiopulmonares y tolerancia funcional prudente.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "estudios",
+          "domain": "Diagnóstico",
+          "item": "Solicita estudios dirigidos por clínica y evita paneles indiscriminados.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "rehab",
+          "domain": "Manejo",
+          "item": "Propone rehabilitación gradual con metas y prevención de sobreesfuerzo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Coordina GES 87 cuando corresponda, control y criterios de derivación.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Evaluar secuelas post-COVID con enfoque funcional y de seguridad, descartar complicaciones y derivar a rehabilitación con metas graduales.",
+        "studies": [
+          "Saturación y exámenes dirigidos según síntomas; no solicitar imágenes ni paneles extensos sin hallazgos."
+        ],
+        "treatment": [
+          "Rehabilitación respiratoria y ejercicio dosificado, adaptado a tolerancia y comorbilidad.",
+          "Manejo de sueño, salud mental y comorbilidades; evitar fármacos sin indicación."
+        ],
+        "education": [
+          "Explicar curso fluctuante, evitar tanto inactividad prolongada como sobreesfuerzo y registrar síntomas."
+        ],
+        "follow_up": [
+          "Controles con metas funcionales y activación de rehabilitación GES 87 cuando corresponda."
+        ],
+        "referral": [
+          "Urgencia por hipoxemia, dolor torácico o disnea progresiva; especialidad si limitación persiste o hay hallazgos específicos."
+        ]
+      },
+      "teaching_points": [
+        "La rehabilitación parte por medir función y seguridad, no por etiquetar los síntomas como ansiedad.",
+        "El progreso debe ser gradual y adaptado a la respuesta posterior al esfuerzo."
+      ]
+    },
+    "variants": [
+      {
+        "id": "post_hospital",
+        "label": "Fatiga posterior a hospitalización",
+        "overrides": {
+          "patient": {
+            "name": "Héctor Manuel Riquelme",
+            "age": 58,
+            "gender": "Masculino",
+            "occupation": "Conductor de camión",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Ansioso por volver a trabajar y frustrado por la fatiga.",
+            "opening": "Salí hace tres semanas del hospital por COVID y todavía me canso al subir una escalera. Necesito manejar."
+          },
+          "public": {
+            "context": "Tres semanas post-alta por neumonía COVID, fatiga y disnea a esfuerzos, saturación estable en reposo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Hospitalizado por neumonía COVID con oxígeno, alta hace tres semanas; antes independiente y activo.",
+              "associated_symptoms": "Fatiga tras ducha y escalera, tos ocasional y sueño interrumpido; sin dolor torácico.",
+              "past_history": "HTA y obesidad, sin EPOC; antes caminaba una hora.",
+              "medications_allergies": "Losartán; usa salbutamol por cuenta propia sin mejoría.",
+              "family_social": "Esposa ayuda, licencia laboral termina pronto; teme perder empleo.",
+              "function": "Solo camina dentro de casa y evita ducha caliente por fatiga.",
+              "red_flags": "Sin síncope, hemoptisis, edema, disnea progresiva ni desaturación en reposo."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta rehabilitación si incluye plan para retorno laboral seguro.",
+            "patient_knowledge": "Cree que salbutamol acelerará la recuperación de la fatiga.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FR 18/min, SatO2 96%, PA 134/82, sin tiraje."
+              },
+              {
+                "maneuver": "Cardiopulmonar",
+                "findings": "Sin crepitaciones ni edema; aumenta disnea leve al marchar dos minutos sin agotamiento."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "ambulatorio",
+        "label": "Intolerancia al ejercicio tras COVID ambulatorio",
+        "overrides": {
+          "patient": {
+            "name": "Javiera Paz Contreras",
+            "age": 34,
+            "gender": "Femenino",
+            "occupation": "Profesora de educación básica",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Preocupada porque le dijeron que todo era ansiedad.",
+            "opening": "Desde el COVID de hace dos meses me fatigo hablando toda la clase y a veces me palpita el corazón."
+          },
+          "public": {
+            "context": "Dos meses de fatiga y palpitaciones tras COVID ambulatorio, sin signos actuales de urgencia."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "COVID ambulatorio hace dos meses, posteriormente fatiga fluctuante tras clases y ejercicio.",
+              "associated_symptoms": "Palpitaciones breves, cefalea muscular y peor sueño; niega síncope y dolor torácico.",
+              "past_history": "Sin cardiopatía, asma ni anemia conocida; antes trotaba tres veces por semana.",
+              "medications_allergies": "Anticonceptivo oral y suplementos sin evidencia; no broncodilatadores.",
+              "family_social": "Vive sola, hermana cerca; trabajo exige voz y estar de pie.",
+              "function": "Ha reducido clases prácticas y ejercicio por temor a empeorar.",
+              "red_flags": "Sin disnea progresiva, hemoptisis, edema unilateral ni pérdida de conciencia."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Se siente escuchada cuando se evalúa función sin descartar también salud mental.",
+            "patient_knowledge": "Piensa que debe elegir entre reposo absoluto o retomar todo el ejercicio.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "FC 88/min, PA 112/70, SatO2 99%, afebril."
+              },
+              {
+                "maneuver": "Cardiopulmonar y funcional",
+                "findings": "Sin soplo nuevo, congestión ni foco pulmonar; tolera marcha breve sin desaturar."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

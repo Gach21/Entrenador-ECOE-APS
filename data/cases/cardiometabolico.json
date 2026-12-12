@@ -1,0 +1,1988 @@
+[
+  {
+    "id": "hta_confirmacion_diagnostica",
+    "title": "Cifras elevadas repetidas sin diagnóstico previo de hipertensión",
+    "topic": "Hipertensión arterial",
+    "subtopic": "Confirmación diagnóstica de hipertensión arterial en APS",
+    "difficulty": "Básico",
+    "duration_minutes": 10,
+    "tags": [
+      "hipertensión",
+      "MAPA",
+      "perfil de PA",
+      "diagnóstico"
+    ],
+    "setting": "Consulta de morbilidad y control cardiovascular en CESFAM",
+    "summary": "Persona con presión elevada en controles previos, asintomática. Requiere confirmar medición, descartar daño agudo, coordinar confirmación y evaluar riesgo cardiovascular.",
+    "sources": [
+      {
+        "title": "Guía de Práctica Clínica MINSAL: hipertensión arterial primaria",
+        "file": "Control 1/08.-RE_GPC-HTA-Final_2018v5.pdf",
+        "locator": "Recomendaciones Dg.1–Dg.3 y T.1–T.9, páginas 3–5: confirmación, metas, tratamiento y seguimiento"
+      },
+      {
+        "title": "Vía clínica HEARTS para hipertensión arterial en APS",
+        "file": "Via_Clinica_HTA_HEARTS_APS_MINSAL.pdf",
+        "locator": "Vía clínica completa, páginas 1–4: evaluación y manejo en APS"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Revise técnica, equipo y cifras previas.",
+        "Descarte síntomas de daño agudo de órgano blanco.",
+        "Coordine MAPA o perfil de presión arterial.",
+        "Evalúe factores de riesgo y antecedentes para el control inicial."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Cifras de presión elevadas en una o más mediciones, sin diagnóstico confirmado ni síntomas actuales.",
+        "associated_symptoms": "Puede referir cefalea leve inespecífica, ansiedad por medirse o ausencia completa de síntomas.",
+        "past_history": "Antecedentes familiares de HTA, peso, función renal y enfermedades cardiovasculares según variante.",
+        "medications_allergies": "Revisar AINE, descongestionantes, corticoides, anticonceptivos y automedicación.",
+        "family_social": "Sal, alcohol, tabaco, actividad física, trabajo y apoyo para automonitoreo.",
+        "function": "Sin limitación funcional; preocupación por recibir un diagnóstico crónico.",
+        "red_flags": "Dolor torácico, disnea aguda, déficit neurológico, alteración visual brusca o confusión obligan a evaluación urgente."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Medición correcta",
+          "findings": "Reposo, brazo apoyado y manguito adecuado; cifras según variante, sin signos de emergencia."
+        },
+        {
+          "maneuver": "Evaluación cardiovascular",
+          "findings": "Pulsos simétricos, sin soplo nuevo, edema ni focalidad neurológica."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Preocupada por quedar hipertensa; acepta registrar mediciones con instrucciones concretas.",
+      "patient_knowledge": "Cree que una sola cifra alta confirma hipertensión o que puede olvidarla si no tiene síntomas."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de hipertensión arterial por cifras elevadas, pendiente de confirmación con MAPA o perfil de presión arterial, sin daño agudo evidente.",
+      "differentials": [
+        "Hipertensión de bata blanca",
+        "Hipertensión enmascarada",
+        "HTA secundaria según clínica",
+        "Error de técnica o manguito"
+      ],
+      "checklist": [
+        {
+          "id": "cifras",
+          "domain": "Anamnesis",
+          "item": "Revisa cifras previas, contexto, equipo y técnica de medición.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "emergencia",
+          "domain": "Seguridad",
+          "item": "Descarta dolor torácico, disnea, déficit neurológico y daño visual agudo.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "medicion",
+          "domain": "Examen físico",
+          "item": "Repite PA con técnica y manguito adecuados, y evalúa signos cardiovasculares.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "farmacos",
+          "domain": "Anamnesis",
+          "item": "Indaga fármacos y sustancias que elevan presión arterial.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "confirmacion",
+          "domain": "Diagnóstico",
+          "item": "Propone MAPA o perfil con mediciones en días diferentes.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "riesgo",
+          "domain": "Diagnóstico",
+          "item": "Evalúa riesgo cardiovascular y pesquisa inicial de órgano blanco.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "estilo",
+          "domain": "Manejo",
+          "item": "Entrega medidas de estilo de vida sin retrasar confirmación.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda control con registros y signos de alarma.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de HTA: confirmar con MAPA o perfil, evaluar riesgo y daño de órgano blanco y descartar urgencia antes del manejo ambulatorio.",
+        "studies": [
+          "Creatinina, potasio, glicemia, lípidos, orina y ECG según evaluación inicial y norma; no estudios de HTA secundaria sin sospecha."
+        ],
+        "treatment": [
+          "Medidas de alimentación, actividad física, alcohol y tabaco.",
+          "Definir tratamiento farmacológico después de confirmar y estratificar, salvo indicación urgente."
+        ],
+        "education": [
+          "Enseñar técnica de medición y registro; explicar que la HTA suele ser asintomática."
+        ],
+        "follow_up": [
+          "Control con MAPA/perfil y exámenes para decidir manejo y metas individualizadas."
+        ],
+        "referral": [
+          "Urgencia por signos de daño agudo; especialidad si sospecha de causa secundaria o HTA resistente."
+        ]
+      },
+      "teaching_points": [
+        "Una cifra aislada no confirma HTA, pero tampoco debe ignorarse.",
+        "La técnica de medición y la estratificación de riesgo son parte del diagnóstico."
+      ]
+    },
+    "variants": [
+      {
+        "id": "control_preventivo",
+        "label": "Cifra elevada en control preventivo",
+        "overrides": {
+          "patient": {
+            "name": "Claudia Marcela Vera",
+            "age": 46,
+            "gender": "Femenino",
+            "occupation": "Secretaria de colegio",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Ansiosa porque su padre tuvo un ACV.",
+            "opening": "En dos controles me salió la presión alta. Me siento bien, pero no quiero esperar a que me pase algo."
+          },
+          "public": {
+            "context": "PA 148/92 y 146/90 en dos controles, actualmente asintomática. Sin mediciones domiciliarias estandarizadas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos cifras ambulatorias alrededor de 148/90 en un mes, sin diagnóstico previo.",
+              "associated_symptoms": "Cefalea ocasional al final del día, sin rasgos de alarma.",
+              "past_history": "Madre con HTA y padre con ACV; sin DM ni ERC conocida.",
+              "medications_allergies": "Anticonceptivo oral combinado e ibuprofeno ocasional.",
+              "family_social": "Alta ingesta de sal, poco ejercicio, no fuma; esposo puede ayudar con registro.",
+              "function": "Trabajo y función conservados, duerme seis horas.",
+              "red_flags": "Niega dolor torácico, disnea, déficit neurológico o alteración visual."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta perfil y cambios iniciales al comprender el riesgo familiar.",
+            "patient_knowledge": "Cree que el anticonceptivo no influye en la presión.",
+            "physical_exam": [
+              {
+                "maneuver": "Medición seriada",
+                "findings": "PA 146/90 y 144/90 tras reposo, manguito adecuado, FC 78/min."
+              },
+              {
+                "maneuver": "Cardiovascular y neurológico",
+                "findings": "Sin soplo, edema, déficit ni papila anormal a la evaluación disponible."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "joven",
+        "label": "Cifras elevadas en persona joven con energéticos",
+        "overrides": {
+          "patient": {
+            "name": "Nicolás Andrés Pino",
+            "age": 29,
+            "gender": "Masculino",
+            "occupation": "Repartidor en motocicleta",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Escéptico porque se siente sano y joven.",
+            "opening": "En la farmacia me midieron 155/95. Debe ser estrés porque no tengo ningún síntoma."
+          },
+          "public": {
+            "context": "Dos lecturas elevadas en farmacia y una en CESFAM, consumo alto de energéticos. Sin daño agudo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres lecturas elevadas en dos semanas, sin confirmación domiciliaria ni diagnóstico previo.",
+              "associated_symptoms": "Palpitaciones tras energéticos, cefalea leve ocasional.",
+              "past_history": "Padre hipertenso desde joven; sin enfermedad renal conocida.",
+              "medications_allergies": "Cuatro energéticos diarios, nicotina ocasional y descongestionantes en resfríos.",
+              "family_social": "Turnos irregulares, comida rápida, poco sueño y no ejercicio.",
+              "function": "Función normal, preocupación por perder licencia si queda hipertenso.",
+              "red_flags": "Niega dolor torácico, disnea, síncope, focalidad y alteración visual."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta reducir energéticos y medir en casa al vincularlo con su trabajo.",
+            "patient_knowledge": "Piensa que a su edad la presión alta no produce consecuencias.",
+            "physical_exam": [
+              {
+                "maneuver": "Medición seriada",
+                "findings": "PA 150/94 y 148/92, FC 96/min, sin soplo."
+              },
+              {
+                "maneuver": "Evaluación dirigida",
+                "findings": "Pulsos femorales presentes y simétricos, sin déficit; IMC elevado."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hta_no_controlada_adherencia",
+    "title": "Hipertensión conocida con cifras sobre meta y adherencia irregular",
+    "topic": "Hipertensión arterial",
+    "subtopic": "Reevaluación de HTA no controlada y optimización terapéutica",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "hipertensión",
+      "adherencia",
+      "Sala ERA",
+      "automonitoreo"
+    ],
+    "setting": "Control crónico y Sala ERA en CESFAM",
+    "summary": "Paciente hipertenso con cifras persistentemente elevadas. Antes de escalar se debe confirmar medición, adherencia, fármacos interferentes, efectos adversos y riesgo global.",
+    "sources": [
+      {
+        "title": "Guía de Práctica Clínica MINSAL: hipertensión arterial primaria",
+        "file": "Control 1/08.-RE_GPC-HTA-Final_2018v5.pdf",
+        "locator": "Recomendaciones Dg.1–Dg.3 y T.1–T.9, páginas 3–5: confirmación, metas, tratamiento y seguimiento"
+      },
+      {
+        "title": "Vía clínica HEARTS para hipertensión arterial en APS",
+        "file": "Via_Clinica_HTA_HEARTS_APS_MINSAL.pdf",
+        "locator": "Vía clínica completa, páginas 1–4: evaluación y manejo en APS"
+      },
+      {
+        "title": "Protocolo HEARTS de tratamiento con losartán, amlodipino e hidroclorotiazida",
+        "file": "Algoritmo_Tratamiento_HTA_HEARTS_Losartan.pdf",
+        "locator": "Página 1: excepciones, precauciones, riesgo cardiovascular y metas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Confirme cifras y técnica domiciliaria.",
+        "Explore adherencia sin juicio, efectos adversos y barreras.",
+        "Revise comorbilidades, función renal, potasio y fármacos interferentes.",
+        "Ajuste tratamiento y seguimiento según riesgo y tolerancia."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "HTA diagnosticada previamente con cifras sobre meta en controles o domicilio, sin síntomas de daño agudo.",
+        "associated_symptoms": "Puede referir cefalea, mareo por fármacos, edema, fatiga o ausencia de síntomas.",
+        "past_history": "Duración de HTA, DM/ERC, eventos cardiovasculares y controles previos.",
+        "medications_allergies": "Antihipertensivos prescritos con omisiones, AINE y automedicación; verificar dosis y duplicidad.",
+        "family_social": "Costo, turnos, creencias y apoyo para medicamentos y registro.",
+        "function": "Puede mantener función, pero con mala adherencia y preocupación por efectos.",
+        "red_flags": "Emergencia hipertensiva si daño agudo; no atribuir todo a falta de adherencia sin evaluar técnica y causas secundarias."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "PA y estado general",
+          "findings": "Cifras elevadas repetidas, sin dificultad respiratoria ni déficit neurológico."
+        },
+        {
+          "maneuver": "Cardiovascular y efectos",
+          "findings": "Evaluar edema, perfusión, peso y signos de intolerancia; examen neurológico sin focalidad."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Puede sentirse acusada por la mala adherencia; mejora con entrevista no punitiva.",
+      "patient_knowledge": "Suspende cuando se siente bien o cuando aparece un efecto adverso sin consultar."
+    },
+    "expected": {
+      "diagnosis": "HTA conocida con control insuficiente asociado a adherencia irregular y/o esquema subóptimo, sin emergencia hipertensiva actual.",
+      "differentials": [
+        "Medición incorrecta o bata blanca",
+        "HTA resistente",
+        "HTA secundaria",
+        "Efecto de AINE u otros fármacos"
+      ],
+      "checklist": [
+        {
+          "id": "registro",
+          "domain": "Anamnesis",
+          "item": "Revisa registros y técnica de medición domiciliaria y ambulatoria.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarma",
+          "domain": "Seguridad",
+          "item": "Descarta síntomas de daño agudo de órgano blanco.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "adherencia",
+          "domain": "Anamnesis",
+          "item": "Explora omisiones, barreras y efectos sin juicio.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "interferentes",
+          "domain": "Anamnesis",
+          "item": "Revisa AINE, descongestionantes, alcohol y otros fármacos.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Repite PA y evalúa edema, peso, perfusión y signos neurológicos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "laboratorio",
+          "domain": "Diagnóstico",
+          "item": "Revisa creatinina, potasio y riesgo antes de ajustar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "ajuste",
+          "domain": "Manejo",
+          "item": "Optimiza esquema y adherencia considerando excepciones y metas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda automonitoreo, control cercano y derivación si resistencia.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "HTA no controlada: confirmar cifras, abordar adherencia e interferentes, revisar seguridad y ajustar tratamiento con seguimiento cercano.",
+        "studies": [
+          "Creatinina y potasio antes y después de ajustes según fármaco; laboratorio cardiovascular y ECG según norma."
+        ],
+        "treatment": [
+          "Simplificar horarios, resolver efectos y retirar interferentes cuando sea posible.",
+          "Ajustar antihipertensivos según vía clínica, riesgo y contraindicaciones; no automedicación."
+        ],
+        "education": [
+          "Explicar metas individualizadas, medición domiciliaria y conducta ante olvidos o efectos."
+        ],
+        "follow_up": [
+          "Control en semanas con registro, PA y laboratorio cuando corresponda."
+        ],
+        "referral": [
+          "Urgencia por daño agudo; especialidad si HTA resistente, sospecha secundaria o deterioro renal."
+        ]
+      },
+      "teaching_points": [
+        "La falta de control no equivale automáticamente a HTA resistente.",
+        "La adherencia se aborda como problema compartido, no como culpa del paciente."
+      ]
+    },
+    "variants": [
+      {
+        "id": "aine",
+        "label": "Control insuficiente asociado a AINE y olvidos",
+        "overrides": {
+          "patient": {
+            "name": "Jorge Enrique Salas",
+            "age": 61,
+            "gender": "Masculino",
+            "occupation": "Taxista",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Justifica los olvidos por turnos y no había mencionado el ibuprofeno.",
+            "opening": "Tomo las pastillas casi todos los días, pero la presión sigue alta. Además uso ibuprofeno para la rodilla."
+          },
+          "public": {
+            "context": "HTA de seis años, PA 154/94, omisiones por turnos e ibuprofeno frecuente. Sin daño agudo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Seis años de HTA, últimos tres meses con registros 150–160/90–96.",
+              "associated_symptoms": "Dolor de rodilla y mareo ocasional al levantarse, sin síntomas cardiopulmonares.",
+              "past_history": "Sin DM ni ERC conocida; artrosis de rodilla.",
+              "medications_allergies": "Losartán prescrito, olvida cuatro dosis/semana e ibuprofeno casi diario.",
+              "family_social": "Turnos largos, toma remedios en horarios variables, esposa ayuda a organizar.",
+              "function": "Mantiene trabajo, camina menos por dolor y preocupación por PA.",
+              "red_flags": "Niega dolor torácico, disnea, focalidad y alteración visual."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta usar pastillero y cambiar estrategia analgésica tras explicación.",
+            "patient_knowledge": "Cree que los AINE de venta libre no afectan la presión.",
+            "physical_exam": [
+              {
+                "maneuver": "Medición seriada",
+                "findings": "PA 154/94 y 152/92, FC 76/min."
+              },
+              {
+                "maneuver": "Cardiovascular",
+                "findings": "Sin edema ni signos de IC; examen neurológico normal."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "edema",
+        "label": "Amlodipino suspendido por edema",
+        "overrides": {
+          "patient": {
+            "name": "Ana María Contreras",
+            "age": 67,
+            "gender": "Femenino",
+            "occupation": "Comerciante de feria libre",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Preocupada por las piernas hinchadas y molesta por no haber sido escuchada.",
+            "opening": "Dejé el amlodipino porque me hinchaba los pies. Desde entonces la presión anda altísima."
+          },
+          "public": {
+            "context": "HTA con PA 160/92 tras suspensión por edema, adherencia irregular y cifras domiciliarias elevadas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Diez años de HTA, hace un mes suspendió amlodipino por edema bilateral.",
+              "associated_symptoms": "Edema vespertino sin disnea, cefalea leve al final del día.",
+              "past_history": "Sin IC conocida, creatinina previa conservada, artrosis.",
+              "medications_allergies": "Losartán irregular y amlodipino suspendido por cuenta propia.",
+              "family_social": "Trabaja de pie, dieta alta en sal, hija compra medicamentos.",
+              "function": "Mantiene trabajo con molestias, evita controles por temor a retiro de licencia.",
+              "red_flags": "Niega disnea, dolor torácico, edema unilateral doloroso y déficit neurológico."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Mejora al validar el efecto y ofrecer alternativas con control.",
+            "patient_knowledge": "Asume que todo edema es daño renal y que no existen alternativas.",
+            "physical_exam": [
+              {
+                "maneuver": "Medición seriada",
+                "findings": "PA 160/92 y 158/90, FC 80/min."
+              },
+              {
+                "maneuver": "Cardiovascular",
+                "findings": "Edema bilateral leve sin eritema, pulsos presentes, sin signos de IC."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hta_riesgo_cardiovascular",
+    "title": "Hipertensión y evaluación integral del riesgo cardiovascular",
+    "topic": "Hipertensión arterial",
+    "subtopic": "Estratificación de riesgo y pesquisa de daño de órgano blanco",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "riesgo cardiovascular",
+      "hipertensión",
+      "prevención",
+      "ERC"
+    ],
+    "setting": "Control cardiovascular en CESFAM",
+    "summary": "Paciente con HTA y varios factores de riesgo. Requiere integrar PA, lípidos, diabetes, tabaco, función renal y antecedentes para priorizar un plan preventivo completo.",
+    "sources": [
+      {
+        "title": "Guía de Práctica Clínica MINSAL: hipertensión arterial primaria",
+        "file": "Control 1/08.-RE_GPC-HTA-Final_2018v5.pdf",
+        "locator": "Recomendaciones Dg.1–Dg.3 y T.1–T.9, páginas 3–5: confirmación, metas, tratamiento y seguimiento"
+      },
+      {
+        "title": "Vía clínica HEARTS para hipertensión arterial en APS",
+        "file": "Via_Clinica_HTA_HEARTS_APS_MINSAL.pdf",
+        "locator": "Vía clínica completa, páginas 1–4: evaluación y manejo en APS"
+      },
+      {
+        "title": "Protocolo HEARTS de tratamiento antihipertensivo",
+        "file": "Algoritmo_Tratamiento_HTA_HEARTS_Losartan.pdf",
+        "locator": "Página 1: definición de alto riesgo, albuminuria, metas y prevención cardiovascular"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Identifique todos los factores de riesgo y enfermedad establecida.",
+        "Pesquice daño renal, cardíaco y vascular según norma.",
+        "Defina metas y prioridades compartidas.",
+        "Coordine tratamiento integral y seguimiento sin fragmentar controles."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "HTA en seguimiento con factores de riesgo agrupados o enfermedad cardiovascular previa, sin evento agudo actual.",
+        "associated_symptoms": "Puede referir disnea de esfuerzo, claudicación, síntomas urinarios o ausencia de síntomas.",
+        "past_history": "DM, ERC, tabaquismo, dislipidemia, obesidad, ACV/IAM y antecedentes familiares.",
+        "medications_allergies": "Antihipertensivos, estatinas y antiagregantes según indicación; revisar suspensión y efectos.",
+        "family_social": "Alimentación, actividad, trabajo y apoyo social para cambios sostenibles.",
+        "function": "Puede minimizar riesgo por ausencia de síntomas o sentirse abrumado por múltiples metas.",
+        "red_flags": "Dolor torácico, signos de IC, focalidad, claudicación de reposo o deterioro renal agudo requieren otra vía de atención."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Antropometría y PA",
+          "findings": "PA, IMC y cintura según variante; sin compromiso agudo."
+        },
+        {
+          "maneuver": "Cardiovascular y pies",
+          "findings": "Evaluar soplo, edema, pulsos y signos de enfermedad vascular; sin focalidad."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Sobrepasada por indicaciones múltiples; responde a priorización y metas pequeñas.",
+      "patient_knowledge": "Cree que controlar la presión basta y que una estatina se indica solo si el colesterol es muy alto."
+    },
+    "expected": {
+      "diagnosis": "HTA con riesgo cardiovascular elevado por factores agrupados o enfermedad asociada, que requiere prevención integral y pesquisa de daño de órgano blanco.",
+      "differentials": [
+        "ERC no detectada",
+        "Diabetes no diagnosticada",
+        "Enfermedad cardiovascular subclínica",
+        "HTA secundaria según hallazgos"
+      ],
+      "checklist": [
+        {
+          "id": "factores",
+          "domain": "Anamnesis",
+          "item": "Identifica tabaco, DM, lípidos, ERC, obesidad y eventos previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarma",
+          "domain": "Seguridad",
+          "item": "Descarta síntomas cardiovasculares y neurológicos agudos.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Mide PA, antropometría, pulsos, edema y signos vasculares.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "organo",
+          "domain": "Diagnóstico",
+          "item": "Solicita evaluación renal, metabólica y ECG según norma.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "estratifica",
+          "domain": "Diagnóstico",
+          "item": "Integra factores y enfermedad para estimar riesgo y metas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "integral",
+          "domain": "Manejo",
+          "item": "Aborda PA, lípidos, tabaco, alimentación y actividad física.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "evita_dano",
+          "domain": "Manejo",
+          "item": "No indica antiagregación ni fármacos sin evaluar indicación y riesgo.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Coordina controles integrados y adherencia con metas compartidas.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "HTA con riesgo elevado: integrar prevención cardiovascular, evaluar daño de órgano blanco y acordar metas y tratamiento coordinado.",
+        "studies": [
+          "Creatinina/VFGe, albuminuria según corresponda, glicemia/HbA1c, lípidos, potasio y ECG según norma."
+        ],
+        "treatment": [
+          "Antihipertensivo según metas y comorbilidad; estatina cuando el riesgo lo indique.",
+          "Cesación tabáquica, alimentación saludable, actividad física y manejo de DM/ERC."
+        ],
+        "education": [
+          "Explicar riesgo absoluto y priorizar cambios sostenibles sin prometer resultados inmediatos."
+        ],
+        "follow_up": [
+          "Control integrado de PA, laboratorio, adherencia y efectos adversos."
+        ],
+        "referral": [
+          "Especialidad por enfermedad compleja, ERC avanzada, sospecha secundaria o control insuficiente."
+        ]
+      },
+      "teaching_points": [
+        "La presión es solo una parte del riesgo cardiovascular.",
+        "La albuminuria y la ERC modifican prioridades y metas de manejo."
+      ]
+    },
+    "variants": [
+      {
+        "id": "diabetes_erc",
+        "label": "HTA con diabetes y posible compromiso renal",
+        "overrides": {
+          "patient": {
+            "name": "Luis Fernando Rojas",
+            "age": 64,
+            "gender": "Masculino",
+            "occupation": "Carpintero",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Cansado de exámenes, pregunta si puede preocuparse solo de la presión.",
+            "opening": "Tengo presión y azúcar alta. No entiendo para qué tantos exámenes si me siento bien."
+          },
+          "public": {
+            "context": "HTA y DM2, PA 146/88, orina con albuminuria pendiente y múltiples factores de riesgo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "HTA y DM2 de ocho años, PA persistentemente sobre meta, sin síntomas agudos.",
+              "associated_symptoms": "Poliuria leve atribuida a DM, sin disnea ni dolor torácico.",
+              "past_history": "DM2, exfumador, IMC elevado; hermano con ERC.",
+              "medications_allergies": "Losartán y metformina, estatina suspendida por temor a efectos.",
+              "family_social": "Alimentación irregular, dos días de actividad física/semana, esposa apoya.",
+              "function": "Buena función laboral, baja comprensión del riesgo renal.",
+              "red_flags": "Niega dolor torácico, edema marcado, déficit neurológico y síncope."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta controles cuando se jerarquizan riñón, presión y pies.",
+            "patient_knowledge": "Cree que losartán y estatina dañan los riñones.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 146/88, IMC 32, FC 76/min."
+              },
+              {
+                "maneuver": "Cardiovascular y pies",
+                "findings": "Sin edema, pulsos presentes, monofilamento disminuido leve en un pie."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "tabaco_dislipidemia",
+        "label": "HTA, tabaquismo y dislipidemia",
+        "overrides": {
+          "patient": {
+            "name": "Marcela Viviana Torres",
+            "age": 56,
+            "gender": "Femenino",
+            "occupation": "Dueña de almacén",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Motivada a cambiar, pero solicita empezar por una sola medida.",
+            "opening": "Tengo la presión y el colesterol altos y fumo. Quiero hacer cambios, pero no todos al mismo tiempo."
+          },
+          "public": {
+            "context": "HTA controlada parcialmente, tabaquismo activo y LDL elevado, sin enfermedad cardiovascular conocida."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "HTA de tres años, cifras domiciliarias 138–146/84–90, LDL elevado reciente.",
+              "associated_symptoms": "Sin dolor torácico ni disnea; tos matinal de fumadora.",
+              "past_history": "Madre con IAM a los 62 años, sin DM ni ERC conocida.",
+              "medications_allergies": "Amlodipino regular, sin estatina ni AAS; diez cigarrillos/día.",
+              "family_social": "Almacén propio, alimentación rápida, poco tiempo para ejercicio.",
+              "function": "Función conservada, desea priorizar dejar de fumar.",
+              "red_flags": "Niega dolor torácico, claudicación de reposo y síntomas neurológicos."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Compromete cesación con apoyo y luego aborda alimentación.",
+            "patient_knowledge": "Cree que con caminar puede evitar cualquier tratamiento de lípidos.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 140/88, IMC 29, FC 82/min."
+              },
+              {
+                "maneuver": "Cardiovascular",
+                "findings": "Sin soplo ni edema, pulsos distales conservados."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hta_cifras_severas_urgencia",
+    "title": "Cifras tensionales muy elevadas: evaluar daño agudo antes de actuar",
+    "topic": "Hipertensión arterial",
+    "subtopic": "Urgencia hipertensiva y derivación segura desde APS",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "urgencia hipertensiva",
+      "hipertensión severa",
+      "seguridad",
+      "derivación"
+    ],
+    "setting": "Atención de urgencia en CESFAM/SAPU",
+    "summary": "Paciente con PA muy elevada. La prioridad es buscar daño agudo de órgano blanco, estabilizar y derivar cuando corresponda, evitando descensos bruscos en personas estables.",
+    "sources": [
+      {
+        "title": "Guía de Práctica Clínica MINSAL: hipertensión arterial primaria",
+        "file": "Control 1/08.-RE_GPC-HTA-Final_2018v5.pdf",
+        "locator": "Recomendaciones Dg.1–Dg.3 y T.1–T.9, páginas 3–5: confirmación, metas, tratamiento y seguimiento"
+      },
+      {
+        "title": "Vía clínica HEARTS para hipertensión arterial en APS",
+        "file": "Via_Clinica_HTA_HEARTS_APS_MINSAL.pdf",
+        "locator": "Vía clínica completa, páginas 1–4: evaluación y manejo en APS"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona o un acompañante si está sintomática",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Repita PA sin retrasar evaluación de gravedad.",
+        "Busque daño neurológico, cardíaco, renal, visual y vascular agudo.",
+        "Active derivación si hay daño agudo o sospecha clínica relevante.",
+        "Evite descenso brusco y automedicación en paciente estable."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Cifras muy elevadas detectadas en consulta o domicilio, con o sin síntomas, requiriendo evaluación inmediata de daño agudo.",
+        "associated_symptoms": "Cefalea, alteración visual, dolor torácico, disnea, náuseas, confusión o déficit según variante.",
+        "past_history": "HTA previa, adherencia, embarazo, enfermedad renal y eventos cardiovasculares.",
+        "medications_allergies": "Antihipertensivos, suspensión reciente, AINE, descongestionantes y fármacos administrados por cuenta propia.",
+        "family_social": "Apoyo y acceso a traslado; no permitir que conduzca si hay síntomas.",
+        "function": "Puede estar funcionalmente estable o con deterioro neurológico/respiratorio.",
+        "red_flags": "Daño agudo de órgano blanco define emergencia; no esperar laboratorio ni repetir dosis sin protocolo."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "ABC y PA",
+          "findings": "Repetir PA con técnica correcta mientras se evalúa conciencia, respiración, perfusión y saturación."
+        },
+        {
+          "maneuver": "Neurológico y cardiopulmonar",
+          "findings": "Buscar focalidad, confusión, signos meníngeos, edema pulmonar, dolor y pulsos; hallazgos específicos por variante."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Si está sintomática, usar frases breves y coordinar acompañamiento; no discutir adherencia durante la urgencia.",
+      "patient_knowledge": "Puede haber tomado dosis extra o sublingual por recomendación no profesional para bajar rápido."
+    },
+    "expected": {
+      "diagnosis": "Cifras tensionales severas con evaluación dirigida de daño agudo; la conducta depende de compromiso clínico, no solo del número.",
+      "differentials": [
+        "Emergencia hipertensiva",
+        "Urgencia hipertensiva sin daño agudo",
+        "Dolor o ansiedad con PA elevada",
+        "Evento neurológico o cardíaco primario"
+      ],
+      "checklist": [
+        {
+          "id": "abc",
+          "domain": "Seguridad",
+          "item": "Evalúa conciencia, vía aérea, respiración, perfusión y saturación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "repite",
+          "domain": "Examen físico",
+          "item": "Confirma PA con técnica correcta sin retrasar manejo.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "dano",
+          "domain": "Anamnesis",
+          "item": "Busca dolor torácico, disnea, déficit, confusión y alteración visual.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "neurologico",
+          "domain": "Examen físico",
+          "item": "Realiza examen neurológico y cardiopulmonar dirigido.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "antecedentes",
+          "domain": "Anamnesis",
+          "item": "Revisa HTA, fármacos, embarazo y comorbilidad sin demorar derivación.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "deriva",
+          "domain": "Manejo",
+          "item": "Activa traslado urgente si hay daño agudo o sospecha relevante.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "no_brusco",
+          "domain": "Manejo",
+          "item": "Evita descenso brusco y dosis sublinguales/no protocolizadas en estable.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "continuidad",
+          "domain": "Seguimiento",
+          "item": "Coordina información al centro receptor y control posterior.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Evaluar daño agudo y estabilizar. Si existe compromiso, derivación inmediata; si está estable sin daño, repetir evaluación y ajustar manejo sin descenso brusco.",
+        "studies": [
+          "No retrasar traslado por exámenes en CESFAM; en estable, estudio de órgano blanco según evaluación."
+        ],
+        "treatment": [
+          "Monitorizar, mantener acompañamiento y coordinar traslado si hay emergencia.",
+          "No administrar dosis repetidas ni vía sublingual para normalizar rápidamente en paciente estable."
+        ],
+        "education": [
+          "Explicar que la cifra aislada no define la urgencia y que síntomas como déficit o dolor torácico son alarma."
+        ],
+        "follow_up": [
+          "Reevaluación cercana tras cifra severa sin daño y seguimiento de adherencia y plan terapéutico."
+        ],
+        "referral": [
+          "Urgencia hospitalaria ante daño agudo, embarazo con signos de gravedad o sospecha clínica de complicación."
+        ]
+      },
+      "teaching_points": [
+        "El número no sustituye la evaluación de daño agudo.",
+        "Bajar rápidamente la PA puede ser dañino en pacientes sin emergencia hipertensiva."
+      ]
+    },
+    "variants": [
+      {
+        "id": "sintomatico",
+        "label": "PA severa con déficit neurológico",
+        "overrides": {
+          "patient": {
+            "name": "Rosa Elena Campos",
+            "age": 71,
+            "gender": "Femenino",
+            "occupation": "Jubilada",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su hijo, presente durante la evaluación",
+            "attitude": "La paciente está somnolienta y el hijo angustiado; responde con dificultad.",
+            "opening": "Mi mamá amaneció hablando raro y con el brazo derecho débil. La presión está en 210."
+          },
+          "public": {
+            "context": "PA 210/118 con debilidad de hemicuerpo derecho y alteración del habla de inicio reciente. Sospecha de evento neurológico agudo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Debilidad derecha y alteración del habla de inicio hace una hora, PA 210/118 en CESFAM.",
+              "associated_symptoms": "Cefalea nueva y somnolencia, sin testigo de convulsión.",
+              "past_history": "HTA con mala adherencia y DM2; no cirugía reciente.",
+              "medications_allergies": "Losartán omitido una semana y metformina; hijo le dio una dosis extra antes de consultar.",
+              "family_social": "Vive con hijo, puede acompañar traslado.",
+              "function": "Deterioro agudo de lenguaje y movilidad del hemicuerpo derecho.",
+              "red_flags": "Déficit neurológico agudo: activar urgencia sin esperar exámenes ni intentar normalizar PA."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar al hijo el traslado inmediato con lenguaje simple y no administrar más dosis.",
+            "patient_knowledge": "El hijo cree que hay que bajar la presión a 120 antes de trasladarla.",
+            "physical_exam": [
+              {
+                "maneuver": "ABC y PA",
+                "findings": "Somnolienta pero despertable, respiración 18/min, SatO2 96%, PA 208/116."
+              },
+              {
+                "maneuver": "Neurológico",
+                "findings": "Disartria y fuerza disminuida en hemicuerpo derecho; hora de inicio registrada."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "asintomatico",
+        "label": "PA severa sin signos de daño agudo",
+        "overrides": {
+          "patient": {
+            "name": "Mario Andrés Silva",
+            "age": 55,
+            "gender": "Masculino",
+            "occupation": "Panadero",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Asustado por la cifra, solicita una pastilla sublingual.",
+            "opening": "Me midieron 190/110, pero me siento completamente bien. Deme algo para bajarla ahora."
+          },
+          "public": {
+            "context": "PA 190/108 confirmada, sin síntomas ni signos de daño agudo tras evaluación dirigida. Requiere manejo prudente y control cercano."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Cifra elevada en control por licencia, PA 190/108 repetida tras reposo, sin síntomas.",
+              "associated_symptoms": "Cefalea leve habitual sin cambio, niega dolor torácico, disnea y alteración visual.",
+              "past_history": "HTA de cinco años, sin DM/ERC conocida, sin eventos previos.",
+              "medications_allergies": "Enalapril irregular y descongestionante ayer; no dosis extra aún.",
+              "family_social": "Trabajo nocturno, esposa presente y traslado disponible.",
+              "function": "Función y examen mental normales, ansiedad por la lectura.",
+              "red_flags": "No hay déficit, dolor torácico, edema pulmonar ni alteración visual."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Disminuye ansiedad al explicar evaluación y plan sin prometer normalización inmediata.",
+            "patient_knowledge": "Cree que cualquier cifra sobre 180 exige bajarla a la mitad en minutos.",
+            "physical_exam": [
+              {
+                "maneuver": "ABC y PA",
+                "findings": "Vigil, FR 16/min, SatO2 99%, PA 188/108 tras nueva medición."
+              },
+              {
+                "maneuver": "Neurológico y cardiopulmonar",
+                "findings": "Sin focalidad, signos meníngeos, crepitaciones ni soplo nuevo."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dm2_diagnostico_inicial",
+    "title": "Evaluación inicial de diabetes tipo 2 recién diagnosticada",
+    "topic": "Diabetes tipo 2",
+    "subtopic": "Diagnóstico, educación y evaluación integral inicial",
+    "difficulty": "Básico",
+    "duration_minutes": 12,
+    "tags": [
+      "diabetes",
+      "diagnóstico",
+      "HbA1c",
+      "autocuidado"
+    ],
+    "setting": "Consulta de diagnóstico y educación en CESFAM",
+    "summary": "Persona con glicemia o HbA1c en rango diagnóstico. Requiere confirmar según síntomas y método, evaluar gravedad y riesgo y comenzar un plan comprensible de autocuidado.",
+    "sources": [
+      {
+        "title": "Vía clínica de diabetes mellitus tipo 2 en APS, MINSAL",
+        "file": "Via_Clinica_DM2_APS_MINSAL.pdf",
+        "locator": "Flujograma de tamizaje, diagnóstico, manejo, seguimiento y derivación, página 1"
+      },
+      {
+        "title": "Guía clínica de diabetes mellitus tipo 2, Chile",
+        "file": "Control 1/clinica-diabetes-mellitus-tipo-2-chile.pdf",
+        "locator": "Algoritmo clínico de diagnóstico, evaluación integral y control, página 1"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Confirme el diagnóstico según síntomas y exámenes disponibles.",
+        "Busque descompensación, síntomas cardinales y baja de peso.",
+        "Evalúe riesgo cardiovascular, función renal, ojos, pies y medicamentos.",
+        "Acuerde tratamiento inicial, educación y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Glicemia de ayuno, HbA1c o glicemia al azar alterada en tamizaje o por síntomas, con necesidad de confirmar o completar diagnóstico.",
+        "associated_symptoms": "Polidipsia, poliuria, polifagia o baja de peso pueden estar presentes o ausentes.",
+        "past_history": "Antecedentes familiares, diabetes gestacional, peso, ERC y enfermedad cardiovascular.",
+        "medications_allergies": "Revisar corticoides y otros fármacos; si ya hay tratamiento, verificar dosis y tolerancia.",
+        "family_social": "Alimentación, actividad, alcohol, tabaco, trabajo y alfabetización en salud.",
+        "function": "Puede mantener función o presentar fatiga; expectativas y temor a insulina.",
+        "red_flags": "Baja de peso marcada, cetosis, vómitos, deshidratación, confusión o hiperglicemia sintomática grave requieren evaluación urgente."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general y antropometría",
+          "findings": "Estado de hidratación, PA, IMC y cintura según variante."
+        },
+        {
+          "maneuver": "Pies y examen dirigido",
+          "findings": "Piel, pulsos, sensibilidad y signos de infección; evaluar tiroides/corazón solo si clínica."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Sorprendida o temerosa por el diagnóstico; necesita evitar culpa y entregar pocas metas claras.",
+      "patient_knowledge": "Cree que debe eliminar todo alimento con carbohidratos o que la diabetes se confirma solo por síntomas."
+    },
+    "expected": {
+      "diagnosis": "Diabetes mellitus tipo 2 en evaluación inicial, sin datos de descompensación grave en la presentación ambulatoria estable.",
+      "differentials": [
+        "Prediabetes",
+        "Diabetes secundaria a fármacos",
+        "Diabetes tipo 1 o LADA según clínica",
+        "Error o variabilidad de laboratorio"
+      ],
+      "checklist": [
+        {
+          "id": "sintomas",
+          "domain": "Anamnesis",
+          "item": "Busca poliuria, polidipsia, baja de peso y datos de descompensación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "confirma",
+          "domain": "Diagnóstico",
+          "item": "Confirma con exámenes apropiados según síntomas y método.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "antecedentes",
+          "domain": "Anamnesis",
+          "item": "Revisa factores de riesgo, fármacos y antecedentes familiares/gestacionales.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa hidratación, PA, antropometría, piel y pies.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "integral",
+          "domain": "Diagnóstico",
+          "item": "Solicita evaluación renal, cardiovascular y complicaciones según norma.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "tratamiento",
+          "domain": "Manejo",
+          "item": "Propone estilo de vida y farmacoterapia inicial según gravedad y comorbilidad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "educacion",
+          "domain": "Comunicación",
+          "item": "Entrega educación no culpabilizante sobre alimentación, actividad y alarmas.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Coordina controles, vacunación y derivación según vía clínica.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Confirmar DM2, evaluar gravedad y comorbilidad e iniciar tratamiento y educación con seguimiento integral en APS.",
+        "studies": [
+          "Repetir glicemia/HbA1c cuando corresponda; creatinina/VFGe, lípidos, orina y evaluación de complicaciones según norma."
+        ],
+        "treatment": [
+          "Alimentación saludable, actividad física y autocuidado del pie.",
+          "Metformina u otro esquema según síntomas, HbA1c, función renal y comorbilidad; derivar si criterios de vía clínica."
+        ],
+        "education": [
+          "Explicar diagnóstico, metas, hipoglucemia si aplica y evitar dietas extremas o suspensión de controles."
+        ],
+        "follow_up": [
+          "Control inicial cercano para respuesta, adherencia y educación; seguimiento crónico en APS incluso si deriva."
+        ],
+        "referral": [
+          "Urgencia por descompensación; unidad de diabetes si cumple criterios clínicos, manteniendo controles compartidos."
+        ]
+      },
+      "teaching_points": [
+        "La ausencia de síntomas no descarta DM2 y el diagnóstico debe seguir criterios de laboratorio.",
+        "El plan inicial abarca riesgo cardiovascular y complicaciones, no solo la glicemia."
+      ]
+    },
+    "variants": [
+      {
+        "id": "tamizaje",
+        "label": "Diagnóstico en tamizaje sin síntomas",
+        "overrides": {
+          "patient": {
+            "name": "Ricardo Antonio Muñoz",
+            "age": 52,
+            "gender": "Masculino",
+            "occupation": "Administrativo municipal",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Sorprendido, quiere repetir el examen antes de aceptar cambios.",
+            "opening": "Me salió la glicemia en 132 y la HbA1c en 6,9%. Me siento perfectamente bien, ¿seguro es diabetes?"
+          },
+          "public": {
+            "context": "Tamizaje con glicemia de ayuno 132 mg/dL y HbA1c 6,9%, asintomático. Requiere confirmación según flujograma."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos exámenes alterados en tamizaje por edad e IMC, sin síntomas ni baja de peso.",
+              "associated_symptoms": "Fatiga leve al final del día, sin poliuria ni polidipsia.",
+              "past_history": "Madre con DM2, IMC 31, no ERC ni cardiopatía conocida.",
+              "medications_allergies": "No corticoides ni fármacos relevantes; sin tratamiento previo.",
+              "family_social": "Sedentario, comidas grandes nocturnas, no fuma, apoyo de pareja.",
+              "function": "Función conservada, preocupación por dieta y licencia.",
+              "red_flags": "Sin vómitos, deshidratación, baja ponderal o alteración de conciencia."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta confirmar y comenzar por alimentación y caminatas.",
+            "patient_knowledge": "Cree que sentirse bien descarta diabetes.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 134/84, IMC 31, hidratado y orientado."
+              },
+              {
+                "maneuver": "Pies",
+                "findings": "Piel íntegra, pulsos y monofilamento conservados."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "hiperglicemia_sintomatica",
+        "label": "Síntomas de hiperglicemia y HbA1c elevada",
+        "overrides": {
+          "patient": {
+            "name": "Sonia Patricia Leal",
+            "age": 47,
+            "gender": "Femenino",
+            "occupation": "Asistente de la educación",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Asustada por necesitar insulina, pero reconoce síntomas.",
+            "opening": "Tomo mucha agua y voy a orinar toda la noche. La HbA1c salió en 11% y bajé cuatro kilos."
+          },
+          "public": {
+            "context": "Poliuria, polidipsia y baja de peso con HbA1c 11%. Evaluar descompensación y derivación según vía clínica."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos meses de poliuria, polidipsia y baja no intencionada de cuatro kilos.",
+              "associated_symptoms": "Visión borrosa y fatiga, sin vómitos ni dificultad respiratoria.",
+              "past_history": "Diabetes gestacional hace 15 años, sin seguimiento reciente.",
+              "medications_allergies": "Sin corticoides ni tratamiento; automedica jugos naturales para 'bajar azúcar'.",
+              "family_social": "Trabaja jornada completa, familia apoya, acceso a laboratorio.",
+              "function": "Fatiga laboral y alteración del sueño por nocturia.",
+              "red_flags": "Evaluar cetonas y estado general; no asumir manejo simple por ser adulta."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Prioriza saber si está en riesgo y qué pasos seguir hoy.",
+            "patient_knowledge": "Cree que los jugos naturales ayudan y que la insulina significa etapa terminal.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 118/74, mucosas algo secas, IMC 29, vigil."
+              },
+              {
+                "maneuver": "Pies y abdomen",
+                "findings": "Sin dolor abdominal, pies sin lesiones, pulsos presentes."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dm2_control_inadecuado",
+    "title": "Diabetes conocida con HbA1c sobre la meta individualizada",
+    "topic": "Diabetes tipo 2",
+    "subtopic": "Reevaluación de control glicémico y escalamiento seguro",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "diabetes",
+      "HbA1c",
+      "adherencia",
+      "comorbilidad"
+    ],
+    "setting": "Control crónico y educación en diabetes en CESFAM",
+    "summary": "Paciente con DM2 y control insuficiente. Se debe revisar trayectoria, adherencia, hipoglucemias, función renal y riesgo cardiovascular antes de ajustar el esquema.",
+    "sources": [
+      {
+        "title": "Vía clínica de diabetes mellitus tipo 2 en APS, MINSAL",
+        "file": "Via_Clinica_DM2_APS_MINSAL.pdf",
+        "locator": "Flujograma de tamizaje, diagnóstico, manejo, seguimiento y derivación, página 1"
+      },
+      {
+        "title": "Guía clínica de diabetes mellitus tipo 2, Chile",
+        "file": "Control 1/clinica-diabetes-mellitus-tipo-2-chile.pdf",
+        "locator": "Algoritmo clínico de diagnóstico, evaluación integral y control, página 1"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Revise HbA1c, síntomas y tendencia de controles.",
+        "Explore adherencia, alimentación, hipoglucemia y barreras.",
+        "Evalúe función renal, riesgo cardiovascular y complicaciones.",
+        "Ajuste plan y seguimiento con metas individualizadas."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "DM2 diagnosticada con HbA1c sobre meta o glicemias persistentemente elevadas, sin descompensación aguda al momento.",
+        "associated_symptoms": "Polidipsia, poliuria, fatiga, infecciones o ausencia de síntomas; indagar hipoglucemia si usa fármacos.",
+        "past_history": "Años de enfermedad, ERC, cardiopatía, retinopatía, neuropatía y hospitalizaciones.",
+        "medications_allergies": "Metformina, sulfonilurea, insulina u otros según variante; omisiones y efectos adversos.",
+        "family_social": "Comidas, turnos, costo, apoyo y creencias sobre insulina o nuevos fármacos.",
+        "function": "Impacto en trabajo, sueño y autocuidado; metas personales realistas.",
+        "red_flags": "Buscar hiperglucemia grave, hipoglucemia recurrente, infección, pie diabético y deterioro renal."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "Hidratación, PA, IMC y signos de infección según variante."
+        },
+        {
+          "maneuver": "Pies y complicaciones",
+          "findings": "Piel, sensibilidad, pulsos y lesiones; evaluar hipoglucemia y signos de comorbilidad."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Frustrada por no lograr metas; necesita revisar barreras sin culpabilizar.",
+      "patient_knowledge": "Cree que duplicar metformina u omitir comidas resolverá la HbA1c sin apoyo."
+    },
+    "expected": {
+      "diagnosis": "DM2 con control glicémico inadecuado y necesidad de reevaluar adherencia, seguridad, comorbilidades y escalamiento terapéutico.",
+      "differentials": [
+        "Error de medición o HbA1c alterada por condición clínica",
+        "Infección o estrés intercurrente",
+        "Diabetes secundaria",
+        "Falta de respuesta por progresión"
+      ],
+      "checklist": [
+        {
+          "id": "trayectoria",
+          "domain": "Anamnesis",
+          "item": "Revisa HbA1c, glicemias, síntomas y cambios recientes.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gravedad",
+          "domain": "Seguridad",
+          "item": "Busca descompensación, infección e hipoglucemias.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "adherencia",
+          "domain": "Anamnesis",
+          "item": "Explora dosis, barreras, alimentación y efectos sin juicio.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa hidratación, PA, peso, infección y pies.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comorbilidad",
+          "domain": "Diagnóstico",
+          "item": "Revisa función renal y riesgo cardiovascular antes de ajustar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan",
+          "domain": "Manejo",
+          "item": "Optimiza estilo de vida y farmacoterapia según perfil y guía.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "hipoglucemia",
+          "domain": "Manejo",
+          "item": "Educa en prevención y manejo de hipoglucemia si hay riesgo.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda metas individualizadas, control y criterios de derivación.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Reevaluar control de DM2 de forma integral y ajustar plan según HbA1c, seguridad, función renal y riesgo cardiovascular.",
+        "studies": [
+          "HbA1c, creatinina/VFGe, lípidos, orina y exámenes de complicaciones según norma y fecha previa."
+        ],
+        "treatment": [
+          "Optimizar adherencia, alimentación y actividad física.",
+          "Escalar o cambiar fármacos según guía, evitando hipoglucemia y duplicidad por cuenta propia."
+        ],
+        "education": [
+          "Revisar técnica de automonitoreo si aplica, hipoglucemia y cuidado de pies."
+        ],
+        "follow_up": [
+          "Control cercano tras ajustes con HbA1c en el intervalo recomendado y revisión de tolerancia."
+        ],
+        "referral": [
+          "Unidad de diabetes si criterios clínicos o refractariedad; urgencia por descompensación o hipoglucemia grave."
+        ]
+      },
+      "teaching_points": [
+        "Una HbA1c alta exige comprender el contexto antes de aumentar fármacos.",
+        "La meta se individualiza considerando seguridad, comorbilidad y preferencias."
+      ]
+    },
+    "variants": [
+      {
+        "id": "metformina_olvidos",
+        "label": "Control insuficiente con olvidos de metformina",
+        "overrides": {
+          "patient": {
+            "name": "Verónica Isabel Pérez",
+            "age": 49,
+            "gender": "Femenino",
+            "occupation": "Vendedora ambulante",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Avergonzada por no seguir la dieta ni el horario.",
+            "opening": "La HbA1c subió a 8,7%. Se me olvidan las pastillas y como a distintas horas todos los días."
+          },
+          "public": {
+            "context": "DM2 de cinco años, HbA1c 8,7%, olvidos frecuentes de metformina y sin hipoglucemias."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Cinco años de DM2, HbA1c previa 7,6% y actual 8,7%, sin síntomas graves.",
+              "associated_symptoms": "Sed aumentada leve y fatiga; niega episodios de hipoglucemia.",
+              "past_history": "HTA y obesidad, sin ERC conocida ni pie diabético.",
+              "medications_allergies": "Metformina dos veces al día, olvida dosis de la tarde; losartán regular.",
+              "family_social": "Venta ambulante, come cuando puede, hija ayuda con alarmas.",
+              "function": "Función laboral conservada, vergüenza por control.",
+              "red_flags": "Sin vómitos, baja ponderal marcada, confusión o infección activa."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta alarmas y un plan de comidas viable antes de cambiar fármacos.",
+            "patient_knowledge": "Piensa que omitir dosis es peor que duplicarlas al día siguiente.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 136/84, IMC 33, hidratada."
+              },
+              {
+                "maneuver": "Pies",
+                "findings": "Sin lesiones, monofilamento y pulsos conservados."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "sulfonilurea",
+        "label": "HbA1c elevada con hipoglucemias por sulfonilurea",
+        "overrides": {
+          "patient": {
+            "name": "Ernesto Miguel Soto",
+            "age": 68,
+            "gender": "Masculino",
+            "occupation": "Jubilado",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente, acompañado por su esposa",
+            "attitude": "Obstinado en no cambiar remedios, pese a episodios de temblor.",
+            "opening": "La HbA1c está en 8,2%, pero a veces me tiembla y sudo si no almuerzo. No quiero más pastillas."
+          },
+          "public": {
+            "context": "DM2 con HbA1c 8,2% e hipoglucemias por comidas irregulares y sulfonilurea. Riesgo de seguridad prioritario."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Doce años de DM2, HbA1c 8,2% y glicemias muy variables.",
+              "associated_symptoms": "Temblor, sudoración y mareo que mejoran con comida; una caída sin fractura.",
+              "past_history": "ERC inicial e HTA, sin hipoglucemia grave previa.",
+              "medications_allergies": "Glibenclamida y metformina, omite desayuno y duplica dosis si glicemia alta.",
+              "family_social": "Vive con esposa que reconoce episodios, conduce ocasionalmente.",
+              "function": "Evita ejercicio por temor a bajar glicemia y duerme irregular.",
+              "red_flags": "Hipoglucemia recurrente y conducción son alarmas; no aumentar sulfonilurea."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta revisión si se prioriza evitar caídas y no solo la HbA1c.",
+            "patient_knowledge": "Cree que cualquier temblor es glicemia alta y toma más azúcar sin medir.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 142/82, vigil, IMC 27, sin signos de infección."
+              },
+              {
+                "maneuver": "Pies y marcha",
+                "findings": "Monofilamento disminuido bilateral, marcha lenta sin déficit nuevo."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dm2_pie_diabetico",
+    "title": "Lesión o riesgo de pie en persona con diabetes",
+    "topic": "Diabetes tipo 2",
+    "subtopic": "Evaluación del pie diabético y criterios de derivación",
+    "difficulty": "Avanzado",
+    "duration_minutes": 12,
+    "tags": [
+      "pie diabético",
+      "neuropatía",
+      "úlcera",
+      "isquemia"
+    ],
+    "setting": "Control de diabetes y evaluación de pie en CESFAM",
+    "summary": "Paciente con DM2 y lesión, neuropatía o alteración circulatoria del pie. Se debe graduar infección e isquemia, descartar compromiso sistémico y derivar sin retraso cuando corresponda.",
+    "sources": [
+      {
+        "title": "Vía clínica de diabetes mellitus tipo 2 en APS, MINSAL",
+        "file": "Via_Clinica_DM2_APS_MINSAL.pdf",
+        "locator": "Flujograma de tamizaje, diagnóstico, manejo, seguimiento y derivación, página 1"
+      },
+      {
+        "title": "Guía clínica de diabetes mellitus tipo 2, Chile",
+        "file": "Control 1/clinica-diabetes-mellitus-tipo-2-chile.pdf",
+        "locator": "Algoritmo clínico de diagnóstico, evaluación integral y control, página 1"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona, con apoyo de cuidador si tiene limitación visual o funcional",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Pregunte por lesión, duración, dolor, fiebre y autocuidado.",
+        "Evalúe piel, úlcera, infección, sensibilidad y circulación.",
+        "Reconozca signos de infección profunda, isquemia y emergencia.",
+        "Indique descarga, protección, control glicémico y derivación apropiada."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Lesión, ampolla, úlcera, cambio de color o dolor en pie de persona con DM2, con evolución y causa a precisar.",
+        "associated_symptoms": "Puede haber secreción, olor, eritema, edema, fiebre, dolor o ausencia de dolor por neuropatía.",
+        "past_history": "Duración de DM, neuropatía, enfermedad vascular, úlceras y amputaciones previas.",
+        "medications_allergies": "Tratamiento de DM, antibióticos o remedios tópicos caseros; revisar glucemia y alergias.",
+        "family_social": "Calzado, caminar descalzo, cuidado de uñas, apoyo visual y acceso a controles.",
+        "function": "Limitación para marcha, trabajo y autocuidado; temor a amputación.",
+        "red_flags": "Fiebre, celulitis extensa, necrosis, exposición profunda, dolor en reposo, pie frío/pálido o deterioro sistémico son alarmas."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Lesión e infección",
+          "findings": "Describir ubicación, tamaño, profundidad, secreción, eritema y temperatura; hallazgos según variante."
+        },
+        {
+          "maneuver": "Neurovascular",
+          "findings": "Monofilamento/vibración, pulsos, color, relleno capilar y temperatura comparada."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Preocupada por amputación o por no sentir dolor; requiere explicación clara sin minimizar.",
+      "patient_knowledge": "Cree que sin dolor la lesión es leve o que aplicar remedios caseros basta."
+    },
+    "expected": {
+      "diagnosis": "Pie diabético con lesión, neuropatía o compromiso vascular, requiriendo clasificación de infección, isquemia y perfusión para definir manejo y derivación.",
+      "differentials": [
+        "Úlcera neuropática",
+        "Úlcera isquémica o mixta",
+        "Celulitis/infección profunda",
+        "Traumatismo u onicomicosis sin úlcera"
+      ],
+      "checklist": [
+        {
+          "id": "historia",
+          "domain": "Anamnesis",
+          "item": "Precisa inicio, trauma, evolución, dolor, fiebre y tratamientos previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "sistemico",
+          "domain": "Seguridad",
+          "item": "Busca fiebre, compromiso general, necrosis, dolor en reposo y progresión rápida.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "lesion",
+          "domain": "Examen físico",
+          "item": "Describe lesión, profundidad, secreción, eritema y tejido comprometido.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "neurovascular",
+          "domain": "Examen físico",
+          "item": "Evalúa sensibilidad, pulsos, color, temperatura y relleno capilar.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "gravedad",
+          "domain": "Diagnóstico",
+          "item": "Clasifica infección/isquemia y deriva de inmediato ante isquemia aguda, necrosis o infección profunda.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "local",
+          "domain": "Manejo",
+          "item": "Indica protección, descarga y curación según recursos, sin remedios dañinos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "integral",
+          "domain": "Manejo",
+          "item": "Aborda glucemia, calzado y autocuidado sin reemplazar derivación necesaria.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda reevaluación, signos de alarma y derivación especializada.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Evaluar pie diabético por infección, profundidad, neuropatía y perfusión; derivar lesiones complejas y educar en protección.",
+        "studies": [
+          "Cultivo, laboratorio o imágenes según gravedad y protocolo, sin retrasar derivación por infección profunda o isquemia."
+        ],
+        "treatment": [
+          "Descarga y protección de la lesión, higiene segura y curación según tipo.",
+          "Antibiótico solo cuando corresponda a infección y según protocolo; no como prevención de toda úlcera."
+        ],
+        "education": [
+          "No caminar descalzo, revisar pies a diario, usar calzado adecuado y evitar cauterizantes caseros."
+        ],
+        "follow_up": [
+          "Reevaluación cercana de lesión, glucemia y respuesta; controles de prevención según riesgo."
+        ],
+        "referral": [
+          "Urgencia por sepsis, necrosis, infección profunda o isquemia aguda; equipo especializado para úlcera, deformidad o compromiso vascular."
+        ]
+      },
+      "teaching_points": [
+        "La neuropatía puede ocultar dolor incluso en lesiones graves.",
+        "La evaluación de perfusión y profundidad es tan importante como mirar la úlcera."
+      ]
+    },
+    "variants": [
+      {
+        "id": "ulcer_infectada",
+        "label": "Úlcera plantar con signos de infección",
+        "overrides": {
+          "patient": {
+            "name": "José Miguel Araya",
+            "age": 66,
+            "gender": "Masculino",
+            "occupation": "Jubilado, ex trabajador agrícola",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente, acompañado por su esposa",
+            "attitude": "Minimiza porque apenas le duele y quiere seguir caminando.",
+            "opening": "Se me hizo una herida bajo el pie hace una semana y ahora tiene mal olor. No me duele casi nada."
+          },
+          "public": {
+            "context": "Úlcera plantar con secreción y eritema, DM2 de larga data y neuropatía. Evaluar infección y profundidad sin demorar derivación."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Herida plantar de una semana tras caminar con calzado roto, aumento de secreción y olor.",
+              "associated_symptoms": "Eritema y edema local, fiebre no medida, sin dolor intenso por neuropatía.",
+              "past_history": "DM2 18 años, neuropatía y úlcera previa hace tres años.",
+              "medications_allergies": "Metformina e insulina, aplicó alcohol en la lesión; sin antibiótico aún.",
+              "family_social": "Camina descalzo en casa, esposa revisa por baja visión, vive lejos del CESFAM.",
+              "function": "Sigue trabajando en el patio pese a lesión, teme hospitalización.",
+              "red_flags": "Secreción, eritema progresivo y posible contacto profundo obligan a evaluar derivación."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Comprende gravedad cuando se explica que la ausencia de dolor no protege.",
+            "patient_knowledge": "Cree que el alcohol desinfecta mejor y puede seguir apoyando el pie.",
+            "physical_exam": [
+              {
+                "maneuver": "Lesión",
+                "findings": "Úlcera plantar de 2 cm con secreción, eritema perilesional de 3 cm y calor local; sin exposición ósea visible."
+              },
+              {
+                "maneuver": "Neurovascular",
+                "findings": "Monofilamento ausente bilateral, pulsos pedios disminuidos pero presentes, pie caliente."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "isquemia",
+        "label": "Dolor en reposo y pie frío",
+        "overrides": {
+          "patient": {
+            "name": "Lucía Esperanza Mora",
+            "age": 72,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su hija y la propia paciente",
+            "attitude": "Con dolor y temor de que le amputen, solicita solo analgésico.",
+            "opening": "Desde ayer mi mamá tiene el pie izquierdo frío y más pálido, y le duele aunque esté acostada."
+          },
+          "public": {
+            "context": "Dolor en reposo, palidez y frialdad en pie de persona con DM2 y enfermedad vascular. Sospecha de isquemia aguda, derivación urgente."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dolor en reposo desde ayer en pie izquierdo, con palidez y frialdad de inicio reciente.",
+              "associated_symptoms": "Parestesias distales y dificultad para movilizar dedos, sin fiebre.",
+              "past_history": "DM2, HTA y tabaquismo previo, claudicación de larga data.",
+              "medications_allergies": "Metformina, antihipertensivo y AAS; sin nuevo fármaco.",
+              "family_social": "Vive con hija, dejó de fumar hace un año, apoyo inmediato.",
+              "function": "No puede caminar por dolor, requiere ayuda para traslado.",
+              "red_flags": "Pie frío, pálido y dolor en reposo es emergencia vascular, no manejo ambulatorio."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar a hija y paciente la necesidad de traslado inmediato sin esperar analgesia completa.",
+            "patient_knowledge": "Creen que es solo neuropatía y que un masaje con calor puede resolverlo.",
+            "physical_exam": [
+              {
+                "maneuver": "Lesión y color",
+                "findings": "Pie izquierdo pálido y frío, sin úlcera visible ni eritema."
+              },
+              {
+                "maneuver": "Neurovascular",
+                "findings": "Pulsos pedio y tibial no palpables, relleno capilar lento y sensibilidad disminuida."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dm2_hipoglucemia",
+    "title": "Episodios de hipoglucemia en tratamiento de diabetes",
+    "topic": "Diabetes tipo 2",
+    "subtopic": "Reconocimiento, tratamiento y prevención de hipoglucemia",
+    "difficulty": "Intermedio",
+    "duration_minutes": 12,
+    "tags": [
+      "hipoglucemia",
+      "diabetes",
+      "insulina",
+      "seguridad"
+    ],
+    "setting": "Consulta de morbilidad y control de diabetes en CESFAM",
+    "summary": "Paciente con episodios de temblor, sudoración o confusión asociados a glicemia baja. Se debe tratar el episodio, identificar causa y prevenir recurrencia grave.",
+    "sources": [
+      {
+        "title": "Vía clínica de diabetes mellitus tipo 2 en APS, MINSAL",
+        "file": "Via_Clinica_DM2_APS_MINSAL.pdf",
+        "locator": "Flujograma de tamizaje, diagnóstico, manejo, seguimiento y derivación, página 1"
+      },
+      {
+        "title": "Guía clínica de diabetes mellitus tipo 2, Chile",
+        "file": "Control 1/clinica-diabetes-mellitus-tipo-2-chile.pdf",
+        "locator": "Algoritmo clínico de diagnóstico, evaluación integral y control, página 1"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona y, cuando sea necesario, su cuidador",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Evalúe conciencia y trate la hipoglucemia si está presente.",
+        "Reconstruya episodios, glicemias, comidas, actividad y fármacos.",
+        "Identifique riesgo de episodio grave y necesidad de glucagón/apoyo.",
+        "Ajuste tratamiento, educación y seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Episodios compatibles con hipoglucemia o glicemia documentada baja en persona con DM2 tratada con insulina o sulfonilurea.",
+        "associated_symptoms": "Temblor, sudoración, hambre, palpitaciones, mareo, confusión, conducta extraña o síncope.",
+        "past_history": "Función renal, duración de DM, hipoglucemias previas, caídas y reconocimiento disminuido.",
+        "medications_allergies": "Insulina o sulfonilurea, dosis recientes, omisiones de comida, alcohol y duplicidad de fármacos.",
+        "family_social": "Turnos, conducción, ejercicio, red de apoyo y disponibilidad de glucosa/glucagón.",
+        "function": "Puede afectar trabajo, sueño y seguridad vial; temor a ajustar insulina.",
+        "red_flags": "Compromiso de conciencia, convulsión o imposibilidad de tragar exige emergencia, no alimentos por boca."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Conciencia y signos",
+          "findings": "Evaluar orientación, capacidad de tragar, sudoración y glicemia capilar sin retrasar tratamiento."
+        },
+        {
+          "maneuver": "Seguridad y comorbilidad",
+          "findings": "Buscar lesiones, focalidad, signos de otra causa y técnica/lugares de inyección si insulina."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Si está sintomática, actuar primero y hablar después; evitar culpar por errores de dosis.",
+      "patient_knowledge": "Cree que cualquier mareo se trata con insulina o que una gaseosa normal es mejor que medir y usar glucosa apropiada."
+    },
+    "expected": {
+      "diagnosis": "Hipoglucemia asociada a tratamiento de DM2, con necesidad de identificar precipitante y prevenir episodios graves.",
+      "differentials": [
+        "Hipoglucemia por comida omitida",
+        "Error de dosis o técnica",
+        "Deterioro renal con acumulación",
+        "Otra causa de mareo, síncope o confusión"
+      ],
+      "checklist": [
+        {
+          "id": "inmediata",
+          "domain": "Seguridad",
+          "item": "Evalúa conciencia y capacidad de tragar antes de administrar algo por boca.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "trata",
+          "domain": "Manejo",
+          "item": "Trata con glucosa/carbohidrato apropiado y reevalúa, o activa emergencia si grave.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "episodios",
+          "domain": "Anamnesis",
+          "item": "Reconstruye síntomas, glicemias, horario y episodios previos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "causa",
+          "domain": "Anamnesis",
+          "item": "Revisa comidas, insulina/sulfonilurea, alcohol, ejercicio y función renal.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Busca lesiones, focalidad y técnica de inyección sin atribuir todo a glucosa.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "ajuste",
+          "domain": "Manejo",
+          "item": "Ajusta fármacos y comidas sin esperar episodio grave.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "educacion",
+          "domain": "Comunicación",
+          "item": "Enseña regla de tratamiento, automonitoreo y cuándo no conducir.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan_grave",
+          "domain": "Seguimiento",
+          "item": "Coordina red, glucagón si corresponde y control cercano.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Tratar hipoglucemia según conciencia, identificar precipitante y ajustar tratamiento para prevenir recurrencia grave.",
+        "studies": [
+          "Glicemia capilar sin retrasar tratamiento; función renal y revisión de otros estudios según clínica."
+        ],
+        "treatment": [
+          "Carbohidrato de acción rápida si puede tragar y reevaluar; emergencia y glucagón si está disponible si no puede.",
+          "Revisar dosis de insulina/sulfonilurea, comidas, técnica y alcohol; no automodificar sin plan."
+        ],
+        "education": [
+          "Enseñar síntomas, tratamiento, prevención, conducción y llevar fuente de glucosa."
+        ],
+        "follow_up": [
+          "Control cercano con registro de episodios y ajuste de esquema; involucrar cuidador."
+        ],
+        "referral": [
+          "Urgencia por compromiso de conciencia, convulsión, imposibilidad de tragar o falta de recuperación."
+        ]
+      },
+      "teaching_points": [
+        "La capacidad de tragar define si es seguro administrar carbohidrato oral.",
+        "Las hipoglucemias nocturnas o recurrentes exigen revisar el esquema, no normalizarlas."
+      ]
+    },
+    "variants": [
+      {
+        "id": "consciente",
+        "label": "Hipoglucemia leve por almuerzo omitido",
+        "overrides": {
+          "patient": {
+            "name": "Carlos Enrique Díaz",
+            "age": 59,
+            "gender": "Masculino",
+            "occupation": "Jornalero",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio paciente",
+            "attitude": "Quiere seguir trabajando y minimiza el episodio.",
+            "opening": "Me puse a temblar y a sudar en la pega. La glicemia marcó 58 porque no alcancé a almorzar."
+          },
+          "public": {
+            "context": "Glicemia 58 mg/dL con temblor y sudoración, consciente y capaz de tragar, en tratamiento con glibenclamida."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Episodio actual de temblor y sudoración tras omitir almuerzo, glicemia capilar 58 mg/dL.",
+              "associated_symptoms": "Hambre y mareo, sin confusión, convulsión ni pérdida de conciencia.",
+              "past_history": "DM2 ocho años, función renal desconocida, un episodio similar hace un mes.",
+              "medications_allergies": "Glibenclamida en la mañana y metformina; no alcohol hoy.",
+              "family_social": "Trabajo físico, almuerzo irregular, compañero puede ayudar.",
+              "function": "Intenta continuar trabajo, conduce al final del turno.",
+              "red_flags": "Consciente y traga; tratar y reevaluar antes de permitir trabajo o conducción."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar tratamiento y pausa laboral sin culpar por el almuerzo omitido.",
+            "patient_knowledge": "Cree que basta con descansar cinco minutos y luego puede conducir.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación inicial",
+                "findings": "Orientado, sudoroso, glicemia 58 mg/dL, PA 136/82."
+              },
+              {
+                "maneuver": "Neurológico",
+                "findings": "Sin focalidad, responde adecuadamente y traga sin dificultad."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "nocturna",
+        "label": "Hipoglucemias nocturnas con insulina",
+        "overrides": {
+          "patient": {
+            "name": "Alicia Teresa Rojas",
+            "age": 70,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su esposo y la propia paciente",
+            "attitude": "La paciente recuerda poco; el esposo está asustado.",
+            "opening": "Mi señora ha despertado confundida dos noches esta semana y mejora con jugo. Está usando más insulina."
+          },
+          "public": {
+            "context": "Episodios nocturnos de confusión con insulina y comidas reducidas. Alto riesgo de recurrencia grave y deterioro renal."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos episodios nocturnos de sudoración y confusión que mejoran con jugo administrado por esposo.",
+              "associated_symptoms": "Pesadillas, cefalea matinal y disminución del reconocimiento de síntomas.",
+              "past_history": "DM2 20 años, ERC inicial y caída reciente.",
+              "medications_allergies": "Insulina NPH nocturna aumentada por cuenta propia y glibenclamida antigua no reconciliada.",
+              "family_social": "Vive con esposo, cena poco, duerme separada por ronquidos.",
+              "function": "Temor a dormir y a quedar sola; no conduce.",
+              "red_flags": "Confusión nocturna repetida requiere revisión urgente del esquema y plan de emergencia."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Involucrar al esposo en plan nocturno y glucagón según evaluación, sin reprender.",
+            "patient_knowledge": "Creen que subir insulina siempre mejora y que el jugo resuelve sin necesidad de control.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación actual",
+                "findings": "Despierta y orientada ahora, glicemia capilar 86 mg/dL tras desayuno."
+              },
+              {
+                "maneuver": "Inyección y seguridad",
+                "findings": "Zonas de inyección con lipohipertrofia leve, sin focalidad actual."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

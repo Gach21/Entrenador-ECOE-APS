@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simulador local de estaciones clínicas ECOE para Atención Primaria de Salud.">
+  <title>ECOE APS · Simulador clínico ambulatorio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%2316364d'/%3E%3Cpath d='M24 9 38 15v9c0 8-5 13.6-14 16.5C15 37.6 10 32 10 24v-9l14-6Z' fill='none' stroke='%23eef8f7' stroke-width='2.4'/%3E%3Cpath d='M24 17v14M17 24h14' stroke='%23eef8f7' stroke-width='3.2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="app-header">
+    <div class="container header-inner">
+      <button id="brand-home" class="brand" type="button" aria-label="ECOE APS, volver al banco de casos">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M24 4 41 12v11c0 10.7-6.8 17.7-17 21C13.8 40.7 7 33.7 7 23V12L24 4Z" fill="currentColor" opacity=".14"/>
+          <path d="M24 7.5 38 14v9c0 8.7-5.2 14.5-14 17.5C15.2 37.5 10 31.7 10 23v-9l14-6.5Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M24 15v16M16 23h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-copy">
+          <strong>ECOE APS</strong>
+          <span>Simulador clínico ambulatorio</span>
+        </span>
+      </button>
+      <div class="header-actions">
+        <div id="api-indicator" class="status-pill" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="api-indicator-text">Comprobando API…</span>
+        </div>
+        <button id="open-config" class="button button-secondary button-compact" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m19 13.5 1.5 1.2-1.8 3.1-1.8-.7a7.7 7.7 0 0 1-2.4 1.4l-.3 1.9h-3.6l-.3-1.9a7.7 7.7 0 0 1-2.4-1.4l-1.8.7-1.8-3.1 1.5-1.2a7.5 7.5 0 0 1 0-2.9L4.3 9.4l1.8-3.1 1.8.7a7.7 7.7 0 0 1 2.4-1.4l.3-1.9h3.6l.3 1.9A7.7 7.7 0 0 1 16.9 7l1.8-.7 1.8 3.1-1.5 1.2a7.5 7.5 0 0 1 0 2.9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+          Configurar API
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <section id="view-home" class="view" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Entrenamiento clínico en Atención Primaria</p>
+          <h1 id="home-title">Banco de estaciones ECOE</h1>
+          <p class="hero-description">Practica la entrevista, el razonamiento clínico y el plan de manejo en un entorno ambulatorio simulado.</p>
+          <p id="api-detail" class="api-detail">Consultando la configuración del servidor…</p>
+          <button id="random-case" class="button button-primary hero-action" type="button" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Caso aleatorio
+          </button>
+        </div>
+        <dl class="metrics" aria-label="Métricas del banco de casos">
+          <div class="metric-card">
+            <dt>Casos clínicos</dt>
+            <dd id="metric-cases">—</dd>
+          </div>
+          <div class="metric-card">
+            <dt>Variantes disponibles</dt>
+            <dd id="metric-variants">—</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div id="home-alert" class="alert alert-error" role="alert" hidden></div>
+
+      <section class="bank-section" aria-labelledby="cases-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selecciona una estación</p>
+            <h2 id="cases-title">Casos disponibles</h2>
+          </div>
+          <p id="case-count-label" class="muted" role="status" aria-live="polite"></p>
+        </div>
+
+        <form id="filters-form" class="filters" role="search" aria-label="Filtrar casos">
+          <div class="field field-search">
+            <label for="case-search">Buscar en el banco</label>
+            <input id="case-search" type="search" placeholder="Tema, caso, etiqueta o entorno" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="topic-filter">Tema</label>
+            <select id="topic-filter">
+              <option value="">Todos los temas</option>
+            </select>
+          </div>
+          <button id="clear-filters" class="button button-ghost filters-clear" type="button">Limpiar filtros</button>
+        </form>
+
+        <div id="cases-grid" class="cases-grid" aria-busy="true">
+          <p class="loading-message">Cargando casos clínicos…</p>
+        </div>
+      </section>
+
+      <section class="history-section" aria-labelledby="history-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Actividad local</p>
+            <h2 id="history-title">Historial reciente</h2>
+          </div>
+          <button id="refresh-history" class="button button-ghost button-compact" type="button">Actualizar</button>
+        </div>
+        <div id="history-content" class="history-list" aria-live="polite">
+          <p class="loading-message">Cargando historial…</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="view-station" class="view" aria-labelledby="station-title" hidden>
+      <div class="station-topbar">
+        <div>
+          <button id="leave-station" class="back-link" type="button">← Volver al banco</button>
+          <p id="station-topic" class="eyebrow"></p>
+          <h1 id="station-title">Estación clínica</h1>
+        </div>
+        <div class="station-session-info">
+          <span id="station-mode" class="badge badge-mode"></span>
+          <div id="timer-card" class="timer-card" role="timer" aria-live="off">
+            <span id="timer-label">Tiempo restante</span>
+            <strong id="timer-value">00:00</strong>
+          </div>
+        </div>
+      </div>
+      <p id="timer-note" class="timer-note" role="status" aria-live="polite"></p>
+
+      <div class="station-layout">
+        <aside class="briefing-column" aria-label="Información de la estación">
+          <section class="card briefing-card">
+            <h2>Briefing</h2>
+            <h3>Contexto</h3>
+            <p id="briefing-context" class="pre-wrap"></p>
+            <h3>Instrucciones</h3>
+            <p id="briefing-instructions" class="pre-wrap"></p>
+            <h3>Tareas</h3>
+            <ul id="briefing-tasks" class="task-list"></ul>
+          </section>
+
+          <section class="card patient-card">
+            <h2>Datos del paciente</h2>
+            <dl id="patient-details" class="patient-details"></dl>
+          </section>
+        </aside>
+
+        <section class="card interview-card" aria-labelledby="interview-title">
+          <div class="interview-header">
+            <div>
+              <p class="eyebrow">Entrevista simulada</p>
+              <h2 id="interview-title">Conversación</h2>
+            </div>
+            <button id="voice-toggle" class="button button-secondary button-compact" type="button" aria-pressed="false">
+              Voz del paciente: desactivada
+            </button>
+          </div>
+          <p id="voice-status" class="assistive-status" role="status" aria-live="polite">La voz está desactivada.</p>
+          <div id="speech-notice" class="notice" role="status" hidden></div>
+
+          <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversación con el paciente"></div>
+
+          <div id="station-status" class="assistive-status" role="status" aria-live="polite"></div>
+          <div id="station-error" class="alert alert-error" role="alert" hidden></div>
+
+          <form id="message-form" class="composer">
+            <div class="field">
+              <label for="message-input">Tu intervención</label>
+              <textarea id="message-input" rows="3" placeholder="Escribe tu pregunta o explicación al paciente…" required></textarea>
+            </div>
+            <div class="composer-footer">
+              <div>
+                <button id="mic-button" class="button button-mic" type="button" aria-pressed="false" aria-describedby="mic-help">Mantener para hablar</button>
+                <p id="mic-help" class="field-help">Mantén pulsado para dictar. Revisa la transcripción antes de enviar.</p>
+              </div>
+              <button id="send-message" class="button button-primary" type="submit">Enviar</button>
+            </div>
+          </form>
+          <div class="finish-row">
+            <p>Cuando hayas completado la entrevista, formula tu hipótesis y plan.</p>
+            <button id="finish-station" class="button button-warm" type="button">Terminar estación</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-finish" class="view narrow-view" aria-labelledby="finish-title" hidden>
+      <button id="finish-back-home" class="back-link" type="button">← Abandonar y volver al banco</button>
+      <div class="card closure-card">
+        <p class="eyebrow">Cierre de la estación</p>
+        <h1 id="finish-title">Síntesis clínica</h1>
+        <p id="finish-case" class="lead"></p>
+        <p class="closure-intro">Integra la información obtenida antes de solicitar la retroalimentación. Puedes redactar con tus propias palabras.</p>
+        <div id="evaluation-error" class="alert alert-error" role="alert" hidden></div>
+        <form id="evaluation-form">
+          <div class="field">
+            <label for="diagnosis-input">Diagnóstico o hipótesis clínica</label>
+            <textarea id="diagnosis-input" rows="5" placeholder="Describe tu diagnóstico principal y, si corresponde, diagnósticos diferenciales…" required></textarea>
+          </div>
+          <div class="field">
+            <label for="management-input">Plan de manejo y seguimiento</label>
+            <textarea id="management-input" rows="8" placeholder="Incluye estudios, tratamiento, educación, signos de alarma, seguimiento y derivación cuando corresponda…" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button id="evaluate-button" class="button button-primary" type="submit">Obtener evaluación</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="view-results" class="view" aria-labelledby="results-title" hidden>
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">Retroalimentación estructurada</p>
+          <h1 id="results-title">Evaluación de la estación</h1>
+          <p id="results-case" class="lead"></p>
+        </div>
+        <div class="results-actions">
+          <button id="repeat-case" class="button button-secondary" type="button">Repetir caso</button>
+          <button id="results-home" class="button button-primary" type="button">Volver al banco</button>
+        </div>
+      </div>
+      <div id="results-content" class="results-content"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p>Herramienta educativa; la puntuación no equivale a una evaluación oficial.</p>
+    </div>
+  </footer>
+
+  <dialog id="config-dialog" aria-labelledby="config-title" aria-describedby="config-description">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Conexión del simulador</p>
+        <h2 id="config-title">Configurar API</h2>
+      </div>
+      <button id="close-config" class="dialog-close" type="button" aria-label="Cerrar configuración">×</button>
+    </div>
+    <p id="config-description">Usa la API compartida (hasta 5 casos al día) o ingresa tu propia clave gratuita si se agota tu cuota. Tu clave personal se guarda solo en este navegador.</p>
+    <div id="config-shared-banner" class="notice" hidden>
+      <p id="config-shared-text"></p>
+      <button id="use-shared-api" class="button button-secondary button-compact" type="button" hidden>Usar API compartida</button>
+    </div>
+    <form id="config-form">
+      <div class="field">
+        <label for="config-provider">Proveedor</label>
+        <select id="config-provider"></select>
+        <p id="config-provider-help" class="field-help"></p>
+      </div>
+      <div class="field">
+        <label for="config-base-url">URL base</label>
+        <input id="config-base-url" type="url" value="https://generativelanguage.googleapis.com/v1beta/openai" required inputmode="url">
+        <p class="field-help">Ya viene lista al elegir proveedor. La app agrega <code>/chat/completions</code> automáticamente.</p>
+      </div>
+      <div class="field">
+        <label for="config-model">Modelo</label>
+        <div class="field-row">
+          <input id="config-model" type="text" list="config-model-options" placeholder="Identificador del modelo" required autocomplete="off" spellcheck="false">
+          <button id="list-models" class="button button-ghost" type="button">Ver modelos</button>
+        </div>
+        <datalist id="config-model-options"></datalist>
+        <p class="field-help">Ya viene prellenado para Gemini, NVIDIA y Groq. Puedes usar «Ver modelos» si quieres cambiarlo.</p>
+      </div>
+      <div class="field">
+        <label for="config-api-key">Clave API</label>
+        <input id="config-api-key" type="password" required autocomplete="off" placeholder="Pega aquí tu clave personal">
+        <p class="field-help">Solo se guarda en tu navegador para enviarse en tus propias consultas; otros usuarios no la ven.</p>
+      </div>
+      <div id="config-error" class="alert alert-error" role="alert" hidden></div>
+      <p id="config-result" class="field-help config-result" role="status" aria-live="polite"></p>
+      <div class="form-actions">
+        <button id="test-config" class="button button-secondary" type="button">Probar conexión</button>
+        <button id="cancel-config" class="button button-ghost" type="button">Cancelar</button>
+        <button id="save-config" class="button button-primary" type="submit">Guardar configuración</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="start-dialog" aria-labelledby="start-title" aria-describedby="start-summary">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Preparar estación</p>
+        <h2 id="start-title">Iniciar caso</h2>
+      </div>
+      <button id="close-start" class="dialog-close" type="button" aria-label="Cerrar inicio de caso">×</button>
+    </div>
+    <p id="start-summary" class="dialog-summary"></p>
+    <form id="start-form">
+      <div class="field">
+        <label for="variant-select">Variante clínica</label>
+        <select id="variant-select" required></select>
+        <p class="field-help">La opción aleatoria permite que el servidor seleccione una variante.</p>
+      </div>
+      <fieldset class="mode-options">
+        <legend>Modalidad</legend>
+        <label class="mode-option">
+          <input type="radio" name="mode" value="practice" checked>
+          <span>
+            <strong>Práctica</strong>
+            <small>Al terminar el tiempo podrás continuar la entrevista; se mostrará el tiempo excedido.</small>
+          </span>
+        </label>
+        <label class="mode-option">
+          <input type="radio" name="mode" value="exam">
+          <span>
+            <strong>Examen</strong>
+            <small>Al llegar a cero se bloqueará el chat. Aún podrás terminar la estación y obtener la evaluación.</small>
+          </span>
+        </label>
+      </fieldset>
+      <p class="duration-line"><strong>Duración:</strong> <span id="start-duration"></span></p>
+      <div id="start-error" class="alert alert-error" role="alert" hidden></div>
+      <div class="form-actions">
+        <button id="cancel-start" class="button button-ghost" type="button">Cancelar</button>
+        <button id="start-session" class="button button-primary" type="submit">Iniciar estación</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

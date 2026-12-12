@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "sm_depresion_moderada",
+    "title": "Ánimo bajo y pérdida de interés en la consulta ambulatoria",
+    "topic": "Salud mental",
+    "subtopic": "Episodio depresivo moderado sin riesgo suicida inminente",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "depresión",
+      "GES 34",
+      "PHQ-9",
+      "APS"
+    ],
+    "setting": "Consulta de morbilidad o control de salud en CESFAM",
+    "summary": "Adulto con ánimo depresivo y anhedonia persistentes. La entrevista debe caracterizar el episodio, descartar riesgo y bipolaridad, e iniciar un plan escalonado.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.1 Depresión GES 34; sección 5.1 tamizaje; sección 6.1 manejo escalonado"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice duración, persistencia de síntomas, repercusión funcional y episodios previos.",
+        "Evalúe ideación suicida, síntomas psicóticos, antecedente de elevación anímica y consumo de sustancias.",
+        "Diferencie duelo, hipotiroidismo, efectos de fármacos y otros diagnósticos.",
+        "Proponga diagnóstico, estudios mínimos y un plan de tratamiento y seguimiento en APS."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Ánimo bajo y pérdida de interés de varias semanas, con cansancio y dificultad para concentrarse.",
+        "associated_symptoms": "Alteración del sueño y apetito; sin síntomas psicóticos ni episodios de ánimo elevado.",
+        "past_history": "Sin intentos suicidas ni antecedentes psiquiátricos conocidos; niega manía o hipomanía previa.",
+        "medications_allergies": "Sin fármacos de riesgo; alergias sin importancia.",
+        "family_social": "Contexto de estrés psicosocial, sin consumo problemático de alcohol o drogas.",
+        "function": "El cuadro interfiere con el trabajo o las tareas habituales, pero mantiene autocuidado básico.",
+        "red_flags": "Niega ideación suicida actual, plan, intención o acceso reciente a un método letal."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Evaluación general y signos vitales",
+          "findings": "Paciente vigil, orientado, hemodinámicamente estable; aspecto descuidado leve."
+        },
+        {
+          "maneuver": "Exploración de ánimo y actividad psicomotora",
+          "findings": "Ánimo descendido, habla lenta, sin agitación ni signos psicóticos."
+        },
+        {
+          "maneuver": "Búsqueda de causa orgánica",
+          "findings": "Sin bocio, temblor, ictericia ni signos focales; examen general sin hallazgos explicativos."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Evita normalizar en exceso los síntomas y no ofrece diagnóstico espontáneo.",
+      "patient_knowledge": "Cree que debería poder resolverlo sola y teme que un antidepresivo la vuelva dependiente. Pregunta si necesita licencia."
+    },
+    "expected": {
+      "diagnosis": "Episodio depresivo moderado sin características psicóticas ni riesgo suicida inminente; requiere confirmación clínica y descarte de causas orgánicas o bipolaridad.",
+      "differentials": [
+        "Trastorno adaptativo con ánimo depresivo",
+        "Hipotiroidismo u otra causa orgánica",
+        "Episodio depresivo bipolar",
+        "Duelo no complicado"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_episodio",
+          "domain": "Anamnesis",
+          "item": "Explora duración, persistencia, anhedonia, sueño, apetito, concentración y funcionalidad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "riesgo_suicida",
+          "domain": "Seguridad",
+          "item": "Pregunta de forma directa por ideación, plan, intención, intentos previos y factores protectores.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "descarta_bipolar",
+          "domain": "Anamnesis",
+          "item": "Busca episodios de elevación anímica, menor necesidad de dormir o viraje previo.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "diferencial_organico",
+          "domain": "Diagnóstico",
+          "item": "Considera causa orgánica, fármacos, sustancias y duelo; plantea hemograma y TSH cuando corresponda.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_aps",
+          "domain": "Diagnóstico",
+          "item": "Formula depresión moderada sin psicosis y sin riesgo inminente, diferenciando el nivel de gravedad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan_escalonado",
+          "domain": "Manejo",
+          "item": "Combina psicoeducación y activación conductual con psicoterapia/ISRS según gravedad, sin indicar fármacos en depresión leve por rutina.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguridad_psicofarmaco",
+          "domain": "Seguridad",
+          "item": "Elige un ISRS apropiado, explica latencia, efectos adversos y vigilancia inicial del riesgo suicida.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "seguimiento_aps",
+          "domain": "Seguimiento",
+          "item": "Define control cercano, signos de alarma, plan de continuidad y criterios de derivación GES.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion_empatica",
+          "domain": "Comunicación",
+          "item": "Valida el malestar, evita estigma, explora expectativas y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Depresión moderada en APS: tamizaje y confirmación clínica, evaluación integral del riesgo, psicoeducación, activación conductual y tratamiento escalonado.",
+        "studies": [
+          "Hemograma y TSH si no hay estudio reciente.",
+          "PHQ-9 para medir gravedad y seguimiento, sin reemplazar la entrevista."
+        ],
+        "treatment": [
+          "Depresión moderada: psicoterapia/activación conductual y un ISRS como sertralina o fluoxetina según perfil.",
+          "No iniciar antidepresivo de rutina si finalmente se confirma un cuadro leve."
+        ],
+        "education": [
+          "Explicar que la mejoría es gradual y que debe consultar si aparece ideación suicida, agitación o empeoramiento brusco.",
+          "Mantener activación cotidiana y sueño regular."
+        ],
+        "follow_up": [
+          "Control médico cercano para tolerancia y riesgo, luego seguimiento estructurado GES.",
+          "Usar PHQ-9 en controles y mantener tratamiento tras la respuesta."
+        ],
+        "referral": [
+          "Derivar a especialidad dentro de 30 días ante alto riesgo, sospecha bipolar, psicosis o refractariedad."
+        ]
+      },
+      "teaching_points": [
+        "La depresión leve no requiere farmacoterapia de entrada.",
+        "Preguntar por suicidio no induce suicidio; es obligatorio hacerlo.",
+        "Ante cualquier sospecha de bipolaridad, evitar ISRS en monoterapia."
+      ]
+    },
+    "variants": [
+      {
+        "id": "trabajadora_feria",
+        "label": "Vendedora con presión económica",
+        "overrides": {
+          "patient": {
+            "name": "Camila Ignacia Fuentes",
+            "age": 34,
+            "gender": "Femenino",
+            "occupation": "Vendedora informal",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Camila",
+            "attitude": "Reservada al inicio; teme ser juzgada y luego se abre si siente confianza.",
+            "opening": "Últimamente no tengo ganas de nada y me cuesta cumplir con las ventas."
+          },
+          "public": {
+            "context": "Consulta por ánimo bajo de ocho semanas que afecta su trabajo y sueño. No hay riesgo suicida inminente."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Ocho semanas de ánimo bajo casi diario, anhedonia, hipersomnia e inquietud por deudas.",
+              "associated_symptoms": "Apetito aumentado, fatiga y dificultad para concentrarse; sin alucinaciones ni delirios.",
+              "past_history": "Un episodio de ánimo elevado de tres días hace años, sin consulta.",
+              "medications_allergies": "Solo anticonceptivos orales.",
+              "family_social": "Vive con su pareja; ingreso inestable y cuidado de un hijo. Consumo ocasional de alcohol.",
+              "function": "Ha reducido ventas y evita clientes, aunque mantiene alimentación y aseo.",
+              "red_flags": "Niega ideación suicida actual, plan o intento previo."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Si se siente apurada, responde de forma breve; valora que pregunten por su contexto y expliquen sin tecnicismos."
+          }
+        }
+      },
+      {
+        "id": "jubilado_aislado",
+        "label": "Jubilado con pérdida de rol",
+        "overrides": {
+          "patient": {
+            "name": "Héctor Manuel Salas",
+            "age": 58,
+            "gender": "Masculino",
+            "occupation": "Jubilado reciente",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Héctor",
+            "attitude": "Racionaliza los síntomas y habla de cansancio, no de tristeza; colabora si no se le confronta.",
+            "opening": "Desde que dejé de trabajar duermo mal y no encuentro interés en las cosas que antes hacía."
+          },
+          "public": {
+            "context": "Consulta por desgano y anhedonia desde el retiro hace tres meses. Está estable y sin riesgo suicida inminente."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Doce semanas de anhedonia, ánimo bajo, insomnio y sensación de inutilidad desde el retiro laboral.",
+              "associated_symptoms": "Baja de apetito y peso leve; sin ideación suicida. Refiere sentirse una carga a veces.",
+              "past_history": "Hipertensión; sin episodios de manía, hipomanía ni intentos previos.",
+              "medications_allergies": "Losartán; sin psicofármacos.",
+              "family_social": "Casado, hijos independientes. Menor contacto social desde que dejó de trabajar.",
+              "function": "Sale menos y abandonó su taller de carpintería; aún se baña y alimenta solo.",
+              "red_flags": "Niega plan suicida, intención actual o acceso a métodos; tiene apoyo de esposa."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Prefiere que le pregunten por actividades y cambios concretos antes que por emociones."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_riesgo_suicida",
+    "title": "Consulta espontánea por crisis suicida en CESFAM",
+    "topic": "Salud mental",
+    "subtopic": "Ideación suicida activa con prioridad de seguridad",
+    "difficulty": "Avanzado",
+    "duration_minutes": 8,
+    "tags": [
+      "suicidio",
+      "C-SSRS",
+      "crisis",
+      "seguridad"
+    ],
+    "setting": "Mesón o box de atención inmediata en CESFAM",
+    "summary": "Persona solicita ayuda con ideación suicida activa. El desafío es interrumpir la evaluación habitual y activar un protocolo seguro de contención y derivación.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.3 Conducta suicida y contención de crisis; sección 6.5 algoritmo de riesgo"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 2 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Realice una evaluación respetuosa y directa del riesgo suicida.",
+        "Explore plan, intención, medios, intentos previos, consumo de alcohol y red de apoyo.",
+        "Aplique el protocolo de crisis del CESFAM sin dejar sola a la persona.",
+        "Explique el plan de seguridad y coordine una derivación segura."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Desesperanza y pensamientos de muerte intensificados en los últimos días, con un plan concreto.",
+        "associated_symptoms": "Insomnio e inquietud; puede haber consumo reciente de alcohol.",
+        "past_history": "Puede existir un intento previo o tratamiento psiquiátrico, según la variante.",
+        "medications_allergies": "Registrar fármacos y tóxicos disponibles si se indaga.",
+        "family_social": "Conflicto o pérdida reciente; red de apoyo variable.",
+        "function": "Su funcionamiento está gravemente afectado por la crisis y no es seguro enviarlo solo a casa.",
+        "red_flags": "La evaluación confidencial confirma ideación activa y necesidad de contención inmediata."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Evaluación de seguridad y estado mental",
+          "findings": "Vigil y orientado; angustiado, colabora con la evaluación, sin agitación agresiva ni psicosis evidente."
+        },
+        {
+          "maneuver": "Búsqueda de intoxicación o lesión",
+          "findings": "Se revisan signos de intoxicación y autolesión actual; hallazgos ajustados a la variante."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Puede mostrarse ambivalente y pedir que no avisen a la familia; responde con sinceridad al preguntarle directamente por su seguridad.",
+      "patient_knowledge": "Siente que nadie puede ayudarle y ha pensado que sería un alivio no despertar. Puede minimizar el riesgo si percibe una reacción fría."
+    },
+    "expected": {
+      "diagnosis": "Crisis suicida con ideación activa y factores de riesgo relevantes; constituye una urgencia médico-psicosocial que exige acompañamiento continuo y derivación inmediata.",
+      "differentials": [
+        "Crisis por depresión grave",
+        "Intoxicación por alcohol u otras sustancias",
+        "Trastorno psicótico con mandato imperativo",
+        "Crisis por duelo o conflicto agudo"
+      ],
+      "checklist": [
+        {
+          "id": "pregunta_directa",
+          "domain": "Seguridad",
+          "item": "Pregunta directamente por ideación suicida actual, plan, intención y preparación.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "evalua_medios",
+          "domain": "Seguridad",
+          "item": "Evalúa acceso a medios letales, intentos previos y consumo de alcohol o sustancias.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "red_apoyo",
+          "domain": "Anamnesis",
+          "item": "Identifica red de apoyo, contacto responsable y factores protectores.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "no_deja_solo",
+          "domain": "Seguridad",
+          "item": "Activa acompañamiento 1:1 en un espacio seguro y no deja sola a la persona.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "contencion",
+          "domain": "Comunicación",
+          "item": "Realiza contención empática sin juicio, sin falsas garantías y sin prometer secretos.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "evaluacion_medica",
+          "domain": "Manejo",
+          "item": "Solicita evaluación médica y de dupla psicosocial el mismo día.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "derivacion_urgente",
+          "domain": "Seguimiento",
+          "item": "Coordina derivación inmediata acompañada a urgencias/SAR/hospital y contacto con adulto responsable.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "plan_seguridad",
+          "domain": "Seguimiento",
+          "item": "Entrega o inicia plan de seguridad escrito, restricción de medios y línea de ayuda 24/7.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "rescate",
+          "domain": "Seguimiento",
+          "item": "Explicita el rescate y continuidad de cuidados después del alta.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Urgencia suicida: suspender el flujo administrativo, acompañamiento 1:1, evaluación médica y psicosocial inmediata, asegurar el traslado y planificar el rescate posterior.",
+        "studies": [
+          "No demorar la derivación por exámenes de rutina.",
+          "Descartar intoxicación o lesión orgánica de forma dirigida durante la estabilización."
+        ],
+        "treatment": [
+          "Asegurar entorno libre de medios letales y acompañamiento continuo.",
+          "La contención es inmediata; cualquier tratamiento farmacológico es complementario y no reemplaza la derivación urgente."
+        ],
+        "education": [
+          "Explicar con franqueza que no quedará solo y que se buscará ayuda en conjunto.",
+          "Evitar juicios, secretos o promesas de que no se avisará a la red de apoyo."
+        ],
+        "follow_up": [
+          "Contacto con adulto responsable y rescate posterior obligatorio tras el alta.",
+          "Continuidad en APS/COSAM según evaluación de urgencias."
+        ],
+        "referral": [
+          "Derivación urgente y acompañada a SAR, urgencias hospitalarias o dispositivo que corresponda."
+        ]
+      },
+      "teaching_points": [
+        "Acompañamiento 1:1 y espacio seguro son prioridad absoluta.",
+        "El puntaje aislado no reemplaza la evaluación clínica integral.",
+        "Nunca enviar a casa con un compromiso verbal de no hacerse daño."
+      ]
+    },
+    "variants": [
+      {
+        "id": "plan_inmediato",
+        "label": "Ideación activa sin red presente",
+        "overrides": {
+          "patient": {
+            "name": "Daniel Andrés Soto",
+            "age": 34,
+            "gender": "Masculino",
+            "occupation": "Trabajador de bodega",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Daniel",
+            "attitude": "Angustiado y evasivo; solicita que no informen a su pareja, pero responde si se le pregunta con respeto.",
+            "opening": "Ya no aguanto más. Vine porque no quiero hacer algo, pero tengo un plan y no sé qué hacer."
+          },
+          "public": {
+            "context": "Acude por sus propios medios al mesón. Se pesquisa ideación activa; no hay acompañante en el centro."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos semanas de insomnio y desesperanza; hoy tiene ideación activa con un plan concreto y cercanía a un medio letal.",
+              "associated_symptoms": "Consumo reciente de alcohol; no presenta agresión ni psicosis evidente.",
+              "past_history": "Un intento previo hace tres años, sin seguimiento.",
+              "medications_allergies": "Sin psicofármacos actuales.",
+              "family_social": "Separación reciente, conflicto laboral y escaso contacto familiar.",
+              "function": "No puede garantizar su seguridad si regresa solo; está en crisis.",
+              "red_flags": "Ideación activa, intención hoy, medio accesible y red ausente en el centro."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Es directo al hablar de su dolor, pero teme ser internado; requiere explicaciones claras y participación."
+          }
+        }
+      },
+      {
+        "id": "posintento",
+        "label": "Después de un intento reciente",
+        "overrides": {
+          "patient": {
+            "name": "Valentina Paz Rivas",
+            "age": 28,
+            "gender": "Femenino",
+            "occupation": "Estudiante técnica",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Valentina",
+            "attitude": "Se muestra avergonzada y minimiza el intento; al validar su malestar puede aceptar ayuda.",
+            "opening": "No debí venir. Fue un impulso, pero todavía pienso que no hay salida."
+          },
+          "public": {
+            "context": "Acude acompañada de una hermana después de un intento reciente. Presenta riesgo elevado y requiere continuidad segura."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Intento reciente por sobredosis; persisten ideación pasiva y culpa, con nueva intención en las últimas horas.",
+              "associated_symptoms": "Insomnio y ánimo depresivo; sin psicosis ni agitación.",
+              "past_history": "Episodio depresivo previo hace un año, sin adherencia.",
+              "medications_allergies": "Sin fármacos actuales; acceso a medicamentos en el hogar.",
+              "family_social": "Vive con hermana; conflicto de pareja y dificultades académicas. Consumió alcohol antes del intento.",
+              "function": "Aún no puede comprometerse a mantener su seguridad sin supervisión.",
+              "red_flags": "Ideación activa, intento reciente, acceso a medios y ambivalencia frente a la ayuda."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. La hermana puede aportar datos si la paciente autoriza; no se debe hablar de ella como si no estuviera presente."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_depresion_bipolar",
+    "title": "Depresión con episodios de energía inusual",
+    "topic": "Salud mental",
+    "subtopic": "Episodio depresivo con sospecha de trastorno bipolar",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "bipolaridad",
+      "GES 75",
+      "viraje",
+      "APS"
+    ],
+    "setting": "Consulta de salud mental en CESFAM",
+    "summary": "Paciente consulta por depresión, pero la historia revela un período de energía y conducta inusual. El manejo exige evitar antidepresivos en monoterapia y derivar para confirmación.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.1 Trastorno afectivo bipolar GES 75; sección 5.2 depresión unipolar vs bipolar; sección 6.1"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 1 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el episodio depresivo actual y su funcionalidad.",
+        "Explore sistemáticamente episodios de manía o hipomanía y antecedentes familiares.",
+        "Diferencie bipolaridad de depresión unipolar y otras causas.",
+        "Proponga una conducta segura y derivación con plazo pertinente."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Síntomas depresivos actuales, con antecedente de un período de energía y conducta diferente.",
+        "associated_symptoms": "El episodio previo puede incluir menos necesidad de dormir, verborrea, gastos o irritabilidad.",
+        "past_history": "Sin diagnóstico previo de bipolaridad; puede haber respuesta o viraje con antidepresivos.",
+        "medications_allergies": "Registrar antidepresivos, estimulantes y sustancias.",
+        "family_social": "Puede existir historia familiar de bipolaridad; el funcionamiento varía según fase.",
+        "function": "La depresión actual interfiere con trabajo, estudios o relaciones.",
+        "red_flags": "Se debe evaluar riesgo suicida y acceso a medios en cada contacto."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado mental",
+          "findings": "Ánimo deprimido, sin psicosis; puede haber inquietud o discurso acelerado al recordar el episodio previo."
+        },
+        {
+          "maneuver": "Signos vitales y examen general",
+          "findings": "Estables; sin signos de intoxicación aguda ni causa orgánica evidente."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Puede no reconocer el episodio de elevación como enfermedad; responde mejor si se exploran conductas concretas y consecuencias.",
+      "patient_knowledge": "Considera que la etapa de energía fue simplemente 'una buena racha' y busca un antidepresivo para sentirse mejor ahora."
+    },
+    "expected": {
+      "diagnosis": "Episodio depresivo con antecedente sugestivo de hipomanía/mania; sospecha de trastorno bipolar que requiere evaluación especializada y prohíbe el antidepresivo en monoterapia.",
+      "differentials": [
+        "Depresión unipolar",
+        "Trastorno bipolar tipo I o II",
+        "Trastorno por sustancias o fármacos",
+        "Trastorno esquizoafectivo"
+      ],
+      "checklist": [
+        {
+          "id": "depresion_actual",
+          "domain": "Anamnesis",
+          "item": "Caracteriza duración, gravedad y repercusión del episodio depresivo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "busca_hipomania",
+          "domain": "Anamnesis",
+          "item": "Explora elevación del ánimo, menor necesidad de dormir, verborrea, gastos, impulsividad e irritabilidad.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "antecedentes",
+          "domain": "Anamnesis",
+          "item": "Indaga episodios previos, respuesta/viraje con antidepresivos y antecedentes familiares.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "riesgo_suicida",
+          "domain": "Seguridad",
+          "item": "Evalúa ideación, plan, intención, intentos y factores protectores.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "diagnostico_diferencial",
+          "domain": "Diagnóstico",
+          "item": "Reconoce la sospecha de bipolaridad y no la etiqueta como depresión unipolar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "evita_monoterapia",
+          "domain": "Seguridad",
+          "item": "Evita iniciar o mantener ISRS en monoterapia sin estabilizador del ánimo.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "derivacion_ges",
+          "domain": "Seguimiento",
+          "item": "Deriva a psiquiatría para confirmación GES 75 dentro del plazo de 90 días.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "plan_seguridad",
+          "domain": "Manejo",
+          "item": "Aborda sueño, sustancias, riesgo y medidas de seguridad mientras espera evaluación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Explica la sospecha sin alarmismo, valida el episodio actual y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de trastorno bipolar: no tratar la fase depresiva como depresión unipolar; derivar para confirmación y evitar antidepresivos sin estabilizador.",
+        "studies": [
+          "Estudio dirigido para descartar causa orgánica o sustancias según presentación.",
+          "No se inicia estabilizador en APS sin confirmación y supervisión especializada."
+        ],
+        "treatment": [
+          "Evitar ISRS en monoterapia.",
+          "Psicoeducación, regularidad del sueño, evitar sustancias y plan de seguridad."
+        ],
+        "education": [
+          "Explicar que el antecedente de energía inusual cambia el diagnóstico y el tratamiento.",
+          "Consultar de inmediato ante empeoramiento, agitación, insomnio persistente o ideas suicidas."
+        ],
+        "follow_up": [
+          "Control cercano en APS mientras se coordina la evaluación especializada.",
+          "Monitorizar riesgo y adherencia; la mantención posterior puede ser compartida APS-COSAM."
+        ],
+        "referral": [
+          "Derivación a psiquiatría/COSAM por GES 75; confirmación en un plazo máximo de 90 días e inicio de tratamiento en 24 horas tras confirmación."
+        ]
+      },
+      "teaching_points": [
+        "Nunca antidepresivo en monoterapia ante sospecha de bipolaridad.",
+        "La hipomanía puede no ser percibida como patología por el paciente.",
+        "Preguntar por sueño, gastos, impulsividad y consecuencias revela más que la etiqueta 'ánimo elevado'."
+      ]
+    },
+    "variants": [
+      {
+        "id": "depresion_con_hipomania",
+        "label": "Depresión actual y una 'buena racha' previa",
+        "overrides": {
+          "patient": {
+            "name": "Javiera Antonia León",
+            "age": 28,
+            "gender": "Femenino",
+            "occupation": "Diseñadora freelance",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Javiera",
+            "attitude": "Coopera, aunque minimiza la etapa de energía y cree que solo necesita un antidepresivo.",
+            "opening": "Llevo tres semanas sin energía ni interés. Solo quiero algo para volver a ser yo."
+          },
+          "public": {
+            "context": "Consulta por depresión de tres semanas. La hermana aporta el antecedente de un período de diez días con conducta expansiva."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres semanas de ánimo deprimido, hipersomnia, anhedonia y fatiga.",
+              "associated_symptoms": "Hace ocho meses tuvo diez días con ánimo expansivo, menos sueño, verborrea y gastos excesivos; no consultó.",
+              "past_history": "Sin diagnóstico psiquiátrico previo. Antecedente familiar de bipolaridad.",
+              "medications_allergies": "Solo anticonceptivos.",
+              "family_social": "Vive sola; el episodio previo afectó finanzas y relaciones. Sin consumo problemático actual.",
+              "function": "Ahora redujo proyectos y contacto social; mantiene autocuidado básico.",
+              "red_flags": "Niega ideación suicida actual, pero ha tenido desesperanza intermitente."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Al preguntar por la 'buena racha' se muestra incómoda; con detalles concretos reconoce consecuencias."
+          }
+        }
+      },
+      {
+        "id": "depresion_con_viraje",
+        "label": "Depresión y viraje previo con antidepresivo",
+        "overrides": {
+          "patient": {
+            "name": "Rodrigo Esteban Vera",
+            "age": 41,
+            "gender": "Masculino",
+            "occupation": "Contador",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Rodrigo",
+            "attitude": "Detallista; atribuye el viraje a estrés y teme perder su trabajo.",
+            "opening": "Desde la separación estoy muy abajo, pero un antidepresivo que tomé antes me aceleró demasiado."
+          },
+          "public": {
+            "context": "Episodio depresivo tras un duelo. Refiere viraje con un ISRS años atrás y requiere evaluación especializada."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Cuatro semanas de ánimo bajo, insomnio, culpa e indecisión tras separación.",
+              "associated_symptoms": "Hace cuatro años, tras iniciar fluoxetina, presentó una semana de insomnio, verborrea, irritabilidad y compras impulsivas.",
+              "past_history": "Sin hospitalizaciones; diagnóstico previo de 'depresión' sin seguimiento.",
+              "medications_allergies": "Nada actualmente; alergias negativas.",
+              "family_social": "Vive solo, apoyo de hermano. Bebedor ocasional sin criterios de riesgo actuales.",
+              "function": "Rendimiento laboral reducido, pero asiste y mantiene autocuidado.",
+              "red_flags": "Niega ideación suicida actual y acceso a medios; presenta desesperanza moderada."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Tiende a dar explicaciones largas; requiere que se le estructure la línea temporal y la relación con fármacos."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_primer_episodio_psicotico",
+    "title": "Aislamiento y convicciones inusuales en un adulto joven",
+    "topic": "Salud mental",
+    "subtopic": "Primer episodio psicótico en evaluación ambulatoria",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "psicosis",
+      "esquizofrenia",
+      "GES 15",
+      "derivación"
+    ],
+    "setting": "CESFAM con consulta traída por un familiar",
+    "summary": "Adulto joven con quiebre biográfico, aislamiento y síntomas psicóticos. Debe reconocerse la gravedad, evaluarse seguridad y derivar oportunamente.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.1 Esquizofrenia GES 15; sección 6.1; sección 6.5"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 7 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona y, si autoriza, un familiar acompañante",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice el cambio de funcionamiento y los síntomas psicóticos.",
+        "Evalúe riesgo suicida, heteroagresividad, consumo y causas orgánicas.",
+        "Evite confrontar de forma frontal las convicciones delirantes.",
+        "Proponga derivación urgente y continuidad de cuidados APS-COSAM."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Cambio persistente de funcionamiento con aislamiento, suspicacia, alteraciones perceptivas o discurso desorganizado.",
+        "associated_symptoms": "Puede haber insomnio, abandono de estudios o trabajo y descuido del autocuidado.",
+        "past_history": "Sin diagnóstico previo; descartar consumo de sustancias, epilepsia, infección u otra causa orgánica.",
+        "medications_allergies": "Registrar fármacos y sustancias.",
+        "family_social": "El familiar describe un quiebre respecto al funcionamiento previo.",
+        "function": "El paciente puede no reconocer la enfermedad y resistirse a la evaluación.",
+        "red_flags": "Evalúa riesgo suicida, agresión, deambulación y capacidad de autocuidado."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado mental",
+          "findings": "Alerta, con suspicacia, discurso disgregado y posible soliloquio; sin agitación agresiva en la entrevista."
+        },
+        {
+          "maneuver": "Examen neurológico y general",
+          "findings": "Sin focalidad evidente; buscar signos de intoxicación, fiebre o deterioro orgánico según la variante."
+        },
+        {
+          "maneuver": "Seguridad",
+          "findings": "No hay armas visibles ni agresión inminente; se mantiene entrevista en espacio seguro."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Puede no aceptar que sus experiencias sean síntomas. No discutir sus creencias; validar el malestar y explicar la necesidad de ayuda.",
+      "patient_knowledge": "Siente que lo observan y cree que los demás exageran. Puede aceptar evaluación si se le escucha sin confrontación."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de primer episodio psicótico con quiebre biográfico; requiere derivación urgente a psiquiatría para confirmación y estabilización, con evaluación de seguridad.",
+      "differentials": [
+        "Esquizofrenia de inicio reciente",
+        "Trastorno bipolar con características psicóticas",
+        "Psicosis por sustancias o fármacos",
+        "Causa orgánica (epilepsia, infección, lesión cerebral)"
+      ],
+      "checklist": [
+        {
+          "id": "quiebre_biografico",
+          "domain": "Anamnesis",
+          "item": "Explora inicio, cambio de funcionamiento, estudios/trabajo y relación con el funcionamiento previo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "sintomas_psicoticos",
+          "domain": "Anamnesis",
+          "item": "Pregunta por alucinaciones, delirios, desorganización y suspicacia sin confrontar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguridad",
+          "domain": "Seguridad",
+          "item": "Evalúa riesgo suicida, heteroagresividad, capacidad de autocuidado y apoyo presente.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "descarta_organico",
+          "domain": "Diagnóstico",
+          "item": "Considera sustancias, fármacos, epilepsia, infección u otra causa orgánica.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "entrevista_familiar",
+          "domain": "Anamnesis",
+          "item": "Obtiene información del acompañante con autorización y evita invalidar al paciente.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_sospecha",
+          "domain": "Diagnóstico",
+          "item": "Reconoce un primer episodio psicótico y no lo reduce a ansiedad o rebeldía.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "derivacion_20d",
+          "domain": "Seguimiento",
+          "item": "Deriva de forma urgente a psiquiatría, con plazo GES 15 de hasta 20 días para la atención.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "evita_manejo_aislado",
+          "domain": "Manejo",
+          "item": "No inicia ni ajusta antipsicóticos en APS de forma aislada en un primer episodio.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "continuidad",
+          "domain": "Seguimiento",
+          "item": "Planifica seguimiento compartido y rescate tras la evaluación especializada.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Escucha sin confrontar, explica en lenguaje claro y reduce estigma.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Primer episodio psicótico: reconocer el quiebre biográfico, asegurar evaluación orgánica y de riesgo, derivar urgentemente a psiquiatría y mantener continuidad APS-COSAM.",
+        "studies": [
+          "Estudio orgánico dirigido según examen y contexto, sin retrasar la derivación urgente.",
+          "Tóxicos si hay sospecha; no realizar pruebas indiscriminadas sin orientación clínica."
+        ],
+        "treatment": [
+          "No iniciar antipsicótico de forma aislada en APS para un primer episodio; la estabilización corresponde al nivel especializado.",
+          "Mantener entorno seguro y reducir estímulos."
+        ],
+        "education": [
+          "Explicar a paciente y familia que se necesita una evaluación especializada y que el objetivo es recuperar funcionamiento.",
+          "Evitar lenguaje estigmatizante y discusión frontal de delirios."
+        ],
+        "follow_up": [
+          "Coordinación con COSAM/psiquiatría y seguimiento posterior de adherencia, efectos adversos y salud física.",
+          "Rescate tras inasistencia o alta."
+        ],
+        "referral": [
+          "Derivación urgente a psiquiatría/COSAM por GES 15; confirmación especializada hasta 180 días."
+        ]
+      },
+      "teaching_points": [
+        "El quiebre biográfico pesa más que una etiqueta aislada.",
+        "No discutir delirios: generar alianza y evaluar seguridad.",
+        "La derivación de primer episodio psicótico es urgente, no diferida a 30 días."
+      ]
+    },
+    "variants": [
+      {
+        "id": "estudiante_aislado",
+        "label": "Universitario que abandona estudios",
+        "overrides": {
+          "patient": {
+            "name": "Benjamín Ignacio Rojas",
+            "age": 21,
+            "gender": "Masculino",
+            "occupation": "Estudiante universitario",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Benjamín y su madre",
+            "attitude": "Suspicaz y monolítico; su madre está angustiada y colabora si se le incluye respetuosamente.",
+            "opening": "Esas cámaras me están siguiendo. Mi mamá me trajo porque dice que estoy raro."
+          },
+          "public": {
+            "context": "Dos meses de aislamiento y abandono de estudios. La madre describe soliloquios y convicción de vigilancia."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos meses de aislamiento, abandono universitario, soliloquios y creencia persistente de ser vigilado.",
+              "associated_symptoms": "Duerme poco, come de forma irregular y ha dejado de responder mensajes.",
+              "past_history": "Sin consumo de sustancias referido ni patología médica conocida.",
+              "medications_allergies": "Sin fármacos.",
+              "family_social": "Vive con padres; antes era sociable y buen estudiante. Sin antecedente familiar claro.",
+              "function": "No sale solo ni mantiene actividades académicas.",
+              "red_flags": "Niega ideación suicida, pero no reconoce enfermedad y podría deambular."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Responde con desconfianza si se siente evaluado; no conviene contradecir su experiencia de vigilancia."
+          }
+        }
+      },
+      {
+        "id": "joven_trabajadora",
+        "label": "Trabajadora con alucinaciones auditivas",
+        "overrides": {
+          "patient": {
+            "name": "Fernanda Soledad Cabrera",
+            "age": 24,
+            "gender": "Femenino",
+            "occupation": "Reponedora de supermercado",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Fernanda y su pareja",
+            "attitude": "Asustada por las voces; busca ayuda y pide que no la hospitalicen, aunque reconoce no sentirse segura.",
+            "opening": "Escucho voces que me dicen que mi familia está en peligro. Ya no sé si son reales."
+          },
+          "public": {
+            "context": "Tres meses de aislamiento y alucinaciones auditivas, con deterioro laboral y miedo. Requiere evaluación de seguridad."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Tres meses de alucinaciones auditivas, suspicacia e insomnio, con abandono de turnos.",
+              "associated_symptoms": "Llanto, ansiedad y dificultad para concentrarse; una vez golpeó una pared sin agredir a otros.",
+              "past_history": "Sin epilepsia conocida; consumo ocasional de marihuana.",
+              "medications_allergies": "Ninguno; no alergias.",
+              "family_social": "Vive con pareja; se ha aislado de amigos y familia. Estrés laboral reciente.",
+              "function": "No puede trabajar ni viajar sola; tiene apoyo de pareja.",
+              "red_flags": "Ideación suicida pasiva intermitente sin plan; riesgo de autocuidado por las voces."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Es sensible al tono; responde mejor si se reconoce su miedo y se explica cada paso."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_tdah_infantil",
+    "title": "Inquietud y desatención reportadas por la familia y la escuela",
+    "topic": "Salud mental",
+    "subtopic": "Evaluación de TDAH en la infancia",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "TDAH",
+      "infancia",
+      "Conners",
+      "APS"
+    ],
+    "setting": "Control de salud infantil o consulta de morbilidad en CESFAM",
+    "summary": "Cuidador consulta por inquietud, impulsividad y bajo rendimiento. La entrevista debe integrar dos contextos, descartar imitadores y ajustar el tratamiento a la edad.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.2 TDAH; sección 5.1 Conners/SNAP-IV; sección 6.1 TDAH y TEA"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 8 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre o cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice inatención, hiperactividad, impulsividad, duración e inicio.",
+        "Verifique repercusión en dos contextos y descarte causas sensoriales, sueño, trauma y aprendizaje.",
+        "Integre información escolar y familiar sin limitarse a un cuestionario.",
+        "Acuerde un plan de manejo adecuado a la edad y un seguimiento."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Síntomas de inatención y/o hiperactividad de más de seis meses, presentes en casa y escuela.",
+        "associated_symptoms": "Puede haber bajo rendimiento, conflictos, accidentes o dificultades sociales.",
+        "past_history": "Descartar déficit visual/auditivo, apnea, epilepsia, trauma y TEA.",
+        "medications_allergies": "Revisar fármacos y sustancias; en niños, exposición a medicamentos del hogar.",
+        "family_social": "La escuela y la familia deben aportar ejemplos concretos; evaluar expectativas y recursos.",
+        "function": "Los síntomas afectan aprendizaje, conducta o relaciones, no solo el rendimiento académico.",
+        "red_flags": "Evaluar riesgo de accidentes, agresión, consumo y salud mental del cuidador."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Crecimiento y signos vitales",
+          "findings": "Peso, talla, PA y FC basales registrados para seguimiento."
+        },
+        {
+          "maneuver": "Examen neurológico y sensorial",
+          "findings": "Sin focalidad; audición y visión previas o tamizaje según disponibilidad."
+        },
+        {
+          "maneuver": "Observación conductual",
+          "findings": "Inquietud y distractibilidad durante la entrevista; sin signos de abuso ni negligencia."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Puede sentirse culpabilizado por las dificultades escolares; responde mejor si se le escucha y se evita juzgar.",
+      "patient_knowledge": "Cree que el niño 'solo es inquieto' o que necesita más disciplina; teme que lo mediquen."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de TDAH infantil con criterios por confirmar en dos contextos; el plan terapéutico depende de la edad y de la evaluación integral.",
+      "differentials": [
+        "Déficit sensorial",
+        "Trastorno del sueño",
+        "Trastorno del espectro autista",
+        "Ansiedad o trastorno del aprendizaje"
+      ],
+      "checklist": [
+        {
+          "id": "caracteriza_sintomas",
+          "domain": "Anamnesis",
+          "item": "Explora inatención, hiperactividad e impulsividad con ejemplos y duración mayor a seis meses.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "dos_contextos",
+          "domain": "Anamnesis",
+          "item": "Confirma síntomas en al menos dos contextos, con inicio antes de los 12 años.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "diferenciales",
+          "domain": "Diagnóstico",
+          "item": "Descarta déficit sensorial, apnea del sueño, trauma, TEA, ansiedad y dificultades del aprendizaje.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "escalas_contexto",
+          "domain": "Diagnóstico",
+          "item": "Solicita información de familia y escuela mediante Conners/SNAP-IV y evaluación clínica.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "funcion_diagnostico",
+          "domain": "Diagnóstico",
+          "item": "Formula TDAH y evalúa repercusión académica, familiar y social.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "entrenamiento_parental",
+          "domain": "Manejo",
+          "item": "Inicia apoyo conductual, entrenamiento parental y coordinación con escuela como base.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "no_farmaco_menor5",
+          "domain": "Seguridad",
+          "item": "En menores de 5 años evita psicofármacos y prioriza manejo conductual.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Define control, coordinación escolar y revisión de respuesta y adherencia.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Escucha la preocupación del cuidador sin culparlo y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "TDAH infantil: confirmar criterios en dos contextos, descartar imitadores y usar entrenamiento parental como primera línea en preescolares.",
+        "studies": [
+          "Conners/SNAP-IV desde familia y escuela.",
+          "Audición y visión si no se han evaluado; sueño y otras causas según clínica."
+        ],
+        "treatment": [
+          "Entrenamiento parental, manejo conductual y adaptaciones escolares.",
+          "En menores de 5 años, evitar psicofármacos como primera línea."
+        ],
+        "education": [
+          "Explicar que el TDAH no se debe a falta de disciplina.",
+          "Acordar rutinas, instrucciones breves y refuerzo positivo."
+        ],
+        "follow_up": [
+          "Controles de síntomas, adherencia, funcionamiento escolar y salud del cuidador.",
+          "Reevaluar el diagnóstico si no hay respuesta o aparecen nuevos hallazgos."
+        ],
+        "referral": [
+          "Derivar si hay duda diagnóstica, comorbilidad compleja o falta de respuesta al manejo inicial."
+        ]
+      },
+      "teaching_points": [
+        "En menores de 5 años, el manejo es exclusivamente conductual y parental.",
+        "Desde los 5 años puede considerarse metilfenidato con apoyo psicosocial y monitorización.",
+        "Los síntomas deben estar en dos contextos y comenzar antes de los 12 años."
+      ]
+    },
+    "variants": [
+      {
+        "id": "preescolar",
+        "label": "Preescolar de 4 años",
+        "overrides": {
+          "patient": {
+            "name": "Matías Alonso Pérez",
+            "age": 4,
+            "gender": "Masculino",
+            "occupation": "Asiste a jardín infantil",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Carolina",
+            "attitude": "Preocupada y cansada; teme que la culpen por la conducta del niño.",
+            "opening": "En el jardín dicen que no se queda sentado y en casa no obedece. Ya no sé qué hacer."
+          },
+          "public": {
+            "context": "Consulta por inquietud e impulsividad de nueve meses en casa y jardín. Tiene 4 años y evaluación sensorial normal."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Nueve meses de inquietud, impulsividad y dificultad para mantener atención en dos contextos.",
+              "associated_symptoms": "Interrumpe, corre en lugares inapropiados y pierde objetos; duerme bien y no hay crisis.",
+              "past_history": "Embarazo y desarrollo sin eventos relevantes; audición y visión normales.",
+              "medications_allergies": "Sin fármacos; sin exposición a tóxicos.",
+              "family_social": "Vive con madre y abuela; rutinas inconsistentes por turnos laborales. Escuela solicita evaluación.",
+              "function": "Ha tenido accidentes leves y conflictos en el jardín, pero mantiene aprendizaje básico.",
+              "red_flags": "Sin sospecha de maltrato; madre sin síntomas graves de salud mental."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Agradece consejos concretos; se siente escuchada cuando se valora su esfuerzo."
+          }
+        }
+      },
+      {
+        "id": "escolar",
+        "label": "Escolar de 7 años",
+        "overrides": {
+          "patient": {
+            "name": "Sofía Ignacia Herrera",
+            "age": 7,
+            "gender": "Femenino",
+            "occupation": "Estudiante de segundo básico",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su padre, Andrés",
+            "attitude": "Estructurado y exigente; atribuye el problema a falta de disciplina, pero acepta revisar otras causas.",
+            "opening": "La profesora dice que se distrae todo el día y que no termina las tareas. En casa también se nos olvida todo."
+          },
+          "public": {
+            "context": "Siete años, síntomas de inatención e impulsividad en casa y colegio con repercusión académica. Sin déficit sensorial conocido."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos años de desatención, olvidos, interrupciones e incapacidad para terminar tareas en dos contextos.",
+              "associated_symptoms": "Duerme mal algunos días, pero no hay ronquido ni apneas; buen rendimiento en matemáticas con apoyo.",
+              "past_history": "Desarrollo temprano sin retraso del lenguaje; audición y visión normales.",
+              "medications_allergies": "Sin fármacos.",
+              "family_social": "Vive con ambos padres y una hermana; colegio reporta conflictos y bajo rendimiento. Alta exigencia parental.",
+              "function": "Ha perdido materiales y amistades; participa en actividades deportivas con dificultad para seguir reglas.",
+              "red_flags": "Sin sospecha de trauma; evaluar autoestima y síntomas ansiosos."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Se abre cuando se le explican criterios objetivos y no se siente acusado de ser un mal padre."
+          },
+          "expected": {
+            "diagnosis": "TDAH en edad escolar, con síntomas en dos contextos y repercusión funcional, descartadas otras causas.",
+            "differentials": [
+              "Déficit visual o auditivo",
+              "Trastorno del sueño",
+              "Trastorno del espectro autista",
+              "Ansiedad o dificultades específicas del aprendizaje"
+            ],
+            "checklist": [
+              {
+                "id": "caracteriza_sintomas",
+                "domain": "Anamnesis",
+                "item": "Explora inatención, hiperactividad e impulsividad con ejemplos y duración mayor a seis meses.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "dos_contextos",
+                "domain": "Anamnesis",
+                "item": "Confirma síntomas en al menos dos contextos, con inicio antes de los 12 años.",
+                "points": 2,
+                "critical": true
+              },
+              {
+                "id": "diferenciales",
+                "domain": "Diagnóstico",
+                "item": "Descarta déficit sensorial, apnea del sueño, trauma, TEA, ansiedad y dificultades del aprendizaje.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "escalas_contexto",
+                "domain": "Diagnóstico",
+                "item": "Solicita información de familia y escuela mediante Conners/SNAP-IV y evaluación clínica.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "funcion_diagnostico",
+                "domain": "Diagnóstico",
+                "item": "Formula TDAH y evalúa repercusión académica, familiar y social.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "entrenamiento_parental",
+                "domain": "Manejo",
+                "item": "Inicia apoyo conductual y coordinación con escuela como base del manejo.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "farmacoterapia_edad",
+                "domain": "Manejo",
+                "item": "Desde los 5 años considera metilfenidato asociado a apoyo psicosocial, según gravedad y evaluación.",
+                "points": 2,
+                "critical": true
+              },
+              {
+                "id": "seguridad_farmaco",
+                "domain": "Seguridad",
+                "item": "Explica controles de peso, talla, presión arterial y frecuencia cardiaca, y efectos adversos.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "seguimiento",
+                "domain": "Seguimiento",
+                "item": "Define control, coordinación escolar y revisión de respuesta y adherencia.",
+                "points": 2,
+                "critical": false
+              },
+              {
+                "id": "comunicacion",
+                "domain": "Comunicación",
+                "item": "Escucha la preocupación del cuidador sin culparlo y verifica comprensión.",
+                "points": 1,
+                "critical": false
+              }
+            ],
+            "model_answer": {
+              "summary": "TDAH escolar: confirmar criterios en dos contextos, coordinar escuela y familia, support conductual e iniciar metilfenidato con controles si está indicado desde los 5 años.",
+              "studies": [
+                "Conners/SNAP-IV desde familia y escuela.",
+                "Audición y visión si no se han evaluado; sueño y otras causas según clínica."
+              ],
+              "treatment": [
+                "Entrenamiento parental y adaptaciones escolares.",
+                "Metilfenidato con apoyo psicosocial desde los 5 años cuando corresponda, con control de crecimiento, PA y FC."
+              ],
+              "education": [
+                "Explicar que el TDAH no se debe a falta de disciplina.",
+                "Acordar rutinas, instrucciones breves y refuerzo positivo."
+              ],
+              "follow_up": [
+                "Controles de síntomas, adherencia, peso, talla, presión arterial y frecuencia cardiaca.",
+                "Coordinación con escuela y revisión de respuesta."
+              ],
+              "referral": [
+                "Derivar si hay duda diagnóstica, comorbilidad compleja, falta de respuesta o efectos adversos relevantes."
+              ]
+            },
+            "teaching_points": [
+              "En menores de 5 años, el manejo es exclusivamente conductual y parental.",
+              "Desde los 5 años puede considerarse metilfenidato con apoyo psicosocial y monitorización.",
+              "Los síntomas deben estar en dos contextos y comenzar antes de los 12 años."
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_tea_infantil",
+    "title": "Preocupación por comunicación y conducta social en la primera infancia",
+    "topic": "Salud mental",
+    "subtopic": "Pesquisa de trastorno del espectro autista",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "TEA",
+      "M-CHAT",
+      "desarrollo",
+      "derivación"
+    ],
+    "setting": "Control de salud infantil en CESFAM",
+    "summary": "Cuidador consulta por ausencia de palabras y escaso contacto visual. La entrevista debe identificar señales de alerta, aplicar el tamizaje y evitar retrasar la derivación.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.2 TEA y alertas tempranas; sección 5.1 M-CHAT-R/F; sección 6.1"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 6 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La madre, padre o cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Explore hitos de comunicación social, juego, lenguaje, respuesta al nombre y regresión.",
+        "Pesquise señales de alerta y aplique M-CHAT-R/F cuando corresponda.",
+        "Diferencie TEA de hipoacusia, retraso global y otras causas.",
+        "Explique el resultado y la derivación a evaluación diagnóstica integral."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Preocupación por contacto visual, respuesta al nombre, señalamiento, lenguaje o juego simbólico.",
+        "associated_symptoms": "Puede haber conductas repetitivas, intereses restringidos o sensibilidad sensorial.",
+        "past_history": "Descartar hipoacusia, regresión del lenguaje, epilepsia y retraso global.",
+        "medications_allergies": "Revisar antecedentes prenatales, audición y desarrollo previo.",
+        "family_social": "La familia y el jardín aportan ejemplos; evaluar apoyos y expectativas.",
+        "function": "El impacto funcional depende de la edad y del nivel de apoyo requerido.",
+        "red_flags": "Investigar pérdida de habilidades, aislamiento, conductas de riesgo y salud del cuidador."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Crecimiento y examen general",
+          "findings": "Parámetros dentro de rangos; sin rasgos dismórficos groseros."
+        },
+        {
+          "maneuver": "Examen neurológico",
+          "findings": "Sin focalidad ni signos de regresión neuromuscular; tono y marcha adecuados."
+        },
+        {
+          "maneuver": "Observación de comunicación",
+          "findings": "Contacto visual limitado y escaso señalamiento; responde de forma inconsistente al nombre."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. La madre busca respuestas y teme ser culpada. Responde mejor si se valida su preocupación y se evita prometer un diagnóstico definitivo.",
+      "patient_knowledge": "Cree que el niño 'hablará cuando quiera' porque su padre también fue tardío; teme que la derivación lo etiquete."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de trastorno del espectro autista con señales tempranas y M-CHAT-R/F de alto riesgo; requiere evaluación diagnóstica integral, no manejo farmacológico empírico.",
+      "differentials": [
+        "Hipoacusia",
+        "Retraso global del desarrollo",
+        "Trastorno del lenguaje",
+        "Regresión por causa neurológica"
+      ],
+      "checklist": [
+        {
+          "id": "hitos",
+          "domain": "Anamnesis",
+          "item": "Explora respuesta al nombre, contacto visual, señalamiento, lenguaje y juego simbólico.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "regresion",
+          "domain": "Anamnesis",
+          "item": "Pregunta por pérdida de lenguaje o habilidades sociales a cualquier edad.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "conducta_repetitiva",
+          "domain": "Anamnesis",
+          "item": "Busca estereotipias, intereses restringidos, sensibilidad sensorial y rigidez.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "audicion",
+          "domain": "Diagnóstico",
+          "item": "Verifica tamizaje o evaluación auditiva y descarta causas sensoriales.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "mchat",
+          "domain": "Diagnóstico",
+          "item": "Aplica o interpreta correctamente el M-CHAT-R/F según edad y puntaje.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "no_espera",
+          "domain": "Manejo",
+          "item": "No posterga la derivación ni indica fármacos para el núcleo del TEA.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "derivacion_edi",
+          "domain": "Seguimiento",
+          "item": "Deriva a médico para evaluación diagnóstica integral e intervención temprana.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "cuidador",
+          "domain": "Comunicación",
+          "item": "Explica el resultado sin etiquetar, valida la preocupación y verifica comprensión.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "red_apoyo",
+          "domain": "Seguimiento",
+          "item": "Orienta sobre estimulación, apoyos y próxima evaluación mientras espera.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de TEA: identificar señales de alerta, aplicar M-CHAT-R/F e interpretarlo según edad; alto riesgo requiere derivación directa a evaluación diagnóstica integral.",
+        "studies": [
+          "Tamizaje auditivo o evaluación de audición.",
+          "M-CHAT-R/F entre 16 y 30 meses; EDI según resultado y criterio clínico."
+        ],
+        "treatment": [
+          "Intervención temprana no farmacológica y apoyo familiar.",
+          "No usar psicofármacos para los síntomas nucleares del TEA."
+        ],
+        "education": [
+          "Explicar que el tamizaje no es un diagnóstico definitivo y que la evaluación temprana abre oportunidades de apoyo.",
+          "Entregar orientaciones generales de comunicación y juego mientras espera."
+        ],
+        "follow_up": [
+          "Coordinación con evaluación diagnóstica integral, educación y red de apoyo.",
+          "Revisar desarrollo, audición y salud del cuidador."
+        ],
+        "referral": [
+          "Derivación directa a médico para EDI e intervención temprana si el M-CHAT-R/F es de alto riesgo."
+        ]
+      },
+      "teaching_points": [
+        "M-CHAT-R/F 0-2 es bajo, 3-7 intermedio y 8-20 alto riesgo; el alto riesgo no requiere Etapa 2 antes de derivar.",
+        "La pérdida de habilidades es una señal de alerta.",
+        "El manejo del TEA es no farmacológico para el núcleo del trastorno."
+      ]
+    },
+    "variants": [
+      {
+        "id": "veinte_meses",
+        "label": "Lactante de 20 meses sin palabras",
+        "overrides": {
+          "patient": {
+            "name": "Martín Jesús Aravena",
+            "age": 1,
+            "gender": "Masculino",
+            "occupation": "Asiste a sala cuna",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su madre, Paula",
+            "attitude": "Angustiada y comparativa; necesita respuestas claras sin falsas garantías.",
+            "opening": "A Martín no le interesa jugar con otros y casi no me mira. Apenas dice una palabra."
+          },
+          "public": {
+            "context": "Control de 20 meses. La madre refiere ausencia de palabras sueltas, señalamiento limitado y M-CHAT-R/F de alto riesgo. Debe registrar la edad en meses."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "A los 20 meses no dice palabras sueltas, no señala para mostrar y responde al nombre de forma inconsistente.",
+              "associated_symptoms": "Presenta juego repetitivo, alinea autos y se molesta con ruidos; no hay regresión documentada.",
+              "past_history": "Embarazo sin complicaciones; audición neonatal pasó, pero no hay control posterior.",
+              "medications_allergies": "Sin fármacos.",
+              "family_social": "Vive con padres; padre fue 'tardío para hablar'. La familia había decidido esperar.",
+              "function": "Asiste a sala cuna con dificultad para participar; contacto visual limitado.",
+              "red_flags": "Sin pérdida de habilidades; sin convulsiones ni signos neurológicos focales."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Se tranquiliza cuando se le explican los siguientes pasos de forma concreta."
+          }
+        }
+      },
+      {
+        "id": "veinticuatro_meses",
+        "label": "Niño de 24 meses con regresión del lenguaje",
+        "overrides": {
+          "patient": {
+            "name": "Emilia Paz Contreras",
+            "age": 2,
+            "gender": "Femenino",
+            "occupation": "Asiste a jardín infantil",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Su padre, Cristian",
+            "attitude": "Preocupado y metódico; aporta videos y registros si se le pide.",
+            "opening": "Emilia decía algunas palabras y dejó de usarlas. Ya casi no responde cuando la llamamos."
+          },
+          "public": {
+            "context": "Control de 24 meses con pérdida de palabras y escaso contacto social. M-CHAT-R/F de alto riesgo."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "A los 18 meses decía cinco palabras; desde hace tres meses dejó de usarlas y no responde al nombre de forma consistente.",
+              "associated_symptoms": "Evita contacto visual, no imita gestos y presenta conductas repetitivas con juguetes.",
+              "past_history": "Desarrollo motor normal; no convulsiones. Tamizaje auditivo neonatal normal.",
+              "medications_allergies": "Sin fármacos.",
+              "family_social": "Vive con padres y hermano mayor; ambos trabajan. Jardín reporta aislamiento.",
+              "function": "Se frustra en cambios de rutina; no hay conductas de riesgo.",
+              "red_flags": "Regresión del lenguaje es una bandera roja; requiere evaluación prioritaria."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Agradece que se registre la regresión y que no se le diga que solo es una etapa."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_deterioro_cognitivo",
+    "title": "Pérdida de memoria y sobrecarga del cuidador",
+    "topic": "Salud mental",
+    "subtopic": "Sospecha de trastorno neurocognitivo mayor en APS",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "demencia",
+      "GES 85",
+      "Zarit",
+      "cuidador"
+    ],
+    "setting": "Control de salud o consulta de morbilidad en CESFAM",
+    "summary": "Persona mayor con quejas de memoria que afectan su funcionalidad. Se debe confirmar deterioro, descartar causas reversibles, evaluar al cuidador y evitar fármacos contraindicados.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.1 Trastorno neurocognitivo mayor GES 85; sección 5.1 MMSE/Pfeffer/Zarit; sección 6.1 y advertencias"
+      },
+      {
+        "title": "Autoevaluación clínica de Salud Mental en APS",
+        "file": "Control 2/Salud Mental/output_estudio/Autoevaluacion_Salud_Mental_APS.md",
+        "locator": "Caso 4 y pauta de respuestas"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La persona mayor y su cuidador principal",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice memoria, funcionalidad, cambios de conducta y evolución temporal.",
+        "Aplique o interprete MMSE/Pfeffer y evalúe causas reversibles.",
+        "Evalúe sobrecarga del cuidador y seguridad en el hogar.",
+        "Diferencie demencia, delirium y pseudodemencia depresiva."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Quejas de memoria progresivas con interferencia en dinero, medicamentos o actividades cotidianas.",
+        "associated_symptoms": "Puede haber cambios de conducta, desorientación, alteraciones del sueño o síntomas neuropsiquiátricos.",
+        "past_history": "Revisar factores vasculares, traumatismos, fármacos, alcohol y antecedentes familiares.",
+        "medications_allergies": "Registrar medicamentos y riesgo anticolinérgico.",
+        "family_social": "El cuidador aporta información; evaluar red y sobrecarga.",
+        "function": "Determinar grado de dependencia, riesgo de deambulación, caídas y manejo de fármacos.",
+        "red_flags": "Buscar delirium, focalidad, progresión rápida y causas reversibles."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Examen general y neurológico",
+          "findings": "Sin focalidad aguda; marcha y sensibilidad según variante, sin signos meníngeos."
+        },
+        {
+          "maneuver": "Evaluación cognitiva",
+          "findings": "MMSE modificado 18/30 y Pfeffer 9/30; orientación y memoria alteradas."
+        },
+        {
+          "maneuver": "Evaluación del cuidador",
+          "findings": "Zarit de 22 ítems 60/88; sobrecarga intensa y necesidad de apoyo."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. El cuidador está agotado y puede responder por la persona mayor; se debe equilibrar la entrevista para no invisibilizar al paciente.",
+      "patient_knowledge": "La persona mayor minimiza los olvidos; el cuidador teme que la hospitalicen o que la dejen sola."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de trastorno neurocognitivo mayor con repercusión funcional y sobrecarga intensa del cuidador; deben descartarse causas reversibles y delirium.",
+      "differentials": [
+        "Delirium",
+        "Pseudodemencia depresiva",
+        "Deterioro cognitivo vascular",
+        "Causas reversibles (TSH, B12, fármacos, infección)"
+      ],
+      "checklist": [
+        {
+          "id": "funcionalidad",
+          "domain": "Anamnesis",
+          "item": "Explora memoria, dinero, medicamentos, AVD, manejo del hogar y cambios respecto al basal.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "cuidador_zarit",
+          "domain": "Anamnesis",
+          "item": "Evalúa al cuidador principal y aplica o interpreta Zarit, reconociendo sobrecarga intensa.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "delirium",
+          "domain": "Seguridad",
+          "item": "Descarta delirium por inicio agudo, fluctuación, inatención o causa orgánica.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "cognitivo",
+          "domain": "Diagnóstico",
+          "item": "Aplica o interpreta MMSE modificado y Pfeffer, integrando escolaridad y funcionalidad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "causas_reversibles",
+          "domain": "Diagnóstico",
+          "item": "Solicita estudio dirigido: hemograma, TSH, B12, electrolitos, función renal/hepática y otros según clínica.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "diagnostico_sindromico",
+          "domain": "Diagnóstico",
+          "item": "Formula sospecha de TNCM y distingue de depresión, delirium y deterioro vascular.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "no_risperidona",
+          "domain": "Seguridad",
+          "item": "Evita risperidona en demencia vascular/mixta y no inicia anticolinesterásicos de forma indiscriminada en APS.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "mnfe",
+          "domain": "Manejo",
+          "item": "Prioriza manejo no farmacológico de síntomas conductuales y seguridad domiciliaria.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "derivacion",
+          "domain": "Seguimiento",
+          "item": "Organiza confirmación GES, apoyo al cuidador y criterios de derivación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Entrevista a paciente y cuidador con respeto, sin infantilizar ni culpabilizar.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de demencia: documentar deterioro funcional y cognitivo, descartar delirium y causas reversibles, implementar manejo no farmacológico y apoyar al cuidador.",
+        "studies": [
+          "Hemograma, TSH, B12, electrolitos, función renal/hepática y otros dirigidos.",
+          "Neuroimagen solo según criterios clínicos, no de rutina indiscriminada."
+        ],
+        "treatment": [
+          "Manejo no farmacológico de síntomas conductuales, rutinas y seguridad domiciliaria.",
+          "Evitar risperidona en demencia vascular/mixta; no iniciar anticolinesterásicos sin evaluación y seguimiento adecuados."
+        ],
+        "education": [
+          "Explicar al cuidador que el cambio de conducta puede comunicar dolor, infección o sobreestimulación.",
+          "Organizar apoyos, evitar dejar sola a la persona en situaciones de riesgo y planificar urgencias."
+        ],
+        "follow_up": [
+          "Confirmación GES 85, controles y reevaluación de sobrecarga del cuidador.",
+          "Coordinar apoyo psicosocial y revisar seguridad y fármacos."
+        ],
+        "referral": [
+          "Derivar a especialidad si inicio <60 años, progresión rápida, focalidad, duda diagnóstica, síntomas graves o sobrecarga intensa."
+        ]
+      },
+      "teaching_points": [
+        "MMSE ≤21 y Pfeffer ≥6 configuran sospecha fundada según las OOTT GES 85.",
+        "Zarit ≥56 en la versión de 22 ítems indica sobrecarga intensa.",
+        "Risperidona está prohibida en demencia vascular o mixta."
+      ]
+    },
+    "variants": [
+      {
+        "id": "deterioro_vascular",
+        "label": "Deterioro con antecedente vascular",
+        "overrides": {
+          "patient": {
+            "name": "Arturo Segundo Medina",
+            "age": 74,
+            "gender": "Masculino",
+            "occupation": "Jubilado, ex operario",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "Arturo y su hija Marcela",
+            "attitude": "Arturo minimiza los olvidos; Marcela está agotada y teme dejarlo solo.",
+            "opening": "Mi hija dice que olvido las cosas. Yo a veces me confundo con las cuentas, pero estoy bien."
+          },
+          "public": {
+            "context": "Quejas de memoria progresivas con hipertensión e infarto lacunar. MMSE 18 y Pfeffer 9; la hija tiene Zarit 60."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos años de olvidos de dinero y medicamentos, desorientación ocasional y agitación nocturna.",
+              "associated_symptoms": "Ha dejado de pagar cuentas y repite preguntas; no hay fiebre ni focalidad nueva.",
+              "past_history": "Hipertensión e infarto cerebral lacunar previo; sin delirium conocido.",
+              "medications_allergies": "Enalapril y aspirina; no usa benzodiacepinas.",
+              "family_social": "Vive con hija cuidadora; ella redujo trabajo. Sin red nocturna suficiente.",
+              "function": "Requiere supervisión para medicamentos y dinero; deambula solo dentro de casa.",
+              "red_flags": "Sin inicio agudo ni fluctuación actual; se debe vigilar delirium e infección."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Responde con orgullo y minimiza; la hija aporta detalles si se le permite sin hablar por él."
+          }
+        }
+      },
+      {
+        "id": "demencia_con_agitacion",
+        "label": "Deterioro con agitación nocturna",
+        "overrides": {
+          "patient": {
+            "name": "Teresa de Jesús Lagos",
+            "age": 79,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa jubilada",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Teresa y su nuera Rosa",
+            "attitude": "Teresa está desconfiada; Rosa está sobrepasada y llora al hablar de la carga.",
+            "opening": "Anoche no quería dormir porque decía que habían entrado personas. Mi nuera ya no sabe qué hacer."
+          },
+          "public": {
+            "context": "Deterioro de dos años con agitación nocturna y sobrecarga del cuidador. MMSE 16 y Pfeffer 10; Zarit 68."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Dos años de pérdida de memoria, desorientación y agitación nocturna; hoy está más confundida que de costumbre.",
+              "associated_symptoms": "Duerme poco, se levanta de noche y ha tenido caídas sin lesión grave.",
+              "past_history": "Hipertensión y artrosis; no demencia diagnosticada.",
+              "medications_allergies": "Losartán, paracetamol; un vecino le dio clonazepam en una ocasión.",
+              "family_social": "Vive con hijo y nuera; la nuera es cuidadora principal y dejó su trabajo.",
+              "function": "Requiere ayuda para vestirse y bañarse; riesgo de caída y de salir sola.",
+              "red_flags": "Evaluar delirium por infección, dolor o fármacos; la agitación nocturna no es criterio de risperidona automática."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Se muestra desconfiada si se habla de ella en tercera persona; la nuera necesita contención y explicaciones simples."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sm_consumo_alcohol_riesgo",
+    "title": "Consumo de alcohol que preocupa al paciente o su familia",
+    "topic": "Salud mental",
+    "subtopic": "Consumo de riesgo de alcohol e intervención breve en APS",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "alcohol",
+      "AUDIT",
+      "intervención breve",
+      "APS"
+    ],
+    "setting": "Control de salud o consulta de morbilidad en CESFAM",
+    "summary": "Adulto con consumo de alcohol por sobre el riesgo bajo. La entrevista debe cuantificar el patrón, evaluar consecuencias y realizar una intervención breve sin estigmatizar.",
+    "sources": [
+      {
+        "title": "Salud Mental en APS: enfoque integral y red asistencial",
+        "file": "Control 2/Salud Mental/output_estudio/Resumen_Salud_Mental_APS.md",
+        "locator": "Sección 4.2 y sección 5.1 AUDIT; sección 6.4 PCI y abordaje motivacional; sección 4.3 riesgo suicida"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia persona",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Cuantifique frecuencia, cantidad, patrón de consumo y consecuencias.",
+        "Aplique o interprete AUDIT y evalúe comorbilidad médica y psiquiátrica.",
+        "Explore ambivalencia, motivación y redes de apoyo.",
+        "Acuerde intervención breve, metas y seguimiento en APS."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Consumo de alcohol recurrente con patrón de riesgo, sin dependencia grave evidente en la variante.",
+        "associated_symptoms": "Puede haber accidentes, conflictos, síntomas depresivos o ansiosos y alteraciones del sueño.",
+        "past_history": "Descartar epilepsia, hepatopatía, pancreatitis, embarazo y riesgo suicida.",
+        "medications_allergies": "Revisar interacciones con psicofármacos y otros tóxicos.",
+        "family_social": "Evaluar contexto laboral, familiar, conducción y violencia.",
+        "function": "Determinar repercusión funcional, laboral, familiar y legal.",
+        "red_flags": "Buscar signos de abstinencia, intoxicación, ideación suicida y consumo de otras sustancias."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Signos vitales y examen general",
+          "findings": "Estables; sin signos de abstinencia grave ni intoxicación aguda."
+        },
+        {
+          "maneuver": "Examen dirigido",
+          "findings": "Buscar estigmas hepáticos, temblor, neuropatía y otras complicaciones según la variante."
+        }
+      ],
+      "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Puede sentirse juzgado y minimizar el consumo. Responde mejor con preguntas abiertas y sin sermones.",
+      "patient_knowledge": "No considera que su consumo sea un problema, aunque reconoce algún efecto negativo. Teme que le prohíban beber por completo."
+    },
+    "expected": {
+      "diagnosis": "Consumo de alcohol de riesgo, sin criterios de dependencia grave en esta evaluación; requiere intervención breve, evaluación de comorbilidad y seguimiento.",
+      "differentials": [
+        "Consumo de riesgo",
+        "Trastorno por consumo de alcohol",
+        "Consumo secundario a ansiedad o depresión",
+        "Otras sustancias o causa orgánica"
+      ],
+      "checklist": [
+        {
+          "id": "cuantifica",
+          "domain": "Anamnesis",
+          "item": "Cuantifica frecuencia, cantidad, tipo de bebida, patrón y consumo en atracones.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "consecuencias",
+          "domain": "Anamnesis",
+          "item": "Explora consecuencias laborales, familiares, legales, accidentes y salud.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "audit",
+          "domain": "Diagnóstico",
+          "item": "Aplica o interpreta AUDIT-10 y ubica el puntaje en la categoría correcta.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comorbilidad",
+          "domain": "Diagnóstico",
+          "item": "Evalúa depresión, ansiedad, sueño, riesgo suicida, embarazo y complicaciones médicas.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "otras_sustancias",
+          "domain": "Anamnesis",
+          "item": "Pregunta por tabaco, medicamentos, drogas y consumo conjuntos.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "intervencion_breve",
+          "domain": "Manejo",
+          "item": "Realiza intervención breve motivacional, con retroalimentación y metas negociadas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "seguridad",
+          "domain": "Seguridad",
+          "item": "No indica abstinencia brusca en dependencia grave ni ignora riesgo de abstinencia o suicidio.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "red_derivacion",
+          "domain": "Seguimiento",
+          "item": "Define seguimiento en APS y criterios de derivación a COSAM/programa especializado.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "comunicacion",
+          "domain": "Comunicación",
+          "item": "Evita estigma y culpa; valida ambivalencia y verifica comprensión.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Consumo de riesgo: cuantificar con AUDIT, evaluar comorbilidad y seguridad, realizar intervención breve y acordar seguimiento; no estigmatizar.",
+        "studies": [
+          "AUDIT-10.",
+          "Hemograma, perfil hepático y otros dirigidos si hay repercusión clínica; ITS/embarazo según contexto."
+        ],
+        "treatment": [
+          "Intervención breve y entrevista motivacional con meta negociada.",
+          "Abordar ansiedad, depresión o sueño sin usar benzodiacepinas de forma crónica."
+        ],
+        "education": [
+          "Explicar el riesgo en función del patrón concreto, sin exagerar ni minimizar.",
+          "Identificar situaciones de alto riesgo y alternativas de autocuidado."
+        ],
+        "follow_up": [
+          "Control en APS para revisar consumo, consecuencias y metas.",
+          "Coordinación con familia/red si hay autorización."
+        ],
+        "referral": [
+          "Derivar a COSAM o programa especializado si hay dependencia, fracaso de intervención breve, comorbilidad grave o riesgo."
+        ]
+      },
+      "teaching_points": [
+        "AUDIT 8-15 corresponde a consumo de riesgo e intervención breve; ≥16 sugiere probable dependencia y requiere referencia.",
+        "Preguntar por consumo no es juzgar; la entrevista motivacional reduce resistencia.",
+        "En dependencia grave no suspender alcohol de forma brusca sin evaluación del riesgo de abstinencia."
+      ]
+    },
+    "variants": [
+      {
+        "id": "trabajador_cerveza",
+        "label": "Trabajador con consumo diario",
+        "overrides": {
+          "patient": {
+            "name": "Cristóbal Andrés Navarro",
+            "age": 42,
+            "gender": "Masculino",
+            "occupation": "Conductor de reparto",
+            "voice": "es-CL-LorenzoNeural",
+            "interviewee": "El propio Cristóbal",
+            "attitude": "Defensivo al inicio; reconoce accidentes y cansancio, pero pide que no le quiten 'lo único que tiene'.",
+            "opening": "Solo tomo un par de cervezas para relajarme. Mi señora dice que es mucho, pero yo trabajo igual."
+          },
+          "public": {
+            "context": "Consulta por presión familiar. Consumo diario y atracones de fin de semana; AUDIT 12, sin signos de dependencia grave."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Consumo de cuatro a seis cervezas casi todos los días y atracones el fin de semana desde hace dos años.",
+              "associated_symptoms": "Ha tenido un accidente de tránsito menor y discusiones familiares; niega convulsiones o abstinencia.",
+              "past_history": "Sin enfermedad hepática conocida; no toma psicofármacos.",
+              "medications_allergies": "Ninguno; usa alcohol para dormir.",
+              "family_social": "Vive con pareja e hijos; trabajo estable. Conducción después de beber en ocasiones.",
+              "function": "Rendimiento laboral aún conservado; conflicto de pareja y riesgo de accidente.",
+              "red_flags": "Niega ideación suicida, abstinencia grave o consumo de otras drogas."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Se cierra si se le llama alcohólico; responde a metas pequeñas y concretas."
+          }
+        }
+      },
+      {
+        "id": "mujer_ansiedad",
+        "label": "Consumo para manejar ansiedad",
+        "overrides": {
+          "patient": {
+            "name": "Paula Andrea Fuentes",
+            "age": 35,
+            "gender": "Femenino",
+            "occupation": "Secretaria administrativa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia Paula",
+            "attitude": "Colaboradora pero avergonzada; reconoce que el vino le ayuda a dormir y teme ser vista como mala madre.",
+            "opening": "Tomo vino casi todas las noches para poder dormir. Mi madre dice que estoy tomando demasiado."
+          },
+          "public": {
+            "context": "Dos años de consumo nocturno creciente y ansiedad. AUDIT 9, sin criterios de dependencia grave."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Consumo de tres a cinco copas de vino cinco noches por semana, con aumento progresivo.",
+              "associated_symptoms": "Insomnio y ansiedad; niega convulsiones, temblor o necesidad de beber al despertar.",
+              "past_history": "Sin hepatopatía conocida; anemia leve previa.",
+              "medications_allergies": "Sertralina 50 mg y anticonceptivos; no otros fármacos.",
+              "family_social": "Vive con pareja e hija; turnos laborales y sobrecarga de cuidados.",
+              "function": "Mantiene trabajo y cuidado de su hija; cansancio y conflictos familiares.",
+              "red_flags": "Niega ideación suicida y consumo de otras sustancias; evaluar violencia doméstica y red de apoyo."
+            },
+            "communication": "Colabora con la entrevista, pero entrega la información por partes. Responde literalmente lo preguntado y no menciona el diagnóstico. Agradece que no se le juzgue; puede reconocer el consumo si se vincula con su ansiedad."
+          }
+        }
+      }
+    ]
+  }
+]

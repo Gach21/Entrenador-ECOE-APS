@@ -1,0 +1,970 @@
+[
+  {
+    "id": "emb_control_prenatal_inicial",
+    "title": "Primer control prenatal y evaluación integral de riesgo",
+    "topic": "Embarazo",
+    "subtopic": "Control prenatal inicial, prevención y signos de alarma",
+    "difficulty": "Básico",
+    "duration_minutes": 12,
+    "tags": [
+      "control prenatal",
+      "embarazo",
+      "matrona",
+      "prevención"
+    ],
+    "setting": "Control prenatal con matrona/médico en CESFAM",
+    "summary": "Embarazada en primer control. Requiere datar gestación, revisar riesgo obstétrico y psicosocial, coordinar exámenes del programa y entregar educación y alarmas.",
+    "sources": [
+      {
+        "title": "Guía Clínica Perinatal, Ministerio de Salud de Chile, 2015",
+        "file": "entrenador_ecoe/data/references/GUIA-PERINATAL_2015.10.08_web.pdf-R.pdf",
+        "locator": "Atención prenatal, evaluación de riesgo y capítulos específicos de cada condición"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia paciente, garantizando un espacio privado para preguntas sensibles",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Confirme edad gestacional e historia obstétrica.",
+        "Evalúe riesgo médico, nutricional, psicosocial y violencia.",
+        "Coordine exámenes, suplementos y controles según programa.",
+        "Entregue educación y signos de alarma con verificación."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Embarazo confirmado o probable en primer control prenatal, con fecha de última menstruación y edad gestacional a verificar.",
+        "associated_symptoms": "Náuseas, fatiga, cambios mamarios y preocupaciones; puede haber dolor o sangrado que cambia la prioridad.",
+        "past_history": "Embarazos, partos, abortos, cesáreas, enfermedades crónicas, cirugías y antecedentes familiares.",
+        "medications_allergies": "Ácido fólico, vitaminas, medicamentos, hierbas y automedicación; conciliar seguridad en embarazo.",
+        "family_social": "Apoyo, vivienda, alimentación, tabaco/alcohol/drogas, salud mental y violencia en espacio privado.",
+        "function": "Impacto en trabajo, sueño, alimentación y aceptación del embarazo; plan de controles y red.",
+        "red_flags": "Dolor intenso, sangrado, síncope, fiebre, dificultad respiratoria, cefalea con hipertensión o ideas suicidas requieren otra prioridad."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Signos vitales y antropometría",
+          "findings": "PA, pulso, peso y talla según variante; sin signos de shock o emergencia."
+        },
+        {
+          "maneuver": "Examen obstétrico y general",
+          "findings": "Evaluación según edad gestacional y recursos, altura uterina si corresponde, sin dolor peritoneal."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Puede estar contenta, ambivalente o asustada; escuchar sin asumir deseo ni juzgar decisiones.",
+      "patient_knowledge": "Cree que los síntomas leves siempre son peligrosos o que los suplementos naturales son automáticamente seguros."
+    },
+    "expected": {
+      "diagnosis": "Embarazo en control prenatal inicial, con evaluación de riesgo individual y coordinación de prestaciones del programa.",
+      "differentials": [
+        "Embarazo de bajo riesgo",
+        "Embarazo con factores de riesgo",
+        "Embarazo ectópico si dolor/sangrado",
+        "Trastorno médico o de salud mental asociado"
+      ],
+      "checklist": [
+        {
+          "id": "datacion",
+          "domain": "Anamnesis",
+          "item": "Precisa FUM, ciclos, ecografía y edad gestacional probable.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "obstetricos",
+          "domain": "Anamnesis",
+          "item": "Revisa gestas, partos, abortos y complicaciones previas.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "alarma",
+          "domain": "Seguridad",
+          "item": "Descarta dolor intenso, sangrado, síncope, fiebre y riesgo suicida.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "medico",
+          "domain": "Anamnesis",
+          "item": "Concilia enfermedades, fármacos, suplementos y consumo de sustancias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Mide PA, peso, talla y evalúa signos clínicos/obstétricos según edad.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "programa",
+          "domain": "Manejo",
+          "item": "Coordina exámenes, suplementos y evaluación de profilaxis con AAS según riesgo y protocolo.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "psicosocial",
+          "domain": "Comunicación",
+          "item": "Explora salud mental, apoyo y violencia en privado.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "seguimiento",
+          "domain": "Seguimiento",
+          "item": "Registra riesgo, coordina control de alto riesgo cuando corresponda y entrega alarmas.",
+          "points": 2,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Control prenatal integral: datar, estratificar riesgo, coordinar prestaciones y educar con seguimiento en la red.",
+        "studies": [
+          "Exámenes y ecografías según programa y edad gestacional; ampliar solo por antecedentes o hallazgos."
+        ],
+        "treatment": [
+          "Ácido fólico y suplementación según norma y evaluación individual.",
+          "Evaluar profilaxis con AAS ante factores de riesgo como preeclampsia previa, según protocolo y edad gestacional, sin iniciarla automáticamente.",
+          "Continuar, ajustar o suspender fármacos únicamente con evaluación de seguridad en embarazo."
+        ],
+        "education": [
+          "Alimentación, actividad, evitar alcohol/tabaco/drogas y revisar signos de alarma."
+        ],
+        "follow_up": [
+          "Registrar nivel de riesgo y coordinar control prenatal de alto riesgo cuando corresponda, con continuidad matrona/médico."
+        ],
+        "referral": [
+          "Urgencia por dolor/sangrado intenso o inestabilidad; especialidad por alto riesgo obstétrico, médico o psiquiátrico."
+        ]
+      },
+      "teaching_points": [
+        "El primer control ordena riesgo y prestaciones, no solo solicita exámenes.",
+        "Las preguntas sobre violencia y salud mental requieren privacidad y una vía de apoyo."
+      ]
+    },
+    "variants": [
+      {
+        "id": "primigesta",
+        "label": "Primigesta en control de 8 semanas",
+        "overrides": {
+          "patient": {
+            "name": "Daniela Paz Herrera",
+            "age": 27,
+            "gender": "Femenino",
+            "occupation": "Diseñadora freelance",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Contenta pero ansiosa por náuseas y por los exámenes.",
+            "opening": "El test salió positivo y creo que tengo ocho semanas. Vengo a mi primer control y no sé qué me toca."
+          },
+          "public": {
+            "context": "Primigesta de 8 semanas por FUM, estable, sin sangrado ni dolor intenso. Requiere evaluación inicial integral."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "Embarazo deseado, FUM hace ocho semanas, test positivo y sin ecografía aún.",
+              "associated_symptoms": "Náuseas matinales y fatiga, sin vómitos persistentes ni sangrado.",
+              "past_history": "Primigesta, sin enfermedades ni cirugías; madre con HTA.",
+              "medications_allergies": "Ácido fólico iniciado hace una semana, paracetamol ocasional; no hierbas.",
+              "family_social": "Pareja presente y apoyo adecuado, no tabaco/alcohol desde test; sin violencia referida.",
+              "function": "Trabajo y alimentación conservados, ansiedad por incertidumbre.",
+              "red_flags": "Niega dolor intenso, síncope, fiebre, sangrado o ideación suicida."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta plan escrito y prioriza resolver dudas sobre alimentación.",
+            "patient_knowledge": "Cree que debe comer por dos y evitar todo ejercicio.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 108/68, FC 82/min, peso y talla registrados, hidratada."
+              },
+              {
+                "maneuver": "Abdomen y examen dirigido",
+                "findings": "Abdomen blando sin dolor, sin signos de emergencia obstétrica."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "riesgo_previo",
+        "label": "Control inicial con preeclampsia previa",
+        "overrides": {
+          "patient": {
+            "name": "Carolina Isabel Fuentes",
+            "age": 35,
+            "gender": "Femenino",
+            "occupation": "Enfermera",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Teme repetir la preeclampsia y pide controles frecuentes.",
+            "opening": "Tengo diez semanas. En mi embarazo anterior tuve preeclampsia y parto prematuro, así que estoy preocupada."
+          },
+          "public": {
+            "context": "Tercera gesta con antecedente de preeclampsia y parto prematuro, actualmente 10 semanas, PA normal y sin alarmas."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "G3P2, embarazo actual de diez semanas por FUM, deseado y sin sangrado.",
+              "associated_symptoms": "Náuseas leves y preocupación por antecedente, sin cefalea ni edema.",
+              "past_history": "Preeclampsia y parto a las 35 semanas en embarazo previo; HTA no persistente.",
+              "medications_allergies": "Ácido fólico y hierbas ocasionales para dormir; no antihipertensivos actuales.",
+              "family_social": "Pareja colabora, turnos hospitalarios, sin consumo de sustancias ni violencia.",
+              "function": "Función conservada, ansiedad y controles irregulares por turnos.",
+              "red_flags": "Sin dolor, sangrado, alteración visual, cefalea intensa o riesgo suicida."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Valora plan coordinado y explicación de qué cambia por su antecedente.",
+            "patient_knowledge": "Cree que repetir preeclampsia es inevitable y que las hierbas no interactúan.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "PA 116/74 en dos mediciones, FC 80/min, sin edema."
+              },
+              {
+                "maneuver": "Abdomen y general",
+                "findings": "Sin dolor ni signos sistémicos; registro de alto riesgo por antecedente."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "emb_preeclampsia_signos_alarma",
+    "title": "Hipertensión y síntomas neurológicos en embarazo avanzado",
+    "topic": "Embarazo",
+    "subtopic": "Sospecha de preeclampsia con criterios de derivación inmediata",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "preeclampsia",
+      "embarazo",
+      "hipertensión",
+      "urgencia obstétrica"
+    ],
+    "setting": "Evaluación urgente en CESFAM con coordinación a maternidad",
+    "summary": "Embarazada de más de 20 semanas con PA elevada y cefalea u otros síntomas. Se debe estabilizar y derivar inmediatamente sin retrasar por exámenes o control ambulatorio.",
+    "sources": [
+      {
+        "title": "Guía Clínica Perinatal, Ministerio de Salud de Chile, 2015",
+        "file": "entrenador_ecoe/data/references/GUIA-PERINATAL_2015.10.08_web.pdf-R.pdf",
+        "locator": "Atención prenatal, evaluación de riesgo y capítulos específicos de cada condición"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia paciente o su acompañante, sin demorar la derivación",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Evalúe PA, conciencia y signos de gravedad materna/fetal.",
+        "Pregunte por cefalea, visión, dolor epigástrico, movimientos y sangrado.",
+        "Active evaluación obstétrica inmediata y traslado seguro.",
+        "No retrase por laboratorio ni indique manejo domiciliario."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Embarazo de segunda mitad con cifras hipertensivas y síntomas sugerentes de preeclampsia o complicación hipertensiva.",
+        "associated_symptoms": "Cefalea persistente, fotopsia, escotomas, dolor epigástrico, náuseas, edema súbito, disnea o disminución fetal.",
+        "past_history": "Edad gestacional, controles, PA previa, preeclampsia previa, HTA crónica, gestación múltiple y enfermedad renal.",
+        "medications_allergies": "Antihipertensivos, AAS y suplementos; no administrar fármacos nuevos sin protocolo ni repetir dosis por cuenta propia.",
+        "family_social": "Acompañante y traslado disponible; mantener comunicación breve y evitar que conduzca.",
+        "function": "Deterioro potencialmente rápido del binomio; registrar hora de inicio y últimas percepciones fetales.",
+        "red_flags": "Convulsión, PA severa, déficit, dolor torácico/disnea, sangrado o disminución fetal exigen respuesta inmediata."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "ABC y PA",
+          "findings": "Evaluar conciencia, respiración, perfusión y PA seriada sin retrasar derivación; saturación según variante."
+        },
+        {
+          "maneuver": "Neurológico y obstétrico",
+          "findings": "Buscar hiperreflexia, déficit, dolor epigástrico y signos de emergencia; evaluación fetal según recursos sin demorar."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar con claridad que necesita evaluación hospitalaria inmediata, sin tranquilizar falsamente.",
+      "patient_knowledge": "Cree que dolor de cabeza es solo migraña y que reposo en casa basta para bajar la presión."
+    },
+    "expected": {
+      "diagnosis": "Sospecha de preeclampsia con signos de gravedad en embarazo avanzado: derivación obstétrica inmediata.",
+      "differentials": [
+        "Preeclampsia con características de gravedad",
+        "HTA crónica descompensada",
+        "Eclampsia",
+        "Causa neurológica no obstétrica"
+      ],
+      "checklist": [
+        {
+          "id": "abc",
+          "domain": "Seguridad",
+          "item": "Evalúa conciencia, respiración, perfusión y estabilidad inicial.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "pa",
+          "domain": "Examen físico",
+          "item": "Mide PA correctamente y reconoce cifras severas sin demorar derivación.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gravedad",
+          "domain": "Anamnesis",
+          "item": "Busca cefalea, visión, epigastralgia, disnea, convulsión y déficit.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "fetal",
+          "domain": "Anamnesis",
+          "item": "Pregunta por movimientos fetales, sangrado, contracciones y salida de líquido.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "antecedentes",
+          "domain": "Anamnesis",
+          "item": "Registra edad gestacional, HTA previa y fármacos relevantes.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "deriva",
+          "domain": "Manejo",
+          "item": "Coordina evaluación obstétrica inmediata y traslado acompañado.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "no_espera",
+          "domain": "Manejo",
+          "item": "No demora por exámenes ni indica reposo domiciliario.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "registro",
+          "domain": "Seguimiento",
+          "item": "Comunica hora, hallazgos, PA e intervenciones al centro receptor.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Sospecha de preeclampsia con alarma: estabilización inicial y derivación inmediata a maternidad/urgencia.",
+        "studies": [
+          "No retrasar por laboratorio, proteinuria o ecografía en CESFAM; el estudio se completa en el centro receptor."
+        ],
+        "treatment": [
+          "Monitorizar y coordinar traslado; tratamiento antihipertensivo o sulfato de magnesio según protocolo y nivel de atención."
+        ],
+        "education": [
+          "Explicar signos de gravedad y por qué no es seguro permanecer en casa."
+        ],
+        "follow_up": [
+          "Continuidad hospitalaria; posterior control prenatal de alto riesgo y educación tras estabilización."
+        ],
+        "referral": [
+          "Derivación inmediata por cifras severas, síntomas neurológicos/visuales, epigastralgia, compromiso respiratorio o fetal."
+        ]
+      },
+      "teaching_points": [
+        "La ausencia de proteinuria disponible no debe retrasar la derivación por sospecha grave.",
+        "La prioridad es seguridad materna y fetal, no normalizar la PA en el CESFAM."
+      ]
+    },
+    "variants": [
+      {
+        "id": "cefalea_32_semanas",
+        "label": "Cefalea y PA severa a las 32 semanas",
+        "overrides": {
+          "patient": {
+            "name": "María José Cárcamo",
+            "age": 31,
+            "gender": "Femenino",
+            "occupation": "Profesora",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente, acompañada por su pareja",
+            "attitude": "Con dolor y miedo, pregunta si puede irse a descansar.",
+            "opening": "Tengo 32 semanas, una cefalea que no se me quita y la presión salió 168/110. Veo algunas luces."
+          },
+          "public": {
+            "context": "Embarazo de 32 semanas con PA 168/110, cefalea persistente y fotopsia. Derivación inmediata por sospecha de preeclampsia grave."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "32 semanas, cefalea desde ayer persistente y luces visuales desde hace dos horas.",
+              "associated_symptoms": "Náuseas y fotopsia, sin convulsión ni sangrado; movimientos fetales presentes.",
+              "past_history": "Primigesta, controles al día, sin HTA previa ni enfermedad renal.",
+              "medications_allergies": "Ácido fólico y paracetamol hace seis horas sin mejoría; no antihipertensivo.",
+              "family_social": "Pareja presente y vehículo disponible, pero no debe conducir la paciente.",
+              "function": "Dolor limita actividades, movimientos fetales referidos como habituales.",
+              "red_flags": "PA severa y síntomas neurológicos: traslado inmediato sin esperar exámenes."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar traslado a maternidad y entregar información concisa a la pareja.",
+            "patient_knowledge": "Cree que con paracetamol y reposo se resolverá la cefalea.",
+            "physical_exam": [
+              {
+                "maneuver": "ABC y PA",
+                "findings": "Vigil, FR 18/min, SatO2 99%, PA 166/108 y 164/110."
+              },
+              {
+                "maneuver": "Neurológico y obstétrico",
+                "findings": "Sin déficit ni convulsión, hiperreflexia a evaluar; dolor epigástrico ausente."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "epigastralgia_36_semanas",
+        "label": "Dolor epigástrico e hipertensión a las 36 semanas",
+        "overrides": {
+          "patient": {
+            "name": "Alejandra Rosa Pino",
+            "age": 38,
+            "gender": "Femenino",
+            "occupation": "Comerciante",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su hermana, porque la paciente está muy dolorida",
+            "attitude": "Paciente pálida y dolorida; hermana muy angustiada.",
+            "opening": "Mi hermana tiene 36 semanas y desde esta mañana le duele la boca del estómago. La presión está muy alta."
+          },
+          "public": {
+            "context": "36 semanas con PA 172/112, epigastralgia y vómito. Sospecha de preeclampsia grave con derivación urgente."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "36 semanas, epigastralgia intensa desde la mañana y un vómito, PA elevada en CESFAM.",
+              "associated_symptoms": "Cefalea y mareo, sin sangrado; refiere menos movimientos fetales hoy.",
+              "past_history": "Preeclampsia en embarazo previo, controles irregulares este embarazo.",
+              "medications_allergies": "Antihipertensivo no especificado y dosis de paracetamol; no nuevas dosis en consulta.",
+              "family_social": "Hermana acompaña y coordina traslado; vive lejos de maternidad.",
+              "function": "Dolor impide actividad, disminución fetal referida requiere evaluación inmediata.",
+              "red_flags": "Epigastralgia, PA severa y posible compromiso fetal: no demorar por historia completa."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Priorizar traslado y comunicar riesgo sin generar demoras por trámites.",
+            "patient_knowledge": "La hermana cree que es acidez normal del embarazo.",
+            "physical_exam": [
+              {
+                "maneuver": "ABC y PA",
+                "findings": "Vigil, pálida, FR 20/min, SatO2 98%, PA 172/112."
+              },
+              {
+                "maneuver": "Neurológico y abdomen",
+                "findings": "Dolor a palpación epigástrica, sin déficit; hiperreflexia según evaluación."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "emb_infeccion_urinaria",
+    "title": "Síntomas urinarios durante el embarazo",
+    "topic": "Embarazo",
+    "subtopic": "Infección urinaria, urocultivo y diferencial de pielonefritis",
+    "difficulty": "Intermedio",
+    "duration_minutes": 10,
+    "tags": [
+      "infección urinaria",
+      "embarazo",
+      "urocultivo",
+      "pielonefritis"
+    ],
+    "setting": "Consulta prenatal y de morbilidad en CESFAM",
+    "summary": "Embarazada con disuria, frecuencia o dolor lumbar. Requiere evaluar gravedad, obtener estudio apropiado y tratar según guía, diferenciando cistitis de pielonefritis.",
+    "sources": [
+      {
+        "title": "Guía Clínica Perinatal, Ministerio de Salud de Chile, 2015",
+        "file": "entrenador_ecoe/data/references/GUIA-PERINATAL_2015.10.08_web.pdf-R.pdf",
+        "locator": "Atención prenatal, evaluación de riesgo y capítulos específicos de cada condición"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia paciente",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Caracterice síntomas urinarios, fiebre y dolor lumbar.",
+        "Evalúe estado general, hidratación y signos obstétricos.",
+        "Solicite urocultivo/estudio según guía sin demorar cuadros graves.",
+        "Indique tratamiento seguro y control de respuesta."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Disuria, polaquiuria, urgencia, dolor suprapúbico o cambio de orina durante el embarazo, con o sin síntomas sistémicos.",
+        "associated_symptoms": "Fiebre, escalofríos, náuseas/vómitos, dolor lumbar y contracciones diferencian compromiso alto.",
+        "past_history": "Edad gestacional, ITU previas, bacteriuria, enfermedad renal, alergias y antibióticos recientes.",
+        "medications_allergies": "Analgésicos, antibióticos o remedios de venta libre usados por cuenta propia; conciliar seguridad.",
+        "family_social": "Hidratación, acceso a exámenes, apoyo y posibilidad de control; no recomendar automedicación.",
+        "function": "Puede afectar sueño y trabajo; preguntar por contracciones, movimientos y sangrado según edad.",
+        "red_flags": "Fiebre, dolor lumbar, vómitos persistentes, hipotensión, confusión, sepsis o trabajo de parto requieren derivación."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado general",
+          "findings": "PA, pulso, temperatura, hidratación y dolor según variante."
+        },
+        {
+          "maneuver": "Abdomen y obstétrico",
+          "findings": "Dolor suprapúbico o puñopercusión lumbar, sin signos peritoneales; evaluar contracciones si corresponde."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Preocupada por efectos del antibiótico en el bebé; explicar beneficio y seguridad de la opción indicada.",
+      "patient_knowledge": "Cree que beber mucha agua o tomar remedios herbales puede reemplazar el tratamiento."
+    },
+    "expected": {
+      "diagnosis": "Infección urinaria sintomática en embarazo, con necesidad de estudio y tratamiento dirigido y evaluación de pielonefritis.",
+      "differentials": [
+        "Cistitis",
+        "Pielonefritis",
+        "Bacteriuria asintomática",
+        "Síntomas por compresión uterina u otra causa ginecológica"
+      ],
+      "checklist": [
+        {
+          "id": "sintomas",
+          "domain": "Anamnesis",
+          "item": "Caracteriza disuria, frecuencia, fiebre, dolor lumbar y evolución.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gravedad",
+          "domain": "Seguridad",
+          "item": "Busca fiebre, vómitos, hipotensión, sepsis y contracciones.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "obstetrica",
+          "domain": "Anamnesis",
+          "item": "Registra edad gestacional, movimientos, sangrado y antecedentes urinarios.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "examen",
+          "domain": "Examen físico",
+          "item": "Evalúa hidratación, abdomen y puñopercusión lumbar.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "urocultivo",
+          "domain": "Diagnóstico",
+          "item": "Solicita urocultivo y estudios apropiados antes de antibiótico si no hay demora.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "tratamiento",
+          "domain": "Manejo",
+          "item": "Indica antibiótico compatible con embarazo según guía y alergias.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "deriva",
+          "domain": "Manejo",
+          "item": "Deriva pielonefritis, sepsis o intolerancia oral sin demora.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "control",
+          "domain": "Seguimiento",
+          "item": "Acuerda reevaluación, adherencia y prevención de recurrencia.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "ITU en embarazo: confirmar con estudio según cuadro, tratar con antibiótico seguro y derivar si hay pielonefritis o compromiso sistémico.",
+        "studies": [
+          "Urocultivo y orina según norma antes de tratamiento cuando sea posible; no retrasar manejo de sepsis."
+        ],
+        "treatment": [
+          "Antibiótico elegido por cuadro, edad gestacional, alergias y guía local.",
+          "Hidratación y analgesia segura; evitar remedios herbales o antibióticos previos sin indicación."
+        ],
+        "education": [
+          "Explicar importancia de completar tratamiento y consultar por fiebre, dolor lumbar o contracciones."
+        ],
+        "follow_up": [
+          "Reevaluar respuesta en 48–72 horas o antes si empeora; seguir resultado de cultivo y controles prenatales."
+        ],
+        "referral": [
+          "Urgencia/maternidad por pielonefritis, sepsis, vómitos persistentes, contracciones o deterioro general."
+        ]
+      },
+      "teaching_points": [
+        "La ITU en embarazo requiere tratamiento y seguimiento, no solo medidas generales.",
+        "Fiebre y dolor lumbar cambian el nivel de atención."
+      ]
+    },
+    "variants": [
+      {
+        "id": "cistitis",
+        "label": "Cistitis sin compromiso sistémico",
+        "overrides": {
+          "patient": {
+            "name": "Fernanda Isabel Muñoz",
+            "age": 26,
+            "gender": "Femenino",
+            "occupation": "Estudiante",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Preocupada por tomar antibióticos durante el embarazo.",
+            "opening": "Tengo 18 semanas y me arde al orinar desde ayer. No tengo fiebre, pero voy al baño a cada rato."
+          },
+          "public": {
+            "context": "18 semanas con disuria y polaquiuria, afebril y estable. Compatible con cistitis, requiere estudio y tratamiento."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "18 semanas, disuria y urgencia desde ayer, sin fiebre ni dolor lumbar.",
+              "associated_symptoms": "Dolor suprapúbico leve y orina turbia, sin sangrado vaginal.",
+              "past_history": "Primigesta, ITU previa hace dos años, sin enfermedad renal.",
+              "medications_allergies": "Paracetamol ocasional y un té de hierbas; alergia a penicilina no confirmada.",
+              "family_social": "Estudia, buen acceso a exámenes y pareja apoya; hidratación baja.",
+              "function": "Duerme peor por urgencia, movimientos fetales aún no regulares.",
+              "red_flags": "Sin fiebre, vómitos, hipotensión, contracciones o compromiso general."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Acepta urocultivo y antibiótico tras revisar alergia y seguridad.",
+            "patient_knowledge": "Cree que cualquier antibiótico puede dañar al bebé y prefiere esperar.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Temperatura 36,8 °C, PA 110/70, FC 86/min, hidratada."
+              },
+              {
+                "maneuver": "Abdomen",
+                "findings": "Dolor suprapúbico leve, puñopercusión lumbar negativa, sin contracciones."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "pielonefritis",
+        "label": "Fiebre y dolor lumbar en embarazo",
+        "overrides": {
+          "patient": {
+            "name": "Paula Andrea Soto",
+            "age": 32,
+            "gender": "Femenino",
+            "occupation": "Vendedora",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente, acompañada por su madre",
+            "attitude": "Febril y decaída, quiere volver al trabajo.",
+            "opening": "Tengo 24 semanas, fiebre y un dolor fuerte en la espalda. Me arde al orinar y vomité dos veces."
+          },
+          "public": {
+            "context": "24 semanas con fiebre, dolor lumbar y vómitos. Sospecha de pielonefritis, derivación hospitalaria."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "24 semanas, disuria de tres días y fiebre/dolor lumbar derecho desde ayer.",
+              "associated_symptoms": "Dos vómitos, escalofríos y decaimiento; sin sangrado vaginal.",
+              "past_history": "Gestación previa sin complicaciones, ITU recurrente, sin alergias conocidas.",
+              "medications_allergies": "Tomó un antibiótico sobrante una dosis sin indicación y paracetamol.",
+              "family_social": "Madre acompaña, dificultad para hidratarse y ausentarse del trabajo.",
+              "function": "Tolerancia oral limitada, movimientos fetales presentes.",
+              "red_flags": "Fiebre, vómitos y dolor lumbar: derivación sin esperar urocultivo."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Explicar que necesita evaluación hospitalaria e hidratación/manejo supervisado.",
+            "patient_knowledge": "Cree que una dosis de antibiótico antiguo ya inició suficiente tratamiento.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación general",
+                "findings": "Temperatura 38,7 °C, PA 102/64, FC 108/min, mucosas secas."
+              },
+              {
+                "maneuver": "Abdomen y obstétrico",
+                "findings": "Puñopercusión derecha dolorosa, sin defensa generalizada ni contracciones."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "emb_movimientos_fetales_disminuidos",
+    "title": "Disminución de movimientos fetales en el tercer trimestre",
+    "topic": "Embarazo",
+    "subtopic": "Evaluación obstétrica inmediata por cambio de movimientos fetales",
+    "difficulty": "Avanzado",
+    "duration_minutes": 10,
+    "tags": [
+      "movimientos fetales",
+      "embarazo",
+      "urgencia obstétrica",
+      "bienestar fetal"
+    ],
+    "setting": "Evaluación en CESFAM con derivación inmediata a maternidad",
+    "summary": "Embarazada que percibe menos movimientos fetales o ausencia respecto de su patrón. Requiere evaluación obstétrica inmediata y derivación, sin indicar espera domiciliaria.",
+    "sources": [
+      {
+        "title": "Guía Clínica Perinatal, Ministerio de Salud de Chile, 2015",
+        "file": "entrenador_ecoe/data/references/GUIA-PERINATAL_2015.10.08_web.pdf-R.pdf",
+        "locator": "Atención prenatal, evaluación de riesgo y capítulos específicos de cada condición"
+      }
+    ],
+    "patient": {
+      "name": "Paciente de plantilla",
+      "age": 0,
+      "gender": "Según variante",
+      "occupation": "Según variante",
+      "voice": "es-CL-CatalinaNeural",
+      "interviewee": "La propia paciente o su acompañante",
+      "attitude": "Definida por la variante seleccionada",
+      "opening": "La presentación inicial depende de la variante seleccionada."
+    },
+    "public": {
+      "context": "Consulta ambulatoria; el contexto específico se entrega al iniciar la variante.",
+      "candidate_instructions": "Realice una entrevista centrada en la persona, solicite los hallazgos de examen que considere pertinentes y formule una conducta segura y resolutiva en APS.",
+      "tasks": [
+        "Precise edad gestacional, patrón habitual e inicio del cambio.",
+        "Evalúe signos maternos y otras urgencias obstétricas.",
+        "Coordine evaluación inmediata del bienestar fetal.",
+        "Evite recomendar esperar, automonitorizar o estimular en casa."
+      ]
+    },
+    "confidential": {
+      "history": {
+        "current_illness": "Disminución o ausencia de movimientos fetales respecto del patrón habitual durante el tercer trimestre.",
+        "associated_symptoms": "Puede acompañarse de preocupación, dolor abdominal, sangrado, salida de líquido, contracciones o cefalea.",
+        "past_history": "Edad gestacional, control prenatal, crecimiento, preeclampsia, diabetes, tabaco y episodios previos.",
+        "medications_allergies": "Antihipertensivos, hipoglicemiantes y otros fármacos; no administrar agentes para estimular al feto.",
+        "family_social": "Apoyo y acceso a traslado; no retrasar por transporte propio ni esperar acompañante si hay urgencia.",
+        "function": "Cambio subjetivo del patrón fetal que requiere confirmación clínica y registro del horario.",
+        "red_flags": "Ausencia de movimientos, sangrado, dolor intenso, PA elevada, fiebre o salida de líquido agravan la urgencia."
+      },
+      "physical_exam": [
+        {
+          "maneuver": "Estado materno",
+          "findings": "Evaluar conciencia, PA, pulso, temperatura y signos de anemia o infección."
+        },
+        {
+          "maneuver": "Obstétrico",
+          "findings": "Evaluación inicial según recursos y disponibilidad; no demorar derivación por ausencia de equipamiento fetal en CESFAM."
+        }
+      ],
+      "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Validar la preocupación y explicar acción inmediata sin culpar a la paciente por no contar movimientos.",
+      "patient_knowledge": "Cree que si come algo dulce y el bebé se mueve una vez puede quedarse en observación en casa."
+    },
+    "expected": {
+      "diagnosis": "Disminución de movimientos fetales en tercer trimestre: indicación de evaluación obstétrica inmediata.",
+      "differentials": [
+        "Variación de percepción materna",
+        "Compromiso de bienestar fetal",
+        "Restricción de crecimiento",
+        "Complicación obstétrica aguda"
+      ],
+      "checklist": [
+        {
+          "id": "patron",
+          "domain": "Anamnesis",
+          "item": "Precisa patrón habitual, cambio, duración y edad gestacional.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "gravedad",
+          "domain": "Seguridad",
+          "item": "Busca ausencia fetal, sangrado, dolor, fiebre y salida de líquido.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "materno",
+          "domain": "Examen físico",
+          "item": "Evalúa PA, conciencia, pulso, temperatura y estado general.",
+          "points": 2,
+          "critical": false
+        },
+        {
+          "id": "antecedentes",
+          "domain": "Anamnesis",
+          "item": "Revisa crecimiento, preeclampsia, diabetes y episodios previos.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "deriva",
+          "domain": "Manejo",
+          "item": "Coordina evaluación obstétrica inmediata y traslado seguro.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "no_espera",
+          "domain": "Manejo",
+          "item": "No indica esperar en casa ni prueba con alimentos como sustituto.",
+          "points": 2,
+          "critical": true
+        },
+        {
+          "id": "registro",
+          "domain": "Comunicación",
+          "item": "Registra hora del último patrón normal y síntomas asociados.",
+          "points": 1,
+          "critical": false
+        },
+        {
+          "id": "continuidad",
+          "domain": "Seguimiento",
+          "item": "Comunica hallazgos al centro receptor y evita alta ambulatoria sin evaluación.",
+          "points": 1,
+          "critical": false
+        }
+      ],
+      "model_answer": {
+        "summary": "Disminución de movimientos fetales: derivación inmediata para evaluación obstétrica y bienestar fetal.",
+        "studies": [
+          "Evaluación fetal con registro/monitoreo y ecografía según equipo receptor; no retrasar por falta de recursos en CESFAM."
+        ],
+        "treatment": [
+          "Traslado a maternidad, con evaluación materna inicial y registro de tiempos.",
+          "No indicar estimulación con alimentos ni observación domiciliaria como manejo definitivo."
+        ],
+        "education": [
+          "Explicar que consultar precozmente es correcto y no culpabilizar por dificultad para contar movimientos."
+        ],
+        "follow_up": [
+          "Según evaluación hospitalaria; posterior control obstétrico y plan personalizado de vigilancia."
+        ],
+        "referral": [
+          "Maternidad/urgencia de inmediato ante disminución o ausencia de movimientos fetales, especialmente con otros síntomas."
+        ]
+      },
+      "teaching_points": [
+        "El cambio respecto del patrón habitual merece evaluación aunque todavía se perciba algún movimiento.",
+        "La disponibilidad limitada de evaluación fetal en APS obliga a coordinar, no a esperar."
+      ]
+    },
+    "variants": [
+      {
+        "id": "disminucion_33_semanas",
+        "label": "Menos movimientos desde ayer a las 33 semanas",
+        "overrides": {
+          "patient": {
+            "name": "Constanza Elena Rojas",
+            "age": 29,
+            "gender": "Femenino",
+            "occupation": "Administrativa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "La propia paciente",
+            "attitude": "Muy ansiosa, teme haber esperado demasiado.",
+            "opening": "Tengo 33 semanas y desde ayer siento que el bebé se mueve mucho menos. Antes era muy activo después de almuerzo."
+          },
+          "public": {
+            "context": "33 semanas con disminución marcada del patrón fetal desde ayer, estable maternalmente. Requiere evaluación inmediata."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "33 semanas, desde ayer percibe menos de la mitad de movimientos habituales, algunos presentes.",
+              "associated_symptoms": "Sin sangrado, dolor ni salida de líquido; síntomas de ansiedad al relatar.",
+              "past_history": "Primigesta, controles al día y ecografías sin alteraciones informadas.",
+              "medications_allergies": "Ácido fólico y complejo prenatal; no fármacos nuevos.",
+              "family_social": "Pareja en camino, centro receptor a 30 minutos; no debe esperar sola en casa.",
+              "function": "Trabajo y función conservados, preocupación intensa por el cambio.",
+              "red_flags": "Sin PA elevada ni fiebre; disminución fetal ya justifica derivación."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Validar que consultó a tiempo y coordinar traslado sin culpabilizar.",
+            "patient_knowledge": "Cree que debe esperar a completar una hora después de comer antes de consultar.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación materna",
+                "findings": "PA 112/70, FC 92/min, afebril, vigil."
+              },
+              {
+                "maneuver": "Obstétrico inicial",
+                "findings": "Sin dolor abdominal ni sangrado; registro fetal limitado por recursos del CESFAM."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "ausencia_38_semanas",
+        "label": "Ausencia de movimientos a las 38 semanas",
+        "overrides": {
+          "patient": {
+            "name": "Rocío Fernanda Leal",
+            "age": 34,
+            "gender": "Femenino",
+            "occupation": "Dueña de casa",
+            "voice": "es-CL-CatalinaNeural",
+            "interviewee": "Su pareja, debido a la angustia de la paciente",
+            "attitude": "Paciente llora y tiene dificultad para responder; pareja colabora.",
+            "opening": "Desde que despertó no siente al bebé. Tiene 38 semanas y normalmente se movía toda la mañana."
+          },
+          "public": {
+            "context": "38 semanas con ausencia de movimientos fetales desde despertar. Urgencia obstétrica inmediata."
+          },
+          "confidential": {
+            "history": {
+              "current_illness": "38 semanas, ausencia de movimientos desde despertar hace tres horas, normalmente activo en la mañana.",
+              "associated_symptoms": "Dolor abdominal leve inespecífico, sin sangrado ni salida de líquido.",
+              "past_history": "G2P1, embarazo con diabetes gestacional en tratamiento, controles recientes.",
+              "medications_allergies": "Metformina y vitaminas prenatales; sin otra medicación.",
+              "family_social": "Pareja presente y traslado disponible, dos hijos en casa con red activada.",
+              "function": "Cambio completo del patrón y angustia intensa; registrar hora de última percepción.",
+              "red_flags": "Ausencia fetal es urgencia; no realizar maniobras de estimulación domiciliaria."
+            },
+            "communication": "Responde en frases breves y en su rol, sin entregar el diagnóstico ni el plan. Coordinar traslado inmediato y apoyo a la familia con lenguaje claro.",
+            "patient_knowledge": "La pareja cree que el bebé está durmiendo y que deben esperar hasta la noche.",
+            "physical_exam": [
+              {
+                "maneuver": "Evaluación materna",
+                "findings": "PA 118/76, FC 96/min, afebril, vigil y angustiada."
+              },
+              {
+                "maneuver": "Obstétrico inicial",
+                "findings": "Sin sangrado, abdomen sin defensa; evaluación fetal requiere centro receptor."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
