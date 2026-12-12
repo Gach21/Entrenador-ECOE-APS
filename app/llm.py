@@ -146,11 +146,11 @@ class OpenAICompatibleClient:
             return _message_text(data)
         except EmptyResponseError as error:
             # Modelos de razonamiento: el pensamiento consumió el presupuesto.
-            if retry and error.truncated and max_tokens < 4096:
+            if retry and error.truncated and max_tokens < 16384:
                 return await self._chat(
                     messages,
                     temperature=temperature,
-                    max_tokens=min(4096, max_tokens * 4),
+                    max_tokens=min(16384, max_tokens * 2),
                     retry=False,
                     attempt=attempt,
                 )
@@ -338,7 +338,7 @@ Incluye exactamente una entrada por cada ítem del checklist esperado, usando su
                 {"role": "user", "content": json.dumps(evidence, ensure_ascii=False)},
             ],
             temperature=0.1,
-            max_tokens=4096,
+            max_tokens=8192,
         )
         try:
             parsed = json.loads(self._extract_json(content))
