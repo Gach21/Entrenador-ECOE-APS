@@ -19,6 +19,8 @@ Preparing for **OSCE / ECOE** exams is stressful, high-stakes, and expensive. Mo
 
 ## Demo / Screenshots
 
+**Live Demo:** [https://entrenador-ecoe-aps.onrender.com/](https://entrenador-ecoe-aps.onrender.com/) *(hosted on Render free tier — first load may take ~30–60s to wake up)*
+
 <img src="docs/screenshot.jpg" alt="ECOE APS — Case Bank and Station Interface" width="360" />
 
 ## Key Features
