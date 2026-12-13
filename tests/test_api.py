@@ -161,6 +161,30 @@ def test_ai_wait_time_is_tracked_on_messages(client, monkeypatch):
     assert stored["ai_wait_ms"] >= 40
 
 
+def test_stats_endpoints_require_token_and_report_counts(client, monkeypatch):
+    monkeypatch.delenv("ECOE_STATS_TOKEN", raising=False)
+    assert client.get("/api/stats").status_code == 503
+
+    monkeypatch.setenv("ECOE_STATS_TOKEN", "secreto-123")
+    assert client.get("/api/stats?token=malo").status_code == 403
+
+    configure(client)
+    case_id = client.get("/api/cases").json()[0]["id"]
+    client.post("/api/sessions", json={"case_id": case_id}, headers={"X-Client-Id": "u1"})
+    client.post("/api/sessions", json={"case_id": case_id}, headers={"X-Client-Id": "u2"})
+
+    stats = client.get("/api/stats?token=secreto-123")
+    assert stats.status_code == 200
+    payload = stats.json()
+    assert payload["unique_clients_today"] == 2
+    assert payload["sessions_today"] == 2
+    assert payload["active_last_15m"] == 2
+
+    html_res = client.get("/stats?token=secreto-123")
+    assert html_res.status_code == 200
+    assert "Uso de ECOE APS" in html_res.text
+
+
 def test_conversation_requires_api(client):
     case = client.get("/api/cases").json()[0]
     session = client.post("/api/sessions", json={"case_id": case["id"]}).json()

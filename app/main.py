@@ -1,13 +1,16 @@
 from __future__ import annotations
 
 from datetime import datetime
+import html
+import os
 from pathlib import Path
+import secrets
 import time
 from typing import Any
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import Response
+from fastapi.responses import HTMLResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 from .cases import CaseRepository
@@ -46,9 +49,31 @@ def create_app(
     application.state.sessions = SessionStore(db_path or PROJECT_ROOT / "data" / "ecoe.db")
     application.state.llm = llm_client or OpenAICompatibleClient(config)
     application.state.tts = tts_service or EdgeTtsService()
+    application.state.active_clients = {}
 
     def client_id_from(request: Request) -> str:
-        return (request.headers.get("x-client-id") or "").strip()[:100]
+        cid = (request.headers.get("x-client-id") or "").strip()[:100]
+        if cid:
+            application.state.active_clients[cid] = time.time()
+        return cid
+
+    def active_clients_last_15m() -> int:
+        cutoff = time.time() - 900
+        stale = [cid for cid, seen in application.state.active_clients.items() if seen < cutoff]
+        for cid in stale:
+            application.state.active_clients.pop(cid, None)
+        return len(application.state.active_clients)
+
+    def require_stats_token(request: Request, token: str = "") -> None:
+        expected = os.getenv("ECOE_STATS_TOKEN", "").strip()
+        if not expected:
+            raise HTTPException(
+                status_code=503,
+                detail="Las estadísticas están deshabilitadas. Configura ECOE_STATS_TOKEN en el servidor.",
+            )
+        provided = (token or request.headers.get("x-stats-token") or "").strip()
+        if not provided or not secrets.compare_digest(provided, expected):
+            raise HTTPException(status_code=403, detail="Token de estadísticas inválido.")
 
     def user_config_from(request: Request) -> RuntimeConfig | None:
         api_key = (request.headers.get("x-user-api-key") or "").strip()
@@ -276,6 +301,65 @@ def create_app(
         except Exception as error:
             raise HTTPException(status_code=502, detail=f"No fue posible generar la voz: {error}") from error
         return Response(content=audio, media_type="audio/mpeg")
+
+    @application.get("/api/stats")
+    async def api_stats(request: Request, token: str = "") -> dict[str, Any]:
+        require_stats_token(request, token)
+        data = application.state.sessions.stats(repository)
+        data["active_last_15m"] = active_clients_last_15m()
+        return data
+
+    @application.get("/stats", response_class=HTMLResponse)
+    async def stats_page(request: Request, token: str = "") -> HTMLResponse:
+        require_stats_token(request, token)
+        data = application.state.sessions.stats(repository)
+        active_15m = active_clients_last_15m()
+        top_rows = "".join(
+            f"<tr><td>{html.escape(item['title'])}</td><td>{item['attempts']}</td></tr>"
+            for item in data["top_cases"]
+        ) or "<tr><td colspan='2'>Sin sesiones registradas aún.</td></tr>"
+        page = f"""<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estadísticas · ECOE APS</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .stats-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0; }}
+    .stat-box {{ padding: 1.1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }}
+    .stat-box span {{ display: block; color: var(--muted); font-size: .8rem; font-weight: 700; }}
+    .stat-box strong {{ display: block; margin-top: .35rem; color: var(--navy-950); font-size: 1.8rem; }}
+    .stats-table {{ width: 100%; border-collapse: collapse; margin-top: .75rem; }}
+    .stats-table th, .stats-table td {{ padding: .65rem .75rem; border-bottom: 1px solid var(--line); text-align: left; font-size: .9rem; }}
+  </style>
+</head>
+<body>
+  <main class="container main-content">
+    <p class="eyebrow">Panel privado</p>
+    <h1>Uso de ECOE APS</h1>
+    <p class="muted">Fecha UTC: {html.escape(data['date_utc'])} · Sin datos personales ni transcripciones.</p>
+    <div class="stats-grid">
+      <div class="stat-box"><span>Activos últimos 15 min</span><strong>{active_15m}</strong></div>
+      <div class="stat-box"><span>Usuarios únicos hoy</span><strong>{data['unique_clients_today']}</strong></div>
+      <div class="stat-box"><span>Usuarios únicos totales</span><strong>{data['unique_clients_total']}</strong></div>
+      <div class="stat-box"><span>Estaciones hoy</span><strong>{data['sessions_today']}</strong></div>
+      <div class="stat-box"><span>API compartida hoy</span><strong>{data['shared_today']}</strong></div>
+      <div class="stat-box"><span>API propia hoy</span><strong>{data['user_api_today']}</strong></div>
+      <div class="stat-box"><span>Finalizadas hoy</span><strong>{data['finished_today']}</strong></div>
+      <div class="stat-box"><span>Estaciones totales</span><strong>{data['total_sessions']}</strong></div>
+    </div>
+    <section class="card result-section">
+      <h2>Casos más practicados</h2>
+      <table class="stats-table">
+        <thead><tr><th>Caso</th><th>Intentos</th></tr></thead>
+        <tbody>{top_rows}</tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>"""
+        return HTMLResponse(content=page)
 
     static_dir = PROJECT_ROOT / "static"
     application.mount("/", StaticFiles(directory=static_dir, html=True), name="static")

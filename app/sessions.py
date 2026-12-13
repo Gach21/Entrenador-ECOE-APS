@@ -193,3 +193,59 @@ class SessionStore:
             "used_shared_api": bool(row["used_shared_api"]),
             "ai_wait_ms": int(row["ai_wait_ms"]),
         }
+
+    def stats(self, repository: Any) -> dict[str, Any]:
+        today_prefix = datetime.now(timezone.utc).date().isoformat()
+        with self._connect() as connection:
+            totals = connection.execute(
+                """
+                SELECT
+                    COUNT(*) AS total_sessions,
+                    SUM(CASE WHEN ended_at IS NOT NULL THEN 1 ELSE 0 END) AS finished_sessions,
+                    COUNT(DISTINCT CASE WHEN client_id != '' THEN client_id END) AS unique_clients_total
+                FROM sessions
+                """
+            ).fetchone()
+            today = connection.execute(
+                """
+                SELECT
+                    COUNT(*) AS sessions_today,
+                    SUM(CASE WHEN used_shared_api = 1 THEN 1 ELSE 0 END) AS shared_today,
+                    SUM(CASE WHEN used_shared_api = 0 THEN 1 ELSE 0 END) AS user_api_today,
+                    SUM(CASE WHEN ended_at IS NOT NULL THEN 1 ELSE 0 END) AS finished_today,
+                    COUNT(DISTINCT CASE WHEN client_id != '' THEN client_id END) AS unique_clients_today
+                FROM sessions
+                WHERE started_at LIKE ?
+                """,
+                (f"{today_prefix}%",),
+            ).fetchone()
+            top_rows = connection.execute(
+                """
+                SELECT case_id, COUNT(*) AS attempts
+                FROM sessions
+                GROUP BY case_id
+                ORDER BY attempts DESC
+                LIMIT 5
+                """
+            ).fetchall()
+
+        cases = {case["id"]: case["title"] for case in repository.list_cases()}
+        return {
+            "date_utc": today_prefix,
+            "unique_clients_today": int(today["unique_clients_today"] or 0),
+            "unique_clients_total": int(totals["unique_clients_total"] or 0),
+            "sessions_today": int(today["sessions_today"] or 0),
+            "shared_today": int(today["shared_today"] or 0),
+            "user_api_today": int(today["user_api_today"] or 0),
+            "finished_today": int(today["finished_today"] or 0),
+            "total_sessions": int(totals["total_sessions"] or 0),
+            "finished_sessions": int(totals["finished_sessions"] or 0),
+            "top_cases": [
+                {
+                    "case_id": row["case_id"],
+                    "title": cases.get(row["case_id"], row["case_id"]),
+                    "attempts": int(row["attempts"]),
+                }
+                for row in top_rows
+            ],
+        }

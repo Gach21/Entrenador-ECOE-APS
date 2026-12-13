@@ -86,6 +86,7 @@ Variables de entorno recomendadas en el hosting (como *Secrets*):
 - `OPENAI_BASE_URL`: `https://integrate.api.nvidia.com/v1`
 - `OPENAI_MODEL`: `mistralai/mistral-large-4-1t-a52b` (o el modelo que prefieras en NVIDIA).
 - `ECOE_DAILY_SHARED_LIMIT`: `5`
+- `ECOE_STATS_TOKEN`: clave privada opcional para consultar el panel `/stats?token=TU_CLAVE` (sin ella, las estadísticas quedan deshabilitadas).
 
 ### Pasos rápidos en Hugging Face Spaces
 1. Crea una cuenta en [huggingface.co](https://huggingface.co) y pulsa **New Space**.
