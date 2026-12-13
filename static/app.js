@@ -154,6 +154,7 @@
     timerExpired: false,
     recognition: null,
     recording: false,
+    wantRecording: false,
     dictationBase: "",
     speechFinal: "",
     speechInterim: "",
@@ -783,6 +784,8 @@
       variantId: payload.variant_id,
       mode: payload.mode,
       startedAt: new Date(payload.started_at),
+      pausedMs: 0,
+      pauseStartedAt: null,
       opening: payload.opening,
     };
     state.evaluation = null;
@@ -893,6 +896,8 @@
 
     showAlert(el["station-error"], "");
     state.sending = true;
+    state.session.pauseStartedAt = Date.now();
+    updateTimer();
     el["send-message"].disabled = true;
     el["message-input"].value = "";
     addChatMessage("student", "Tu intervención", text);
@@ -910,8 +915,13 @@
       showAlert(el["station-error"], error.message);
       addChatMessage("patient", "Sistema", "No fue posible obtener la respuesta del paciente. Revisa la configuración de la API e inténtalo nuevamente.");
     } finally {
+      if (state.session && state.session.pauseStartedAt) {
+        state.session.pausedMs += Date.now() - state.session.pauseStartedAt;
+        state.session.pauseStartedAt = null;
+      }
       state.sending = false;
       setStatus(el["station-status"], "");
+      updateTimer();
       updateStationAvailability();
       if (!el["message-input"].disabled) el["message-input"].focus();
     }
@@ -934,7 +944,8 @@
 
   function elapsedSeconds() {
     if (!state.session) return 0;
-    const diff = (Date.now() - state.session.startedAt.getTime()) / 1000;
+    const now = state.session.pauseStartedAt || Date.now();
+    const diff = (now - state.session.startedAt.getTime() - (state.session.pausedMs || 0)) / 1000;
     return Math.max(0, Math.floor(diff));
   }
 
@@ -942,7 +953,8 @@
     if (!state.session || typeof seconds !== "number") return;
     const expected = elapsedSeconds();
     if (seconds > expected + 2) {
-      state.session.startedAt = new Date(Date.now() - seconds * 1000);
+      const now = state.session.pauseStartedAt || Date.now();
+      state.session.startedAt = new Date(now - (seconds * 1000) - (state.session.pausedMs || 0));
     }
     updateTimer();
   }
@@ -953,15 +965,17 @@
     const elapsed = elapsedSeconds();
     const remaining = total - elapsed;
     const card = el["timer-card"];
+    const paused = Boolean(state.session.pauseStartedAt);
 
+    card.classList.toggle("is-paused", paused);
     card.classList.toggle("is-overtime", remaining < 0);
     card.classList.toggle("is-expired", remaining <= 0);
 
     if (remaining >= 0) {
-      el["timer-label"].textContent = "Tiempo restante";
+      el["timer-label"].textContent = paused ? "En pausa (IA)" : "Tiempo restante";
       el["timer-value"].textContent = formatClock(remaining);
     } else {
-      el["timer-label"].textContent = "Tiempo excedido";
+      el["timer-label"].textContent = paused ? "En pausa (IA)" : "Tiempo excedido";
       el["timer-value"].textContent = `-${formatClock(Math.abs(remaining))}`;
     }
 
@@ -1068,7 +1082,18 @@
     recognition.interimResults = true;
     recognition.maxAlternatives = 1;
 
+    recognition.addEventListener("start", () => {
+      if (!state.wantRecording) {
+        try {
+          recognition.stop();
+        } catch (error) {
+          /* ya detenido */
+        }
+      }
+    });
+
     recognition.addEventListener("result", (event) => {
+      if (!state.wantRecording && !state.recording) return;
       let finalText = "";
       let interimText = "";
       for (let index = event.resultIndex; index < event.results.length; index += 1) {
@@ -1098,11 +1123,11 @@
     });
 
     recognition.addEventListener("end", () => {
-      if (!state.recording) {
-        el["mic-button"].classList.remove("is-recording");
-        el["mic-button"].setAttribute("aria-pressed", "false");
-        el["mic-button"].textContent = "Mantener para hablar";
-      }
+      state.recording = false;
+      state.wantRecording = false;
+      el["mic-button"].classList.remove("is-recording");
+      el["mic-button"].setAttribute("aria-pressed", "false");
+      el["mic-button"].textContent = "Mantener para hablar";
     });
 
     state.recognition = recognition;
@@ -1115,12 +1140,13 @@
   }
 
   function startDictation() {
-    if (!state.recognition || state.recording || !state.session) return;
+    if (!state.recognition || state.wantRecording || state.recording || !state.session) return;
     if (state.timerExpired && state.session.mode === "exam") return;
     showSpeechNotice("");
     state.dictationBase = el["message-input"].value.trim();
     state.speechFinal = "";
     state.speechInterim = "";
+    state.wantRecording = true;
     try {
       state.recognition.start();
       state.recording = true;
@@ -1128,6 +1154,7 @@
       el["mic-button"].setAttribute("aria-pressed", "true");
       el["mic-button"].textContent = "Escuchando… suelta para detener";
     } catch (error) {
+      state.wantRecording = false;
       state.recording = false;
       showSpeechNotice("No fue posible iniciar el dictado. Inténtalo otra vez.");
     }
@@ -1135,6 +1162,7 @@
 
   function stopDictation() {
     if (!state.recognition) return;
+    state.wantRecording = false;
     state.recording = false;
     try {
       state.recognition.stop();
@@ -1449,15 +1477,23 @@
       }
     });
 
+    el["mic-button"].addEventListener("contextmenu", (event) => event.preventDefault());
     el["mic-button"].addEventListener("pointerdown", (event) => {
       event.preventDefault();
       el["mic-button"].setPointerCapture?.(event.pointerId);
       startDictation();
     });
-    ["pointerup", "pointercancel"].forEach((type) => {
+    el["mic-button"].addEventListener("touchstart", (event) => {
+      event.preventDefault();
+      startDictation();
+    }, { passive: false });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((type) => {
       el["mic-button"].addEventListener(type, stopDictation);
+    });
+    ["pointerup", "pointercancel", "touchend", "touchcancel"].forEach((type) => {
       window.addEventListener(type, stopDictation);
     });
+    window.addEventListener("blur", stopDictation);
     el["mic-button"].addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();

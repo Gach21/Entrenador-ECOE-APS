@@ -33,7 +33,8 @@ class SessionStore:
                     management TEXT NOT NULL DEFAULT '',
                     feedback TEXT,
                     client_id TEXT NOT NULL DEFAULT '',
-                    used_shared_api INTEGER NOT NULL DEFAULT 1
+                    used_shared_api INTEGER NOT NULL DEFAULT 1,
+                    ai_wait_ms INTEGER NOT NULL DEFAULT 0
                 )
                 """
             )
@@ -48,6 +49,10 @@ class SessionStore:
             if "used_shared_api" not in columns:
                 connection.execute(
                     "ALTER TABLE sessions ADD COLUMN used_shared_api INTEGER NOT NULL DEFAULT 1"
+                )
+            if "ai_wait_ms" not in columns:
+                connection.execute(
+                    "ALTER TABLE sessions ADD COLUMN ai_wait_ms INTEGER NOT NULL DEFAULT 0"
                 )
 
     def _connect(self) -> sqlite3.Connection:
@@ -107,7 +112,14 @@ class SessionStore:
             raise KeyError("Sesión no encontrada")
         return self._decode(row)
 
-    def append_exchange(self, session_id: str, student_text: str, patient_text: str) -> None:
+    def append_exchange(
+        self,
+        session_id: str,
+        student_text: str,
+        patient_text: str,
+        *,
+        ai_wait_ms: int = 0,
+    ) -> None:
         with self.lock:
             session = self.get(session_id)
             session["transcript"].extend([
@@ -116,8 +128,12 @@ class SessionStore:
             ])
             with self._connect() as connection:
                 connection.execute(
-                    "UPDATE sessions SET transcript = ? WHERE id = ?",
-                    (json.dumps(session["transcript"], ensure_ascii=False), session_id),
+                    "UPDATE sessions SET transcript = ?, ai_wait_ms = ai_wait_ms + ? WHERE id = ?",
+                    (
+                        json.dumps(session["transcript"], ensure_ascii=False),
+                        max(0, int(ai_wait_ms)),
+                        session_id,
+                    ),
                 )
 
     def finish(
@@ -175,4 +191,5 @@ class SessionStore:
             "feedback": json.loads(row["feedback"]) if row["feedback"] else None,
             "client_id": row["client_id"],
             "used_shared_api": bool(row["used_shared_api"]),
+            "ai_wait_ms": int(row["ai_wait_ms"]),
         }

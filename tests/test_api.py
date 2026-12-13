@@ -143,6 +143,24 @@ def test_shared_daily_limit_and_user_api_bypass(client):
     assert status_user["using_user_api"] is True
 
 
+def test_ai_wait_time_is_tracked_on_messages(client, monkeypatch):
+    import asyncio
+
+    configure(client)
+    case_id = client.get("/api/cases").json()[0]["id"]
+    session = client.post("/api/sessions", json={"case_id": case_id}).json()
+
+    async def slow_reply(case, transcript, student_message):
+        await asyncio.sleep(0.05)
+        return "Respuesta lenta."
+
+    monkeypatch.setattr(client.app.state.llm, "patient_reply", slow_reply)
+    res = client.post(f"/api/sessions/{session['id']}/messages", json={"text": "Hola"})
+    assert res.status_code == 200
+    stored = client.app.state.sessions.get(session["id"])
+    assert stored["ai_wait_ms"] >= 40
+
+
 def test_conversation_requires_api(client):
     case = client.get("/api/cases").json()[0]
     session = client.post("/api/sessions", json={"case_id": case["id"]}).json()

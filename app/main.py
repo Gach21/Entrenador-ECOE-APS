@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime
 from pathlib import Path
+import time
 from typing import Any
 
 from dotenv import load_dotenv
@@ -218,19 +219,29 @@ def create_app(
             raise HTTPException(status_code=409, detail="La estación ya fue finalizada")
         case, _ = repository.resolve(session["case_id"], session["variant_id"])
         started = datetime.fromisoformat(session["started_at"])
-        elapsed = max(0, int((datetime.now(started.tzinfo) - started).total_seconds()))
+        elapsed = max(
+            0,
+            int(
+                (datetime.now(started.tzinfo) - started).total_seconds()
+                - (session.get("ai_wait_ms", 0) / 1000.0)
+            ),
+        )
         if session["mode"] == "exam" and elapsed >= case["duration_minutes"] * 60:
             raise HTTPException(status_code=409, detail="El tiempo de la estación ha finalizado")
         client, effective_config = llm_for(request)
         require_api(effective_config)
         student_text = payload.text.strip()
+        llm_started = time.perf_counter()
         try:
             reply = await client.patient_reply(
                 case, session["transcript"], student_text
             )
         except LLMError as error:
             raise HTTPException(status_code=502, detail=str(error)) from error
-        application.state.sessions.append_exchange(session_id, student_text, reply)
+        llm_ms = max(0, int((time.perf_counter() - llm_started) * 1000))
+        application.state.sessions.append_exchange(
+            session_id, student_text, reply, ai_wait_ms=llm_ms
+        )
         return {"reply": reply, "elapsed_seconds": elapsed}
 
     @application.post("/api/sessions/{session_id}/finish")
