@@ -1370,6 +1370,10 @@ textarea {
   margin: 0;
 }
 
+.app-footer p + p {
+  margin-top: .25rem;
+}
+
 dialog {
   width: min(590px, calc(100% - 2rem));
   max-height: calc(100vh - 2rem);
